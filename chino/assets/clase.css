@@ -7,14 +7,14 @@
   header h1 { font-size: 1.6em; margin: 0 0 4px; color: #e74c3c; }
   header p { margin: 0; color: #aaa; font-size: 0.88em; }
   nav { background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; padding: 16px 20px; margin-bottom: 28px; }
-  nav h3 { margin: 0 0 10px; font-size: 0.82em; text-transform: uppercase; letter-spacing: 1px; color: #999; }
+  nav h3 { margin: 0 0 10px; font-size: 0.82em; text-transform: uppercase; letter-spacing: 1px; color: #6b6b6b; }
   nav li { margin: 3px 0; font-size: 0.9em; }
   nav a { color: #c0392b; text-decoration: none; }
   nav a:hover { text-decoration: underline; }
   h2 { font-size: 1.1em; color: #fff; background: #c0392b; padding: 9px 16px; border-radius: 8px; margin-top: 36px; margin-bottom: 14px; }
-  h2.green { background: #27ae60; }
-  h2.blue { background: #2980b9; }
-  h2.gold { background: #d4820a; }
+  h2.green { background: #1e8449; }
+  h2.blue { background: #2573a7; }
+  h2.gold { background: #a86400; }
   h2.gray { background: #555; }
   h2.purple { background: #8e44ad; }
   h3 { color: #444; font-size: 0.95em; margin: 16px 0 8px; border-left: 3px solid #e74c3c; padding-left: 10px; }
@@ -64,9 +64,9 @@
   .hsk1, .hsk2 { display: inline-block; border-radius: 10px; padding: 0 6px; font-size: 0.72em; font-weight: 600; vertical-align: middle; margin-left: 6px; white-space: nowrap; }
   .hsk1 { background: #e8f5e9; color: #2e7d32; border: 1px solid #c8e6c9; }
   .hsk2 { background: #e8eaf6; color: #3f51b5; border: 1px solid #c5cae9; }
-  .beyond { display: inline-block; border-radius: 10px; padding: 0 6px; font-size: 0.72em; font-weight: 600; vertical-align: middle; margin-left: 6px; white-space: nowrap; background: #f3f3f3; color: #777; border: 1px solid #ddd; }
+  .beyond { display: inline-block; border-radius: 10px; padding: 0 6px; font-size: 0.72em; font-weight: 600; vertical-align: middle; margin-left: 6px; white-space: nowrap; background: #f3f3f3; color: #666; border: 1px solid #ddd; }
   .key { text-decoration: underline; text-decoration-color: #e74c3c; text-underline-offset: 3px; text-decoration-thickness: 2px; }
-  footer { text-align: center; color: #bbb; font-size: 0.8em; margin-top: 40px; }
+  footer { text-align: center; color: #6b6b6b; font-size: 0.8em; margin-top: 40px; }
   .blank { display: inline-block; min-width: 64px; border-bottom: 2px solid #c0392b; text-align: center; color: #c0392b; font-weight: bold; }
 
   /* Inter para pinyin: mejor renderizado de diacríticos (ī, ǐ, ǎ, ò...). */
@@ -87,3 +87,12 @@
     table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
     body { padding-left: 14px; padding-right: 14px; }
   }
+
+  /* Foco visible para quien navega con teclado (accesibilidad) */
+  a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid #1976d2; outline-offset: 2px; border-radius: 4px;
+  }
+  /* Botón «Practicar esta clase» (lo inserta clase.js) */
+  .practica-link { display: inline-block; margin: 0 0 18px; padding: 7px 14px; border: 1.5px solid #c0392b; border-radius: 20px; color: #c0392b; text-decoration: none; font-size: 0.85em; font-weight: 600; background: #fff; }
+  .practica-link:hover { background: #c0392b; color: #fff; }
+  @media print { .practica-link { display: none !important; } }

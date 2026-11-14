@@ -73,4 +73,15 @@
     btn.onclick = (e) => { e.preventDefault(); e.stopPropagation(); speak(text); };
     el.appendChild(btn);
   });
+  // Botón «Practicar esta clase»: abre la hoja de práctica de escritura filtrada por esta clase.
+  (function () {
+    const m = location.pathname.match(/\/(basico\d|intermedio\d)\/(clase\d+)\.html$/);
+    if (!m || document.querySelector('a[href*="practica.html"]')) return;
+    const a = document.createElement('a');
+    a.className = 'practica-link';
+    a.href = '/intermedio1/practica.html?clase=' + m[1] + '/' + m[2];
+    a.textContent = '🖨️ Practicar esta clase (hoja de escritura)';
+    const nav = document.querySelector('nav') || document.querySelector('header');
+    if (nav) nav.insertAdjacentElement('afterend', a);
+  })();
 })();
