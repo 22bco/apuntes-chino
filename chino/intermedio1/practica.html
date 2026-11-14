@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Práctica de escritura · Apuntes Chino</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --red: #c0392b; --ink: #1a1a2e; --line: #9a9a9a; --guide: #d8d8d8; --cell: 1.05cm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f2f2ef; color: var(--ink); font-family: Inter, -apple-system, "Helvetica Neue", sans-serif; }
+  .hanzi, .cell { font-family: "Kaiti SC", "KaiTi", "STKaiti", "Songti SC", "Noto Serif CJK SC", serif; }
+
+  /* barra de opciones (solo en pantalla) */
+  .opts { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center;
+          padding: 10px 16px; background: #fff; border-bottom: 1px solid #e5e5e5; font-size: 14px; }
+  .opts label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .opts select { font: inherit; padding: 3px 6px; }
+  .opts .count { color: #888; font-size: 13px; }
+  .opts button { font: inherit; font-weight: 600; padding: 7px 16px; border: 0; border-radius: 8px; background: var(--red); color: #fff; cursor: pointer; margin-left: auto; }
+  .opts a { color: var(--red); text-decoration: none; }
+
+  /* la hoja (se parte sola en varias páginas al imprimir) */
+  .sheet { width: 19cm; margin: 18px auto; padding: 1.2cm 1cm; background: #fff; box-shadow: 0 2px 14px rgba(0,0,0,.12); }
+  h1 { font-size: 17pt; margin: 0 0 2px; }
+  .sub { font-size: 9.5pt; color: #777; margin: 0 0 8px; display: flex; justify-content: space-between; gap: 10px; border-bottom: 2px solid var(--red); padding-bottom: 6px; }
+  h2 { font-size: 11.5pt; color: var(--red); margin: 14px 0 6px; padding-bottom: 2px; border-bottom: 1px solid #eee; break-after: avoid; page-break-after: avoid; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: .6cm; }
+  .grid .item.f { grid-column: 1 / -1; }
+  .item { break-inside: avoid; page-break-inside: avoid; margin-bottom: 9px; }
+  .new { font-size: 7.5pt; color: #fff; background: #bbb; border-radius: 4px; padding: 0 4px; margin-left: 5px; vertical-align: 1px; }
+  .lvl { font-size: 7.5pt; color: var(--red); border: 1px solid var(--red); border-radius: 4px; padding: 0 3px; margin-left: 5px; vertical-align: 1px; }
+  body.no-mark .new, body.no-mark .lvl { display: none; }
+  .n { color: var(--red); font-weight: 700; font-size: 9pt; margin-right: 4px; }
+  .py { font-size: 10.5pt; color: #555; letter-spacing: .2px; }
+  .hanzi { font-size: 19pt; line-height: 1.15; }
+  .es { font-size: 9.5pt; color: #666; font-style: italic; margin-bottom: 3px; }
+  .row { display: flex; flex-wrap: wrap; margin-top: 2px; }
+  .cell { width: var(--cell); height: var(--cell); border: 1px solid var(--line); margin: 0 -1px -1px 0;
+          display: flex; align-items: center; justify-content: center; font-size: 19pt; line-height: 1; color: transparent;
+          background:
+            linear-gradient(to right, transparent calc(50% - .5px), var(--guide) calc(50% - .5px), var(--guide) calc(50% + .5px), transparent calc(50% + .5px)),
+            linear-gradient(to bottom, transparent calc(50% - .5px), var(--guide) calc(50% - .5px), var(--guide) calc(50% + .5px), transparent calc(50% + .5px)); }
+  body.trace .cell.g { color: #c4c4c4; }   /* calcar: solo la primera copia va en gris; las demás quedan en blanco */
+  body.no-py .py, body.no-es .es { display: none; }
+  /* Densidad: la normal apila pinyin / chino / traducción; las compactas ponen todo en una línea y usan casillas más chicas */
+  .head { display: block; }
+  body.d2, body.d3 { --cell: .9cm; }
+  body.d3 { --cell: .8cm; }
+  body.d2 .head, body.d3 .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; }
+  body.d2 .head .hanzi, body.d3 .head .hanzi { order: 0; font-size: 13pt; line-height: 1.2; }
+  body.d2 .head .py, body.d3 .head .py { order: 1; font-size: 8.5pt; }
+  body.d2 .head .es, body.d3 .head .es { order: 2; font-size: 8pt; margin: 0; }
+  body.d2 .cell, body.d3 .cell { font-size: 15pt; }
+  body.d3 .cell { font-size: 13pt; }
+  body.d2 .item, body.d3 .item { margin-bottom: 4px; }
+  body.d2 .grid { grid-template-columns: repeat(3, 1fr); column-gap: .35cm; }
+  body.d3 .grid { grid-template-columns: repeat(4, 1fr); column-gap: .25cm; }
+  body.d2 h2, body.d3 h2 { font-size: 10pt; margin: 9px 0 3px; }
+  body.d2 .n, body.d3 .n { font-size: 7pt; }
+  .foot { margin-top: 10px; font-size: 8.5pt; color: #aaa; text-align: right; }
+  .msg { padding: 40px; text-align: center; color: #888; }
+
+  @media print {
+    @page { size: A4; margin: 1cm 0; }
+    body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .opts { display: none; }
+    .sheet { width: auto; margin: 0; padding: 0 1cm; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="opts">
+  <label>Qué practicar
+    <select id="o-que">
+      <option value="hsk12f">Examen HSK 2: vocabulario + frases con HSK 2</option>
+      <option value="hsk12">Examen HSK 2: solo vocabulario HSK 1 + HSK 2</option>
+      <option value="hsk2f">Solo frases con palabras de HSK 2</option>
+      <option value="gram">Gramática HSK 2 y textos para leer</option>
+      <option value="hsk2">Solo palabras nuevas de HSK 2</option>
+      <option value="hsk1">Solo vocabulario HSK 1</option>
+      <option value="clase">Todo lo visto en clase</option>
+      <option value="todo">Todo (clase + HSK)</option>
+    </select>
+  </label>
+  <label>Tipo
+    <select id="o-tipo">
+      <option value="todo">Palabras y frases</option>
+      <option value="w">Solo palabras</option>
+      <option value="f">Solo frases</option>
+    </select>
+  </label>
+  <label>Clase
+    <select id="o-clase"><option value="">Todas</option></select>
+  </label>
+  <label>Orden
+    <select id="o-orden">
+      <option value="clase">Cronológico (como lo vimos)</option>
+      <option value="tema">Por tema HSK</option>
+      <option value="azar">Mezclado</option>
+    </select>
+  </label>
+  <label>Densidad
+    <select id="o-dens">
+      <option value="d1">Normal (más grande)</option>
+      <option value="d2" selected>Compacta (ahorra papel)</option>
+      <option value="d3">Muy compacta</option>
+    </select>
+  </label>
+  <label>Filas por ítem
+    <select id="o-rows"><option>1</option><option>2</option><option>3</option></select>
+  </label>
+  <label><input type="checkbox" id="o-fill" checked> Llenar la fila con copias</label>
+  <label><input type="checkbox" id="o-trace"> Calcar la primera copia (gris)</label>
+  <label><input type="checkbox" id="o-py" checked> Pinyin</label>
+  <label><input type="checkbox" id="o-es" checked> Traducción</label>
+  <label><input type="checkbox" id="o-mark" checked> Marcas (HSK / nueva)</label>
+  <span class="count" id="count"></span>
+  <button onclick="window.print()">🖨️ Imprimir</button>
+</div>
+
+<div class="sheet">
+  <div id="items"><div class="msg">Cargando la clase…</div></div>
+  <div class="foot">chino.basti.cl · Basti</div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const HAN = /[\u3400-\u9fff]/;
+// orden de los temas HSK (los mismos de las páginas /hsk1/ y /hsk2/)
+const TEMA1 = ['Pronombres y saludos', 'Identidad: 是 y 叫', 'Familia y personas', 'Números y dinero', 'Fechas y días', 'La hora', 'Clasificadores y demostrativos', 'Partículas 的 / 了 / 吗 / 呢', 'Adverbios y 和', 'Interrogativos', 'Existencia y ubicación', 'Verbos modales y gustos', 'Acciones y rutina', 'Clima, comida y cosas'];
+const TEMA2 = ['Verbos', 'Adjetivos', 'Objetos', 'Lugares', 'Posición y dirección', 'Comida y bebida', 'Deportes y actividades', 'Colores', 'Cuerpo', 'Personas', 'Familia', 'Tiempo', 'Transporte', 'Ropa', 'Números', 'Pronombres', 'Adverbios', 'Conjunciones', 'Partículas y clasificadores', 'Expresiones'];
+let DATA = [];
+
+const esc = t => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const nChars = hz => [...hz].filter(c => HAN.test(c)).length;
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+function filtered() {
+  const que = $('o-que').value, tipo = $('o-tipo').value, clase = $('o-clase').value;
+  let list = DATA.filter(it => {
+    if (que === 'hsk12' && !it.h) return false;
+    if (que === 'hsk12f' && !(it.h || (it.t === 'f' && it.kw))) return false;
+    if (que === 'hsk2f' && !(it.t === 'f' && it.kw)) return false;
+    if (que === 'gram' && !['Gramática', 'Lecturas'].includes(it.kg)) return false;
+    if (que === 'hsk2' && it.h !== 2) return false;
+    if (que === 'hsk1' && it.h !== 1) return false;
+    if (que === 'clase' && !it.c) return false;
+    if (clase && it.c !== clase) return false;
+    if (tipo !== 'todo' && it.t !== tipo) return false;
+    return true;
+  });
+  const orden = $('o-orden').value;
+  if (orden === 'tema') {
+    const kwKey = it => ['Gramática', 'Lecturas'].includes(it.kg) ? '' : (it.kw || '');   // gramática y textos: en el orden en que están escritos
+    const idx = (arr, g) => { const i = arr.indexOf(g); return i < 0 ? 40 : i; };
+    const rank = it => it.h === 1 ? 100 + idx(TEMA1, it.g) : it.h === 2 ? 200 + idx(TEMA2, it.g)
+      : it.kg === 'Gramática' ? 380 : it.kg === 'Lecturas' ? 390 : it.kw ? 300 + idx(TEMA2, it.kg) : 400;
+    list = list.map((it, i) => [it, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || (a[0].g || '').localeCompare(b[0].g || '') || kwKey(a[0]).localeCompare(kwKey(b[0])) || a[1] - b[1]).map(x => x[0]);
+  } else if (orden === 'azar') list = shuffle(list.slice());
+  return list;
+}
+
+function render() {
+  const list = filtered(), rows = +$('o-rows').value, orden = $('o-orden').value;
+  const box = $('items'); box.innerHTML = '';
+  let lastHead = null, grid = null, n = 0, html = '';
+  const head = it => orden === 'azar' ? 'Práctica mezclada'
+    : orden === 'tema' ? (it.h ? `HSK ${it.h} · ${it.g}` : it.kg === 'Gramática' ? `Gramática HSK 2 · ${it.kw}` : it.kg === 'Lecturas' ? 'Textos cortos para leer y copiar'
+        : it.kw ? `Frases con palabras de HSK 2 · ${it.kg}` : 'Frases y palabras de clase')
+    : $('o-que').value.startsWith('hsk') ? (it.c ? it.s : 'Todavía no vistas en clase')   // las palabras HSK saltan entre clases: agrupar solo por clase
+    : (it.c ? `${it.s} · ${it.sec}` : 'Todavía no vistas en clase');
+  const flush = () => { if (grid) box.appendChild(grid); };
+  list.forEach(it => {
+    const h = head(it);
+    if (h !== lastHead) {
+      flush();
+      const el = document.createElement('h2'); el.textContent = h; box.appendChild(el);
+      grid = document.createElement('div'); grid.className = 'grid'; lastHead = h;
+    }
+    // la fila se llena con copias del ítem: un carácter suelto tiene varias casillas para repetirlo
+    const chars = [...it.hz].filter(c => HAN.test(c));
+    const dens = $('o-dens').value === 'd1' ? 0 : $('o-dens').value === 'd2' ? 1 : 2;
+    const perRow = (nChars(it.hz) > 4 ? [16, 18, 21] : [7, 6, 5])[dens];
+    const copies = $('o-fill').checked ? Math.max(1, Math.floor(perRow / chars.length)) : 1;
+    const copy = cls => chars.map(c => `<div class="cell${cls}">${c}</div>`).join('');
+    const cells = copy(' g') + copy('').repeat(copies - 1);   // .g = la primera copia (la que se calca)
+    const blank = copy('').repeat(copies);
+    const row = `<div class="row">${cells}</div>` + `<div class="row">${blank}</div>`.repeat(rows - 1);
+    const isNew = !it.c && it.s.startsWith('HSK');
+    const div = document.createElement('div');
+    div.className = 'item ' + (nChars(it.hz) > 4 ? 'f' : 'w');
+    div.innerHTML =
+      `<div class="head"><div class="py"><span class="n">${++n}.</span>${esc(it.py)}` +
+      (it.h && orden !== 'tema' ? `<span class="lvl">HSK ${it.h}</span>` : '') + (isNew ? `<span class="new">nueva</span>` : '') + (it.e ? `<span class="new" title="Frase escrita por Claude, no de la profe">ejemplo</span>` : '') + `</div>` +
+      `<div class="hanzi">${esc(it.hz)}</div><div class="es">${esc(it.es)}</div></div>${row}`;
+    grid.appendChild(div);
+  });
+  flush();
+  const px = document.querySelector('.sheet').getBoundingClientRect().height;
+  const nuevas = list.filter(i => !i.c && i.s.startsWith('HSK')).length;
+  $('count').textContent = `${list.length} ítems · ~${Math.max(1, Math.round(px / 37.795 / 26.5))} páginas` + (nuevas ? ` · ${nuevas} aún no vistas en clase` : '');
+}
+
+async function init() {
+  const res = await fetch('/practica-data.json');
+  if (!res.ok) { $('items').innerHTML = '<div class="msg">No pude cargar los datos de práctica.</div>'; return; }
+  DATA = await res.json();
+  // frases de clase que usan una palabra de HSK 2 (2+ caracteres, para evitar falsos positivos con 了, 过…)
+  const h2 = DATA.filter(i => i.h === 2 && nChars(i.hz) > 1).sort((a, b) => b.hz.length - a.hz.length);
+  DATA.forEach(i => { if (i.t === 'f' && !i.h && !i.kw) { const w = h2.find(w => i.hz.includes(w.hz)); if (w) { i.kw = w.hz; i.kg = w.g; } } });
+  // clases disponibles, en orden cronológico
+  const clases = [...new Map(DATA.filter(i => i.c).map(i => [i.c, i.s])).entries()];
+  clases.forEach(([slug, label]) => { const o = document.createElement('option'); o.value = slug; o.textContent = label; $('o-clase').appendChild(o); });
+  // ?clase=09 (o basico3/clase05) abre esa clase
+  const q = new URLSearchParams(location.search);
+  const c = q.get('clase');
+  if (c) {
+    const slug = /^\d+$/.test(c) ? 'intermedio1/clase' + c.padStart(2, '0') : c;
+    if (clases.some(x => x[0] === slug)) { $('o-clase').value = slug; $('o-que').value = 'clase'; }
+  }
+  $('o-orden').value = $('o-que').value.startsWith('hsk') ? 'tema' : 'clase';
+  render();
+}
+
+// los modos HSK se leen mejor agrupados por tema; los de clase, en el orden en que se vieron
+$('o-que').addEventListener('change', () => { $('o-orden').value = $('o-que').value.startsWith('hsk') ? 'tema' : 'clase'; });
+$('o-dens').addEventListener('change', () => { document.body.classList.remove('d2', 'd3'); if ($('o-dens').value !== 'd1') document.body.classList.add($('o-dens').value); render(); });
+document.body.classList.add('d2');   // por defecto compacta: menos hojas
+['o-que', 'o-tipo', 'o-clase', 'o-orden', 'o-rows', 'o-fill'].forEach(id => $(id).addEventListener('change', render));
+$('o-trace').addEventListener('change', e => document.body.classList.toggle('trace', e.target.checked));
+$('o-py').addEventListener('change', e => document.body.classList.toggle('no-py', !e.target.checked));
+$('o-es').addEventListener('change', e => document.body.classList.toggle('no-es', !e.target.checked));
+$('o-mark').addEventListener('change', e => document.body.classList.toggle('no-mark', !e.target.checked));
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,1055 @@
+[
+ {
+  "k": "绿茶",
+  "hz": "我喜欢喝绿茶，不喜欢喝红茶。",
+  "py": "wǒ xǐ huān hē lǜ chá, bù xǐ huān hē hóng chá.",
+  "es": "Me gusta el té verde, no me gusta el té negro."
+ },
+ {
+  "k": "红茶",
+  "hz": "你喝红茶还是绿茶？",
+  "py": "nǐ hē hóng chá hái shì lǜ chá?",
+  "es": "¿Tomas té negro o té verde?"
+ },
+ {
+  "k": "奶茶",
+  "hz": "我想喝一杯奶茶。",
+  "py": "wǒ xiǎng hē yì bēi nǎi chá.",
+  "es": "Quiero tomar un té con leche."
+ },
+ {
+  "k": "高中",
+  "hz": "他在高中学习，明年要上大学。",
+  "py": "tā zài gāo zhōng xué xí, míng nián yào shàng dà xué.",
+  "es": "Estudia en la secundaria, el próximo año irá a la universidad."
+ },
+ {
+  "k": "前面",
+  "hz": "请问，学校前面有药店吗？",
+  "py": "qǐng wèn, xué xiào qián miàn yǒu yào diàn ma?",
+  "es": "Disculpe, ¿hay una farmacia delante del colegio?"
+ },
+ {
+  "k": "药店",
+  "hz": "我在药店买了一些药。",
+  "py": "wǒ zài yào diàn mǎi le yì xiē yào.",
+  "es": "Compré unos remedios en la farmacia."
+ },
+ {
+  "k": "跳舞",
+  "hz": "雅可喜欢跳舞，我喜欢踢足球。",
+  "py": "yǎ kě xǐ huān tiào wǔ, wǒ xǐ huān tī zú qiú.",
+  "es": "A Yaco le gusta bailar y a mí jugar fútbol."
+ },
+ {
+  "k": "裤子",
+  "hz": "这条裤子太长了，我想买一条短的。",
+  "py": "zhè tiáo kù zi tài cháng le, wǒ xiǎng mǎi yì tiáo duǎn de.",
+  "es": "Estos pantalones son muy largos, quiero comprar unos más cortos."
+ },
+ {
+  "k": "本子",
+  "hz": "我在本子上写汉字。",
+  "py": "wǒ zài běn zi shàng xiě hàn zì.",
+  "es": "Escribo caracteres en el cuaderno."
+ },
+ {
+  "k": "回去",
+  "hz": "太晚了，我们回去吧。",
+  "py": "tài wǎn le, wǒ men huí qù ba.",
+  "es": "Ya es muy tarde, volvamos."
+ },
+ {
+  "k": "为什么",
+  "hz": "你为什么不去踢足球？",
+  "py": "nǐ wèi shén me bú qù tī zú qiú?",
+  "es": "¿Por qué no vas a jugar fútbol?"
+ },
+ {
+  "k": "为什么",
+  "hz": "为什么你不高兴？",
+  "py": "wèi shén me nǐ bù gāo xìng?",
+  "es": "¿Por qué no estás contento?"
+ },
+ {
+  "k": "肉",
+  "hz": "我不吃肉，我喜欢吃水果和鱼。",
+  "py": "wǒ bù chī ròu, wǒ xǐ huān chī shuǐ guǒ hé yú.",
+  "es": "No como carne, me gusta la fruta y el pescado."
+ },
+ {
+  "k": "鱼",
+  "hz": "这条鱼多少钱？",
+  "py": "zhè tiáo yú duō shǎo qián?",
+  "es": "¿Cuánto cuesta este pescado?"
+ },
+ {
+  "k": "帮忙",
+  "hz": "请你帮忙开一下门。",
+  "py": "qǐng nǐ bāng máng kāi yí xià mén.",
+  "es": "Por favor, ayúdame a abrir la puerta."
+ },
+ {
+  "k": "帮",
+  "hz": "他不会做，我来帮他。",
+  "py": "tā bú huì zuò, wǒ lái bāng tā.",
+  "es": "Él no sabe hacerlo, yo lo ayudo."
+ },
+ {
+  "k": "经常",
+  "hz": "他经常去图书馆看书。",
+  "py": "tā jīng cháng qù tú shū guǎn kàn shū.",
+  "es": "Va seguido a la biblioteca a leer."
+ },
+ {
+  "k": "那么",
+  "hz": "今天没有昨天那么冷。",
+  "py": "jīn tiān méi yǒu zuó tiān nà me lěng.",
+  "es": "Hoy no hace tanto frío como ayer."
+ },
+ {
+  "k": "外国",
+  "hz": "我有一个外国朋友，他在北京工作。",
+  "py": "wǒ yǒu yí gè wài guó péng yǒu, tā zài běi jīng gōng zuò.",
+  "es": "Tengo un amigo extranjero que trabaja en Beijing."
+ },
+ {
+  "k": "白色",
+  "hz": "今天她穿白色的衣服。",
+  "py": "jīn tiān tā chuān bái sè de yī fú.",
+  "es": "Hoy ella lleva ropa blanca."
+ },
+ {
+  "k": "拿",
+  "hz": "请拿一下那本书。",
+  "py": "qǐng ná yí xià nà běn shū.",
+  "es": "Alcánzame ese libro, por favor."
+ },
+ {
+  "k": "饭馆",
+  "hz": "我们去那家饭馆吃饭吧。",
+  "py": "wǒ men qù nà jiā fàn guǎn chī fàn ba.",
+  "es": "Vamos a comer a ese restaurante."
+ },
+ {
+  "k": "爱好",
+  "hz": "你的爱好是什么？我的爱好是踢足球。",
+  "py": "nǐ de ài hào shì shén me? wǒ de ài hào shì tī zú qiú.",
+  "es": "¿Cuál es tu afición? Mi afición es jugar fútbol."
+ },
+ {
+  "k": "不好意思",
+  "hz": "不好意思，我来晚了。",
+  "py": "bù hǎo yì sī, wǒ lái wǎn le.",
+  "es": "Perdón, llegué tarde."
+ },
+ {
+  "k": "车站",
+  "hz": "车站离这儿不远，走路十分钟。",
+  "py": "chē zhàn lí zhèr bù yuǎn, zǒu lù shí fēn zhōng.",
+  "es": "La estación queda cerca, a diez minutos caminando."
+ },
+ {
+  "k": "出国",
+  "hz": "他想出国学习汉语。",
+  "py": "tā xiǎng chū guó xué xí hàn yǔ.",
+  "es": "Quiere ir al extranjero a estudiar chino."
+ },
+ {
+  "k": "出来",
+  "hz": "他从房间里出来了。",
+  "py": "tā cóng fáng jiān lǐ chū lái le.",
+  "es": "Salió de la pieza."
+ },
+ {
+  "k": "出门",
+  "hz": "我每天早上八点出门。",
+  "py": "wǒ měi tiān zǎo shàng bā diǎn chū mén.",
+  "es": "Salgo de casa todos los días a las ocho."
+ },
+ {
+  "k": "词",
+  "hz": "这个词是什么意思？",
+  "py": "zhè ge cí shì shén me yì si?",
+  "es": "¿Qué significa esta palabra?"
+ },
+ {
+  "k": "意思",
+  "hz": "你说的是什么意思？",
+  "py": "nǐ shuō de shì shén me yì si?",
+  "es": "¿Qué quieres decir con eso?"
+ },
+ {
+  "k": "从小",
+  "hz": "他从小就喜欢踢足球。",
+  "py": "tā cóng xiǎo jiù xǐ huān tī zú qiú.",
+  "es": "Desde pequeño le gusta jugar fútbol."
+ },
+ {
+  "k": "打车",
+  "hz": "我们打车去机场吧。",
+  "py": "wǒ men dǎ chē qù jī chǎng ba.",
+  "es": "Tomemos un taxi al aeropuerto."
+ },
+ {
+  "k": "打开",
+  "hz": "请打开书，看第五课。",
+  "py": "qǐng dǎ kāi shū, kàn dì wǔ kè.",
+  "es": "Abran el libro, miren la lección cinco."
+ },
+ {
+  "k": "懂",
+  "hz": "老师说的话，我都懂。",
+  "py": "lǎo shī shuō de huà, wǒ dōu dǒng.",
+  "es": "Entiendo todo lo que dice la profe."
+ },
+ {
+  "k": "告诉",
+  "hz": "请你告诉我，医院在哪儿。",
+  "py": "qǐng nǐ gào sù wǒ, yī yuàn zài nǎr.",
+  "es": "Dime, por favor, dónde está el hospital."
+ },
+ {
+  "k": "个子",
+  "hz": "阿隆索的个子很高，我的个子不太高。",
+  "py": "ā lóng suǒ de gè zi hěn gāo, wǒ de gè zi bú tài gāo.",
+  "es": "Alonso es muy alto, yo no soy tan alto."
+ },
+ {
+  "k": "跟",
+  "hz": "我跟朋友一起去看电影。",
+  "py": "wǒ gēn péng yǒu yì qǐ qù kàn diàn yǐng.",
+  "es": "Voy con un amigo a ver una película."
+ },
+ {
+  "k": "公交车",
+  "hz": "我每天坐公交车去学校。",
+  "py": "wǒ měi tiān zuò gōng jiāo chē qù xué xiào.",
+  "es": "Voy en bus al colegio todos los días."
+ },
+ {
+  "k": "过来",
+  "hz": "你过来一下，我有话跟你说。",
+  "py": "nǐ guò lái yí xià, wǒ yǒu huà gēn nǐ shuō.",
+  "es": "Ven un momento, tengo algo que decirte."
+ },
+ {
+  "k": "过年",
+  "hz": "过年的时候，我们都回家。",
+  "py": "guò nián de shí hòu, wǒ men dōu huí jiā.",
+  "es": "En Año Nuevo todos volvemos a casa."
+ },
+ {
+  "k": "过去",
+  "hz": "你过去看看他在哪儿。",
+  "py": "nǐ guò qù kàn kàn tā zài nǎr.",
+  "es": "Ve a ver dónde está."
+ },
+ {
+  "k": "画",
+  "hz": "我妹妹喜欢画画。",
+  "py": "wǒ mèi mèi xǐ huān huà huà.",
+  "es": "A mi hermana le gusta dibujar."
+ },
+ {
+  "k": "机票",
+  "hz": "我已经买了去北京的机票。",
+  "py": "wǒ yǐ jīng mǎi le qù běi jīng de jī piào.",
+  "es": "Ya compré el pasaje a Beijing."
+ },
+ {
+  "k": "记得",
+  "hz": "你还记得他的名字吗？",
+  "py": "nǐ hái jì de tā de míng zì ma?",
+  "es": "¿Todavía recuerdas su nombre?"
+ },
+ {
+  "k": "进去",
+  "hz": "外面很冷，快进去吧。",
+  "py": "wài miàn hěn lěng, kuài jìn qù ba.",
+  "es": "Afuera hace frío, entra rápido."
+ },
+ {
+  "k": "酒店",
+  "hz": "我们住的酒店在火车站旁边。",
+  "py": "wǒ men zhù de jiǔ diàn zài huǒ chē zhàn páng biān.",
+  "es": "El hotel donde nos alojamos está junto a la estación de tren."
+ },
+ {
+  "k": "开学",
+  "hz": "下个星期就要开学了。",
+  "py": "xià gè xīng qī jiù yào kāi xué le.",
+  "es": "La próxima semana empiezan las clases."
+ },
+ {
+  "k": "快乐",
+  "hz": "祝你生日快乐！",
+  "py": "zhù nǐ shēng rì kuài lè!",
+  "es": "¡Feliz cumpleaños!"
+ },
+ {
+  "k": "快要",
+  "hz": "火车快要开了，我们快走吧。",
+  "py": "huǒ chē kuài yào kāi le, wǒ men kuài zǒu ba.",
+  "es": "El tren está por salir, vamos rápido."
+ },
+ {
+  "k": "慢",
+  "hz": "你说得太快了，请说慢一点儿。",
+  "py": "nǐ shuō de tài kuài le, qǐng shuō màn yì diǎnr.",
+  "es": "Hablas muy rápido, habla más lento por favor."
+ },
+ {
+  "k": "没意思",
+  "hz": "这个电影没意思，我想睡觉。",
+  "py": "zhè ge diàn yǐng méi yì si, wǒ xiǎng shuì jiào.",
+  "es": "Esta película es aburrida, quiero dormir."
+ },
+ {
+  "k": "有意思",
+  "hz": "这本书很有意思。",
+  "py": "zhè běn shū hěn yǒu yì si.",
+  "es": "Este libro es muy interesante."
+ },
+ {
+  "k": "门票",
+  "hz": "公园的门票是五十块。",
+  "py": "gōng yuán de mén piào shì wǔ shí kuài.",
+  "es": "La entrada al parque cuesta cincuenta."
+ },
+ {
+  "k": "那样",
+  "hz": "你说得对，那样做很好。",
+  "py": "nǐ shuō de duì, nà yàng zuò hěn hǎo.",
+  "es": "Tienes razón, hacerlo así está bien."
+ },
+ {
+  "k": "这样",
+  "hz": "我们这样做，好不好？",
+  "py": "wǒ men zhè yàng zuò, hǎo bù hǎo?",
+  "es": "¿Lo hacemos así, está bien?"
+ },
+ {
+  "k": "男孩儿",
+  "hz": "那个男孩儿和那个女孩儿是同学。",
+  "py": "nà ge nán háir hé nà ge nǚ háir shì tóng xué.",
+  "es": "Ese niño y esa niña son compañeros."
+ },
+ {
+  "k": "女孩儿",
+  "hz": "这个女孩儿的头发很长。",
+  "py": "zhè ge nǚ háir de tóu fà hěn cháng.",
+  "es": "Esta niña tiene el pelo largo."
+ },
+ {
+  "k": "票",
+  "hz": "我买了两张火车票。",
+  "py": "wǒ mǎi le liǎng zhāng huǒ chē piào.",
+  "es": "Compré dos boletos de tren."
+ },
+ {
+  "k": "起来",
+  "hz": "太晚了，快起来吧！",
+  "py": "tài wǎn le, kuài qǐ lái ba!",
+  "es": "¡Ya es tarde, levántate!"
+ },
+ {
+  "k": "让",
+  "hz": "妈妈不让我玩儿手机。",
+  "py": "mā mā bú ràng wǒ wánr shǒu jī.",
+  "es": "Mamá no me deja jugar con el celular."
+ },
+ {
+  "k": "上来",
+  "hz": "他从楼下上来了。",
+  "py": "tā cóng lóu xià shàng lái le.",
+  "es": "Subió desde el primer piso."
+ },
+ {
+  "k": "下来",
+  "hz": "他从二楼下来了。",
+  "py": "tā cóng èr lóu xià lái le.",
+  "es": "Bajó del segundo piso."
+ },
+ {
+  "k": "下去",
+  "hz": "我们下去看看吧。",
+  "py": "wǒ men xià qù kàn kàn ba.",
+  "es": "Bajemos a ver."
+ },
+ {
+  "k": "上网",
+  "hz": "我想上网买一本书。",
+  "py": "wǒ xiǎng shàng wǎng mǎi yì běn shū.",
+  "es": "Quiero comprar un libro por internet."
+ },
+ {
+  "k": "网上",
+  "hz": "我在网上买了一件衣服。",
+  "py": "wǒ zài wǎng shàng mǎi le yí jiàn yī fú.",
+  "es": "Compré una ropa por internet."
+ },
+ {
+  "k": "事情",
+  "hz": "这件事情我不知道。",
+  "py": "zhè jiàn shì qíng wǒ bù zhī dào.",
+  "es": "No sé nada de este asunto."
+ },
+ {
+  "k": "书包",
+  "hz": "我的书包里有三本书。",
+  "py": "wǒ de shū bāo lǐ yǒu sān běn shū.",
+  "es": "En mi mochila hay tres libros."
+ },
+ {
+  "k": "虽然",
+  "hz": "虽然今天很冷，但是我想去跑步。",
+  "py": "suī rán jīn tiān hěn lěng, dàn shì wǒ xiǎng qù pǎo bù.",
+  "es": "Aunque hoy hace frío, quiero ir a correr."
+ },
+ {
+  "k": "疼",
+  "hz": "我头疼，不想吃饭。",
+  "py": "wǒ tóu téng, bù xiǎng chī fàn.",
+  "es": "Me duele la cabeza, no quiero comer."
+ },
+ {
+  "k": "题",
+  "hz": "这个题我不会做。",
+  "py": "zhè ge tí wǒ bú huì zuò.",
+  "es": "No sé resolver este problema."
+ },
+ {
+  "k": "完",
+  "hz": "我写完作业了。",
+  "py": "wǒ xiě wán zuò yè le.",
+  "es": "Terminé la tarea."
+ },
+ {
+  "k": "往",
+  "hz": "请往前走，医院在右边。",
+  "py": "qǐng wǎng qián zǒu, yī yuàn zài yòu biān.",
+  "es": "Siga hacia adelante, el hospital está a la derecha."
+ },
+ {
+  "k": "位",
+  "hz": "请问，您几位？",
+  "py": "qǐng wèn, nín jǐ wèi?",
+  "es": "Disculpe, ¿cuántas personas son?"
+ },
+ {
+  "k": "希望",
+  "hz": "我希望明天不下雨。",
+  "py": "wǒ xī wàng míng tiān bú xià yǔ.",
+  "es": "Espero que mañana no llueva."
+ },
+ {
+  "k": "小孩儿",
+  "hz": "那个小孩儿很可爱，他在笑。",
+  "py": "nà ge xiǎo háir hěn kě ài, tā zài xiào.",
+  "es": "Ese niño es muy tierno, se está riendo."
+ },
+ {
+  "k": "笑",
+  "hz": "她一说话，大家都笑了。",
+  "py": "tā yì shuō huà, dà jiā dōu xiào le.",
+  "es": "Apenas habló, todos se rieron."
+ },
+ {
+  "k": "姓名",
+  "hz": "请在这儿写你的姓名。",
+  "py": "qǐng zài zhèr xiě nǐ de xìng míng.",
+  "es": "Escribe aquí tu nombre completo."
+ },
+ {
+  "k": "爷爷",
+  "hz": "我爷爷今年七十岁了。",
+  "py": "wǒ yé yé jīn nián qī shí suì le.",
+  "es": "Mi abuelo tiene setenta años este año."
+ },
+ {
+  "k": "一会儿",
+  "hz": "请你等一会儿。",
+  "py": "qǐng nǐ děng yí huìr.",
+  "es": "Espere un momento, por favor."
+ },
+ {
+  "k": "阴",
+  "hz": "今天是阴天，可能会下雨。",
+  "py": "jīn tiān shì yīn tiān, kě néng huì xià yǔ.",
+  "es": "Hoy está nublado, puede que llueva."
+ },
+ {
+  "k": "准备",
+  "hz": "我要准备明天的考试。",
+  "py": "wǒ yào zhǔn bèi míng tiān de kǎo shì.",
+  "es": "Voy a preparar el examen de mañana."
+ },
+ {
+  "k": "机场",
+  "hz": "从这儿到机场要一个小时。",
+  "py": "cóng zhèr dào jī chǎng yào yí gè xiǎo shí.",
+  "es": "De aquí al aeropuerto se demora una hora."
+ },
+ {
+  "k": "外面",
+  "hz": "外面很冷，多穿一件衣服。",
+  "py": "wài miàn hěn lěng, duō chuān yí jiàn yī fú.",
+  "es": "Afuera hace frío, ponte una prenda más."
+ },
+ {
+  "k": "就",
+  "hz": "我八点就起床了，他十点才起床。",
+  "py": "wǒ bā diǎn jiù qǐ chuáng le, tā shí diǎn cái qǐ chuáng.",
+  "es": "Yo me levanté a las ocho, él recién a las diez."
+ },
+ {
+  "k": "不错",
+  "hz": "你的汉语说得不错！",
+  "py": "nǐ de hàn yǔ shuō de bú cuò!",
+  "es": "¡Hablas bastante bien chino!"
+ },
+ {
+  "k": "可能",
+  "hz": "明天可能会下雨。",
+  "py": "míng tiān kě néng huì xià yǔ.",
+  "es": "Mañana puede que llueva."
+ },
+ {
+  "k": "考试",
+  "hz": "下个星期有汉语考试。",
+  "py": "xià gè xīng qī yǒu hàn yǔ kǎo shì.",
+  "es": "La próxima semana hay examen de chino."
+ },
+ {
+  "k": "洗手间",
+  "hz": "请问，洗手间在二楼吗？",
+  "py": "qǐng wèn, xǐ shǒu jiān zài èr lóu ma?",
+  "es": "Disculpe, ¿el baño está en el segundo piso?"
+ },
+ {
+  "k": "次",
+  "hz": "我去过两次北京。",
+  "py": "wǒ qù guò liǎng cì běi jīng.",
+  "es": "He ido dos veces a Beijing."
+ },
+ {
+  "k": "错",
+  "hz": "对不起，我写错了。",
+  "py": "duì bù qǐ, wǒ xiě cuò le.",
+  "es": "Perdón, escribí mal."
+ },
+ {
+  "k": "介绍",
+  "hz": "请你介绍一下你自己。",
+  "py": "qǐng nǐ jiè shào yí xià nǐ zì jǐ.",
+  "es": "Preséntate, por favor."
+ },
+ {
+  "k": "进来",
+  "hz": "老师进来了，我们快坐好。",
+  "py": "lǎo shī jìn lái le, wǒ men kuài zuò hǎo.",
+  "es": "La profe entró, siéntense rápido."
+ },
+ {
+  "k": "进",
+  "hz": "请进，请坐。",
+  "py": "qǐng jìn, qǐng zuò.",
+  "es": "Pase, siéntese."
+ },
+ {
+  "k": "考",
+  "hz": "我哥哥考上大学了。",
+  "py": "wǒ gē gē kǎo shàng dà xué le.",
+  "es": "Mi hermano entró a la universidad."
+ },
+ {
+  "k": "快",
+  "hz": "火车很快，两个小时就到了。",
+  "py": "huǒ chē hěn kuài, liǎng gè xiǎo shí jiù dào le.",
+  "es": "El tren es rápido, en dos horas se llega."
+ },
+ {
+  "k": "离",
+  "hz": "我家离学校很近。",
+  "py": "wǒ jiā lí xué xiào hěn jìn.",
+  "es": "Mi casa está cerca del colegio."
+ },
+ {
+  "k": "路上",
+  "hz": "在路上，我看见了一只小猫。",
+  "py": "zài lù shàng, wǒ kàn jiàn le yì zhī xiǎo māo.",
+  "es": "En el camino vi un gatito."
+ },
+ {
+  "k": "门",
+  "hz": "请关门，外面很冷。",
+  "py": "qǐng guān mén, wài miàn hěn lěng.",
+  "es": "Cierra la puerta, afuera hace frío."
+ },
+ {
+  "k": "门口",
+  "hz": "我在学校门口等你。",
+  "py": "wǒ zài xué xiào mén kǒu děng nǐ.",
+  "es": "Te espero en la entrada del colegio."
+ },
+ {
+  "k": "奶奶",
+  "hz": "我奶奶今年八十岁了。",
+  "py": "wǒ nǎi nǎi jīn nián bā shí suì le.",
+  "es": "Mi abuela tiene ochenta años este año."
+ },
+ {
+  "k": "鸟",
+  "hz": "那只鸟在唱歌。",
+  "py": "nà zhǐ niǎo zài chàng gē.",
+  "es": "Ese pájaro está cantando."
+ },
+ {
+  "k": "上去",
+  "hz": "你先上去，我一会儿就来。",
+  "py": "nǐ xiān shàng qù, wǒ yí huìr jiù lái.",
+  "es": "Sube tú primero, yo voy en un ratito."
+ },
+ {
+  "k": "万",
+  "hz": "这个手机一万块钱。",
+  "py": "zhè ge shǒu jī yí wàn kuài qián.",
+  "es": "Este celular cuesta diez mil."
+ },
+ {
+  "k": "忘",
+  "hz": "我忘了带手机。",
+  "py": "wǒ wàng le dài shǒu jī.",
+  "es": "Me olvidé de traer el celular."
+ },
+ {
+  "k": "洗",
+  "hz": "吃饭以前要洗手。",
+  "py": "chī fàn yǐ qián yào xǐ shǒu.",
+  "es": "Antes de comer hay que lavarse las manos."
+ },
+ {
+  "k": "小时候",
+  "hz": "我小时候喜欢踢足球。",
+  "py": "wǒ xiǎo shí hòu xǐ huān tī zú qiú.",
+  "es": "De niño me gustaba jugar fútbol."
+ },
+ {
+  "k": "姓",
+  "hz": "您贵姓？我姓王。",
+  "py": "nín guì xìng? wǒ xìng wáng.",
+  "es": "¿Cuál es su apellido? Me apellido Wang."
+ },
+ {
+  "k": "远",
+  "hz": "学校离我家不远。",
+  "py": "xué xiào lí wǒ jiā bù yuǎn.",
+  "es": "El colegio no está lejos de mi casa."
+ },
+ {
+  "k": "着",
+  "hz": "门开着，你进来吧。",
+  "py": "mén kāi zhe, nǐ jìn lái ba.",
+  "es": "La puerta está abierta, entra."
+ },
+ {
+  "k": "比",
+  "hz": "他比我高。",
+  "py": "tā bǐ wǒ gāo.",
+  "es": "Él es más alto que yo.",
+  "gram": true
+ },
+ {
+  "k": "比",
+  "hz": "今天比昨天冷。",
+  "py": "jīn tiān bǐ zuó tiān lěng.",
+  "es": "Hoy hace más frío que ayer.",
+  "gram": true
+ },
+ {
+  "k": "比",
+  "hz": "这件衣服比那件贵。",
+  "py": "zhè jiàn yī fú bǐ nà jiàn guì.",
+  "es": "Esta prenda es más cara que aquella.",
+  "gram": true
+ },
+ {
+  "k": "比",
+  "hz": "哥哥比我大三岁。",
+  "py": "gē gē bǐ wǒ dà sān suì.",
+  "es": "Mi hermano es tres años mayor que yo.",
+  "gram": true
+ },
+ {
+  "k": "比",
+  "hz": "妹妹比我矮一点儿。",
+  "py": "mèi mèi bǐ wǒ ǎi yì diǎnr.",
+  "es": "Mi hermana es un poco más baja que yo.",
+  "gram": true
+ },
+ {
+  "k": "没有",
+  "hz": "我的汉语没有他好。",
+  "py": "wǒ de hàn yǔ méi yǒu tā hǎo.",
+  "es": "Mi chino no es tan bueno como el suyo.",
+  "gram": true
+ },
+ {
+  "k": "了",
+  "hz": "我昨天买了一个新手机。",
+  "py": "wǒ zuó tiān mǎi le yí gè xīn shǒu jī.",
+  "es": "Ayer compré un celular nuevo.",
+  "gram": true
+ },
+ {
+  "k": "了",
+  "hz": "天气热了。",
+  "py": "tiān qì rè le.",
+  "es": "Ya hace calor.",
+  "gram": true
+ },
+ {
+  "k": "了",
+  "hz": "我吃了饭就去学校。",
+  "py": "wǒ chī le fàn jiù qù xué xiào.",
+  "es": "En cuanto como, voy al colegio.",
+  "gram": true
+ },
+ {
+  "k": "过",
+  "hz": "你去过北京吗？",
+  "py": "nǐ qù guò běi jīng ma?",
+  "es": "¿Has ido a Beijing?",
+  "gram": true
+ },
+ {
+  "k": "过",
+  "hz": "我没吃过榴莲。",
+  "py": "wǒ méi chī guò liú lián.",
+  "es": "Nunca he comido durián.",
+  "gram": true
+ },
+ {
+  "k": "着",
+  "hz": "他手里拿着一本书。",
+  "py": "tā shǒu lǐ ná zhe yì běn shū.",
+  "es": "Tiene un libro en la mano.",
+  "gram": true
+ },
+ {
+  "k": "着",
+  "hz": "他在门口站着。",
+  "py": "tā zài mén kǒu zhàn zhe.",
+  "es": "Está parado en la entrada.",
+  "gram": true
+ },
+ {
+  "k": "得",
+  "hz": "他说得很好。",
+  "py": "tā shuō de hěn hǎo.",
+  "es": "Él habla muy bien.",
+  "gram": true
+ },
+ {
+  "k": "得",
+  "hz": "她唱得非常好听。",
+  "py": "tā chàng de fēi cháng hǎo tīng.",
+  "es": "Ella canta muy lindo.",
+  "gram": true
+ },
+ {
+  "k": "得",
+  "hz": "你跑得真快！",
+  "py": "nǐ pǎo de zhēn kuài!",
+  "es": "¡Corres muy rápido!",
+  "gram": true
+ },
+ {
+  "k": "得",
+  "hz": "我写得不太好。",
+  "py": "wǒ xiě de bú tài hǎo.",
+  "es": "No escribo muy bien.",
+  "gram": true
+ },
+ {
+  "k": "得",
+  "hz": "他汉语说得比我好。",
+  "py": "tā hàn yǔ shuō de bǐ wǒ hǎo.",
+  "es": "Habla chino mejor que yo.",
+  "gram": true
+ },
+ {
+  "k": "得",
+  "hz": "他踢足球踢得很好。",
+  "py": "tā tī zú qiú tī de hěn hǎo.",
+  "es": "Juega muy bien al fútbol.",
+  "gram": true
+ },
+ {
+  "k": "离",
+  "hz": "公园离这儿有两公里。",
+  "py": "gōng yuán lí zhèr yǒu liǎng gōng lǐ.",
+  "es": "El parque está a dos kilómetros de aquí.",
+  "gram": true
+ },
+ {
+  "k": "离",
+  "hz": "医院离车站很近。",
+  "py": "yī yuàn lí chē zhàn hěn jìn.",
+  "es": "El hospital está muy cerca de la estación.",
+  "gram": true
+ },
+ {
+  "k": "从…到",
+  "hz": "从我家到学校要二十分钟。",
+  "py": "cóng wǒ jiā dào xué xiào yào èr shí fēn zhōng.",
+  "es": "De mi casa al colegio se demora veinte minutos.",
+  "gram": true
+ },
+ {
+  "k": "因为…所以",
+  "hz": "因为下雨，所以我们不去公园了。",
+  "py": "yīn wèi xià yǔ, suǒ yǐ wǒ men bú qù gōng yuán le.",
+  "es": "Como llueve, no iremos al parque.",
+  "gram": true
+ },
+ {
+  "k": "因为…所以",
+  "hz": "因为他生病了，所以没有来上课。",
+  "py": "yīn wèi tā shēng bìng le, suǒ yǐ méi yǒu lái shàng kè.",
+  "es": "Como se enfermó, no vino a clases.",
+  "gram": true
+ },
+ {
+  "k": "虽然…但是",
+  "hz": "虽然这个电影很长，但是很有意思。",
+  "py": "suī rán zhè ge diàn yǐng hěn cháng, dàn shì hěn yǒu yì si.",
+  "es": "Aunque la película es larga, es muy interesante.",
+  "gram": true
+ },
+ {
+  "k": "虽然…但是",
+  "hz": "虽然我不会说，但是我听得懂。",
+  "py": "suī rán wǒ bú huì shuō, dàn shì wǒ tīng de dǒng.",
+  "es": "Aunque no sé hablarlo, lo entiendo al oírlo.",
+  "gram": true
+ },
+ {
+  "k": "快要…了",
+  "hz": "快要下雨了，我们回家吧。",
+  "py": "kuài yào xià yǔ le, wǒ men huí jiā ba.",
+  "es": "Está por llover, volvamos a casa.",
+  "gram": true
+ },
+ {
+  "k": "快要…了",
+  "hz": "他快要二十五岁了。",
+  "py": "tā kuài yào èr shí wǔ suì le.",
+  "es": "Está por cumplir veinticinco años.",
+  "gram": true
+ },
+ {
+  "k": "快要…了",
+  "hz": "电影快要开始了。",
+  "py": "diàn yǐng kuài yào kāi shǐ le.",
+  "es": "La película está por empezar.",
+  "gram": true
+ },
+ {
+  "k": "快要…了",
+  "hz": "我们快要到了。",
+  "py": "wǒ men kuài yào dào le.",
+  "es": "Estamos por llegar.",
+  "gram": true
+ },
+ {
+  "k": "来 / 去",
+  "hz": "他回家去了。",
+  "py": "tā huí jiā qù le.",
+  "es": "Se fue a casa.",
+  "gram": true
+ },
+ {
+  "k": "来 / 去",
+  "hz": "他跑过来了。",
+  "py": "tā pǎo guò lái le.",
+  "es": "Vino corriendo.",
+  "gram": true
+ },
+ {
+  "k": "来 / 去",
+  "hz": "我们上去吧。",
+  "py": "wǒ men shàng qù ba.",
+  "es": "Subamos.",
+  "gram": true
+ },
+ {
+  "k": "来 / 去",
+  "hz": "请进来！",
+  "py": "qǐng jìn lái!",
+  "es": "¡Pase, por favor!",
+  "gram": true
+ },
+ {
+  "k": "一边…一边",
+  "hz": "他一边吃饭一边看电视。",
+  "py": "tā yì biān chī fàn yì biān kàn diàn shì.",
+  "es": "Come mientras ve televisión.",
+  "gram": true
+ },
+ {
+  "k": "先…再",
+  "hz": "你先洗手，再吃饭。",
+  "py": "nǐ xiān xǐ shǒu, zài chī fàn.",
+  "es": "Primero lávate las manos y luego come.",
+  "gram": true
+ },
+ {
+  "k": "又…又",
+  "hz": "这个菜又好吃又便宜。",
+  "py": "zhè ge cài yòu hǎo chī yòu pián yi.",
+  "es": "Este plato es rico y barato.",
+  "gram": true
+ },
+ {
+  "k": "一…就",
+  "hz": "他一回家就看电视。",
+  "py": "tā yì huí jiā jiù kàn diàn shì.",
+  "es": "Apenas llega a casa, ve televisión.",
+  "gram": true
+ },
+ {
+  "k": "正在",
+  "hz": "他正在打电话。",
+  "py": "tā zhèng zài dǎ diàn huà.",
+  "es": "Está hablando por teléfono.",
+  "gram": true
+ },
+ {
+  "k": "别",
+  "hz": "别说话，老师来了。",
+  "py": "bié shuō huà, lǎo shī lái le.",
+  "es": "No hables, viene la profe.",
+  "gram": true
+ },
+ {
+  "k": "是…的",
+  "hz": "你是怎么来的？我是坐地铁来的。",
+  "py": "nǐ shì zěn me lái de? wǒ shì zuò dì tiě lái de.",
+  "es": "¿Cómo viniste? Vine en metro.",
+  "gram": true
+ },
+ {
+  "k": "能 / 会 / 可以",
+  "hz": "这里不能游泳。",
+  "py": "zhè lǐ bù néng yóu yǒng.",
+  "es": "Aquí no se puede nadar.",
+  "gram": true
+ },
+ {
+  "k": "能 / 会 / 可以",
+  "hz": "我会说一点儿汉语。",
+  "py": "wǒ huì shuō yì diǎnr hàn yǔ.",
+  "es": "Hablo un poco de chino.",
+  "gram": true
+ },
+ {
+  "k": "能 / 会 / 可以",
+  "hz": "你可以帮我吗？",
+  "py": "nǐ kě yǐ bāng wǒ ma?",
+  "es": "¿Me puedes ayudar?",
+  "gram": true
+ },
+ {
+  "k": "怎么样",
+  "hz": "你的新工作怎么样？",
+  "py": "nǐ de xīn gōng zuò zěn me yàng?",
+  "es": "¿Cómo va tu trabajo nuevo?",
+  "gram": true
+ },
+ {
+  "k": "",
+  "hz": "我叫巴斯帝，我今年二十四岁。我住在智利，我在智利工作。",
+  "py": "wǒ jiào bā sī dì, wǒ jīn nián èr shí sì suì. wǒ zhù zài zhì lì, wǒ zài zhì lì gōng zuò.",
+  "es": "Me llamo Basti y tengo 24 años. Vivo en Chile y trabajo en Chile.",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "我每天早上六点起床，七点吃早饭，八点去上班。",
+  "py": "wǒ měi tiān zǎo shàng liù diǎn qǐ chuáng, qī diǎn chī zǎo fàn, bā diǎn qù shàng bān.",
+  "es": "Todos los días me levanto a las seis, desayuno a las siete y voy a trabajar a las ocho.",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "我们每个星期六上中文课，从十点上到十二点五十。",
+  "py": "wǒ men měi gè xīng qī liù shàng zhōng wén kè, cóng shí diǎn shàng dào shí èr diǎn wǔ shí.",
+  "es": "Cada sábado tenemos clase de chino, de diez a doce cincuenta.",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "我很喜欢踢足球。我十一岁就开始踢了，已经踢了十年了。",
+  "py": "wǒ hěn xǐ huān tī zú qiú. wǒ shí yī suì jiù kāi shǐ tī le, yǐ jīng tī le shí nián le.",
+  "es": "Me gusta mucho jugar fútbol. Empecé a los once y ya llevo diez años jugando.",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "今天天气很好，我和朋友去公园玩儿。我们吃了水果，还一起唱了歌。",
+  "py": "jīn tiān tiān qì hěn hǎo, wǒ hé péng yǒu qù gōng yuán wánr. wǒ men chī le shuǐ guǒ, hái yì qǐ chàng le gē.",
+  "es": "Hoy hace buen tiempo, fui al parque con mis amigos. Comimos fruta y también cantamos juntos.",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "我有一个妹妹，她今年十二岁。她喜欢画画，也喜欢唱歌。",
+  "py": "wǒ yǒu yí gè mèi mèi, tā jīn nián shí èr suì. tā xǐ huān huà huà, yě xǐ huān chàng gē.",
+  "es": "Tengo una hermana de doce años. Le gusta dibujar y también cantar.",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "昨天我给妈妈买了一个新手机。她很高兴，说：“谢谢你！”",
+  "py": "zuó tiān wǒ gěi mā mā mǎi le yí gè xīn shǒu jī. tā hěn gāo xìng, shuō: xiè xiè nǐ!",
+  "es": "Ayer le compré un celular nuevo a mi mamá. Estaba feliz y dijo: «¡Gracias!»",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "老师问我：“你是什么时候开始学汉语的？”我说：“我是去年十二月开始的。”",
+  "py": "lǎo shī wèn wǒ: nǐ shì shén me shí hòu kāi shǐ xué hàn yǔ de? wǒ shuō: wǒ shì qù nián shí èr yuè kāi shǐ de.",
+  "es": "La profe me preguntó: «¿Cuándo empezaste a estudiar chino?» Dije: «Empecé en diciembre del año pasado.»",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "外面下雨了，我们在家看电影吧。你想看什么？",
+  "py": "wài miàn xià yǔ le, wǒ men zài jiā kàn diàn yǐng ba. nǐ xiǎng kàn shén me?",
+  "es": "Afuera llueve, veamos una película en casa. ¿Cuál quieres ver?",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "我的同学阿隆索个子很高，他非常喜欢运动，每个星期六都去踢足球。",
+  "py": "wǒ de tóng xué ā lóng suǒ gè zi hěn gāo, tā fēi cháng xǐ huān yùn dòng, měi gè xīng qī liù dōu qù tī zú qiú.",
+  "es": "Mi compañero Alonso es muy alto, le encanta el deporte y cada sábado va a jugar fútbol.",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "A：请问，医院怎么走？B：一直往前走，就在那个商店旁边。",
+  "py": "A: qǐng wèn, yī yuàn zěn me zǒu? B: yì zhí wǎng qián zǒu, jiù zài nà ge shāng diàn páng biān.",
+  "es": "A: Disculpe, ¿cómo llego al hospital? B: Siga derecho, está justo al lado de esa tienda.",
+  "text": true
+ },
+ {
+  "k": "",
+  "hz": "A：你吃饭了吗？B：已经吃过了，你呢？A：我还没吃呢，我们一起去饭馆吧。",
+  "py": "A: nǐ chī fàn le ma? B: yǐ jīng chī guò le, nǐ ne? A: wǒ hái méi chī ne, wǒ men yì qǐ qù fàn guǎn ba.",
+  "es": "A: ¿Ya comiste? B: Sí, ya comí, ¿y tú? A: Yo todavía no, vamos juntos al restaurante.",
+  "text": true
+ }
+]
