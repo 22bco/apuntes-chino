@@ -63,6 +63,15 @@ def build_stats():
     except FileNotFoundError:
         pass
 
+    # Progreso contra las listas del examen 3.0 (HSK 1: 300 · HSK 2: 199) con el criterio único de
+    # scripts/gen_hsk_progreso.py. Si existe, manda sobre el cálculo heredado de hsk1-data (150 palabras, 2.0).
+    try:
+        prog = load("hsk-progreso.json")
+        vistas, total, pct = prog["hsk1"]["vistas"], prog["hsk1"]["total"], prog["hsk1"]["pct"]
+        hsk2_stats = {k: prog["hsk2"][k] for k in ("vistas", "total", "pct")}
+    except (FileNotFoundError, KeyError):
+        pass
+
     # Palabras de vocabulario por curso (para las tarjetas de Niveles)
     words = {"b2": 0, "b3": 0, "i1": 0}
     for w in vocab:

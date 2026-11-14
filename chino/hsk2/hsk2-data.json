@@ -5,6 +5,8 @@
   "es": "partícula exclamativa (¡ah!, ¿eh?)",
   "cat": "particulas",
   "clases": [
+   "basico3/clase06",
+   "basico3/clase07",
    "intermedio1/clase04",
    "intermedio1/clase06"
   ]
@@ -64,7 +66,9 @@
   "py": "běnzi",
   "es": "cuaderno",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "basico2/clase09"
+  ]
  },
  {
   "hz": "比",
@@ -99,6 +103,7 @@
   "es": "bastante bien, no está mal",
   "cat": "adjetivos",
   "clases": [
+   "basico3/clase03",
    "intermedio1/clase01",
    "intermedio1/clase04"
   ]
@@ -115,7 +120,11 @@
   "py": "cháng",
   "es": "largo",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "basico3/clase03",
+   "intermedio1/clase08",
+   "intermedio1/clase09"
+  ]
  },
  {
   "hz": "车站",
@@ -123,6 +132,7 @@
   "es": "estación, parada",
   "cat": "lugares",
   "clases": [
+   "basico2/clase03",
    "intermedio1/clase06"
   ]
  },
@@ -165,6 +175,7 @@
   "es": "salir (hacia allá)",
   "cat": "verbos",
   "clases": [
+   "basico2/clase09",
    "intermedio1/clase04",
    "intermedio1/clase05",
    "intermedio1/clase06"
@@ -175,7 +186,9 @@
   "py": "chuáng",
   "es": "cama 🛏️",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "basico2/clase07"
+  ]
  },
  {
   "hz": "词",
@@ -196,7 +209,9 @@
   "py": "cóng",
   "es": "desde, de",
   "cat": "particulas",
-  "clases": []
+  "clases": [
+   "basico3/clase09"
+  ]
  },
  {
   "hz": "从小",
@@ -210,7 +225,9 @@
   "py": "cuò",
   "es": "equivocado, mal",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "basico1/cap10"
+  ]
  },
  {
   "hz": "打",
@@ -218,9 +235,11 @@
   "es": "golpear; jugar (a); hacer (llamada)",
   "cat": "verbos",
   "clases": [
+   "basico3/clase05",
    "intermedio1/clase01",
    "intermedio1/clase04",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -242,7 +261,9 @@
   "py": "dàn",
   "es": "pero, sin embargo",
   "cat": "conjunciones",
-  "clases": []
+  "clases": [
+   "basico3/clase04"
+  ]
  },
  {
   "hz": "但是",
@@ -250,6 +271,9 @@
   "es": "pero, sin embargo",
   "cat": "conjunciones",
   "clases": [
+   "basico2/clase01",
+   "basico3/clase04",
+   "basico3/clase09",
    "intermedio1/clase04",
    "intermedio1/clase06"
   ]
@@ -269,6 +293,7 @@
   "es": "partícula que forma adverbios (+ verbo)",
   "cat": "particulas",
   "clases": [
+   "basico3/clase09",
    "intermedio1/clase07"
   ]
  },
@@ -285,7 +310,11 @@
   "es": "metro, subterráneo 🚇",
   "cat": "transporte",
   "clases": [
-   "intermedio1/clase06"
+   "basico2/clase08",
+   "basico3/clase08",
+   "basico3/clase09",
+   "intermedio1/clase06",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -294,6 +323,7 @@
   "es": "encender; pedir (comida)",
   "cat": "verbos",
   "clases": [
+   "basico3/clase01",
    "intermedio1/clase04"
   ]
  },
@@ -326,6 +356,7 @@
   "es": "volar",
   "cat": "verbos",
   "clases": [
+   "basico3/clase08",
    "intermedio1/clase07"
   ]
  },
@@ -335,6 +366,10 @@
   "es": "alto",
   "cat": "adjetivos",
   "clases": [
+   "basico2/clase01",
+   "basico3/clase03",
+   "basico3/clase08",
+   "basico3/clase09",
    "intermedio1/clase03",
    "intermedio1/clase05"
   ]
@@ -344,14 +379,18 @@
   "py": "gāozhōng",
   "es": "secundaria superior (preparatoria)",
   "cat": "lugares",
-  "clases": []
+  "clases": [
+   "basico2/clase07"
+  ]
  },
  {
   "hz": "告诉",
   "py": "gàosu",
   "es": "decir, contar (a alguien)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "basico2/clase09"
+  ]
  },
  {
   "hz": "个子",
@@ -359,6 +398,7 @@
   "es": "estatura, talla",
   "cat": "cuerpo",
   "clases": [
+   "basico3/clase03",
    "intermedio1/clase03",
    "intermedio1/clase04"
   ]
@@ -384,7 +424,9 @@
   "py": "guò / guo",
   "es": "pasar, cruzar; (part.) haber hecho alguna vez",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/clase08"
+  ]
  },
  {
   "hz": "过来",
@@ -433,7 +475,9 @@
   "py": "hóngchá",
   "es": "té negro 🍵",
   "cat": "comida",
-  "clases": []
+  "clases": [
+   "basico2/clase05"
+  ]
  },
  {
   "hz": "红色",
@@ -451,6 +495,9 @@
   "es": "detrás, atrás",
   "cat": "direcciones",
   "clases": [
+   "basico2/clase07",
+   "basico2/clase08",
+   "basico2/clase09",
    "intermedio1/clase02"
   ]
  },
@@ -468,7 +515,9 @@
   "py": "huà",
   "es": "dibujar, pintar; cuadro",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "basico2/clase02"
+  ]
  },
  {
   "hz": "坏",
@@ -483,6 +532,10 @@
   "es": "volver (hacia acá)",
   "cat": "verbos",
   "clases": [
+   "basico3/clase01",
+   "basico3/clase03",
+   "basico3/clase06",
+   "basico3/clase07",
    "intermedio1/clase04",
    "intermedio1/clase05"
   ]
@@ -493,6 +546,7 @@
   "es": "volver (hacia allá)",
   "cat": "verbos",
   "clases": [
+   "basico3/clase01",
    "intermedio1/clase04",
    "intermedio1/clase05"
   ]
@@ -503,10 +557,13 @@
   "es": "aeropuerto 🛫",
   "cat": "lugares",
   "clases": [
+   "basico2/clase03",
+   "basico2/clase04",
    "intermedio1/clase02",
    "intermedio1/clase03",
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -529,6 +586,8 @@
   "es": "clasificador de habitaciones; entre",
   "cat": "particulas",
   "clases": [
+   "basico2/clase07",
+   "basico3/clase04",
    "intermedio1/clase06"
   ]
  },
@@ -547,6 +606,8 @@
   "es": "salón de clase, aula",
   "cat": "lugares",
   "clases": [
+   "basico2/clase04",
+   "basico2/clase07",
    "intermedio1/clase01",
    "intermedio1/clase02",
    "intermedio1/clase06"
@@ -581,7 +642,9 @@
   "py": "jìnlái",
   "es": "entrar (hacia acá)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "basico2/clase08"
+  ]
  },
  {
   "hz": "进去",
@@ -611,7 +674,10 @@
   "py": "jiù",
   "es": "justo, entonces, ya",
   "cat": "adverbios",
-  "clases": []
+  "clases": [
+   "basico2/clase08",
+   "intermedio1/clase08"
+  ]
  },
  {
   "hz": "觉得",
@@ -622,7 +688,8 @@
    "intermedio1/clase01",
    "intermedio1/clase02",
    "intermedio1/clase03",
-   "intermedio1/clase04"
+   "intermedio1/clase04",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -631,6 +698,12 @@
   "es": "café ☕",
   "cat": "comida",
   "clases": [
+   "basico2/clase03",
+   "basico2/clase05",
+   "basico2/clase06",
+   "basico2/clase07",
+   "basico3/clase08",
+   "basico3/clase09",
    "intermedio1/clase02",
    "intermedio1/clase03",
    "intermedio1/clase04",
@@ -645,7 +718,10 @@
   "es": "empezar; comienzo",
   "cat": "verbos",
   "clases": [
-   "intermedio1/clase03"
+   "basico2/clase03",
+   "basico3/clase01",
+   "intermedio1/clase03",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -669,7 +745,8 @@
   "cat": "objetos",
   "clases": [
    "intermedio1/clase03",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -688,6 +765,8 @@
   "es": "pantalones 👖",
   "cat": "ropa",
   "clases": [
+   "basico2/clase06",
+   "basico2/clase09",
    "intermedio1/clase06"
   ]
  },
@@ -718,6 +797,10 @@
   "es": "básquetbol 🏀",
   "cat": "deportes",
   "clases": [
+   "basico2/clase03",
+   "basico2/clase05",
+   "basico3/clase05",
+   "basico3/clase09",
    "intermedio1/clase01",
    "intermedio1/clase02",
    "intermedio1/clase04",
@@ -738,7 +821,9 @@
   "py": "lí",
   "es": "(distancia) de, a (tal distancia de)",
   "cat": "particulas",
-  "clases": []
+  "clases": [
+   "basico1/cap08"
+  ]
  },
  {
   "hz": "里面",
@@ -746,6 +831,9 @@
   "es": "dentro, adentro",
   "cat": "direcciones",
   "clases": [
+   "basico2/clase07",
+   "basico2/clase08",
+   "basico2/clase09",
    "intermedio1/clase02",
    "intermedio1/clase06"
   ]
@@ -756,6 +844,7 @@
   "es": "edificio; piso (planta)",
   "cat": "lugares",
   "clases": [
+   "basico3/clase08",
    "intermedio1/clase06"
   ]
  },
@@ -765,7 +854,8 @@
   "es": "camino, calle",
   "cat": "lugares",
   "clases": [
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -795,6 +885,7 @@
   "es": "té verde 🍵",
   "cat": "comida",
   "clases": [
+   "basico2/clase05",
    "intermedio1/clase06"
   ]
  },
@@ -836,14 +927,18 @@
   "py": "mén",
   "es": "puerta",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "basico2/clase07"
+  ]
  },
  {
   "hz": "门口",
   "py": "ménkǒu",
   "es": "entrada, puerta (umbral)",
   "cat": "lugares",
-  "clases": []
+  "clases": [
+   "intermedio1/clase09"
+  ]
  },
  {
   "hz": "门票",
@@ -858,6 +953,9 @@
   "es": "lado, cara; sufijo de dirección",
   "cat": "direcciones",
   "clases": [
+   "basico2/clase07",
+   "basico2/clase08",
+   "basico2/clase09",
    "intermedio1/clase02"
   ]
  },
@@ -866,7 +964,9 @@
   "py": "míng",
   "es": "nombre; clasificador de personas",
   "cat": "particulas",
-  "clases": []
+  "clases": [
+   "basico1/cap04"
+  ]
  },
  {
   "hz": "拿",
@@ -908,6 +1008,7 @@
   "es": "abuela (paterna)",
   "cat": "familia",
   "clases": [
+   "basico1/cap09",
    "intermedio1/clase05",
    "intermedio1/clase06"
   ]
@@ -939,6 +1040,8 @@
   "es": "al lado de, junto a",
   "cat": "direcciones",
   "clases": [
+   "basico2/clase07",
+   "basico2/clase08",
    "intermedio1/clase02",
    "intermedio1/clase06",
    "intermedio1/clase07"
@@ -957,11 +1060,13 @@
   "es": "correr, trotar 🏃",
   "cat": "deportes",
   "clases": [
+   "basico3/clase07",
    "intermedio1/clase02",
    "intermedio1/clase03",
    "intermedio1/clase04",
    "intermedio1/clase05",
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -977,6 +1082,7 @@
   "es": "esposa",
   "cat": "familia",
   "clases": [
+   "basico1/cap09",
    "intermedio1/clase06"
   ]
  },
@@ -993,6 +1099,10 @@
   "es": "delante, al frente",
   "cat": "direcciones",
   "clases": [
+   "basico1/cap10",
+   "basico2/clase07",
+   "basico2/clase08",
+   "basico2/clase09",
    "intermedio1/clase02"
   ]
  },
@@ -1009,6 +1119,9 @@
   "es": "pelota, balón",
   "cat": "objetos",
   "clases": [
+   "basico2/clase04",
+   "basico2/clase05",
+   "basico3/clase09",
    "intermedio1/clase01",
    "intermedio1/clase04"
   ]
@@ -1018,14 +1131,18 @@
   "py": "ràng",
   "es": "dejar, permitir; hacer que",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "basico2/clase03"
+  ]
  },
  {
   "hz": "肉",
   "py": "ròu",
   "es": "carne 🥩",
   "cat": "comida",
-  "clases": []
+  "clases": [
+   "basico3/clase09"
+  ]
  },
  {
   "hz": "商场",
@@ -1033,6 +1150,12 @@
   "es": "centro comercial 🛍️",
   "cat": "lugares",
   "clases": [
+   "basico2/clase04",
+   "basico2/clase05",
+   "basico2/clase06",
+   "basico2/clase07",
+   "basico3/clase08",
+   "basico3/clase09",
    "intermedio1/clase01",
    "intermedio1/clase03",
    "intermedio1/clase06"
@@ -1051,6 +1174,9 @@
   "es": "encima, arriba",
   "cat": "direcciones",
   "clases": [
+   "basico2/clase07",
+   "basico2/clase08",
+   "basico2/clase09",
    "intermedio1/clase02"
   ]
  },
@@ -1059,7 +1185,9 @@
   "py": "shàngqù",
   "es": "subir (hacia allá)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "basico3/clase07"
+  ]
  },
  {
   "hz": "上网",
@@ -1074,6 +1202,8 @@
   "es": "cuerpo; salud",
   "cat": "cuerpo",
   "clases": [
+   "basico3/clase03",
+   "basico3/clase04",
    "intermedio1/clase04",
    "intermedio1/clase05"
   ]
@@ -1084,6 +1214,8 @@
   "es": "cumpleaños 🎂",
   "cat": "tiempo",
   "clases": [
+   "basico2/clase04",
+   "basico3/clase08",
    "intermedio1/clase01",
    "intermedio1/clase05"
   ]
@@ -1108,6 +1240,7 @@
   "es": "mano ✋",
   "cat": "cuerpo",
   "clases": [
+   "basico2/clase07",
    "intermedio1/clase01",
    "intermedio1/clase02",
    "intermedio1/clase07"
@@ -1119,6 +1252,7 @@
   "es": "reloj de pulsera ⌚",
   "cat": "objetos",
   "clases": [
+   "basico2/clase06",
    "intermedio1/clase06",
    "intermedio1/clase07"
   ]
@@ -1138,6 +1272,7 @@
   "es": "cómodo; a gusto",
   "cat": "adjetivos",
   "clases": [
+   "basico3/clase04",
    "intermedio1/clase01",
    "intermedio1/clase06"
   ]
@@ -1148,7 +1283,10 @@
   "es": "regalar; enviar; acompañar",
   "cat": "verbos",
   "clases": [
-   "intermedio1/clase06"
+   "basico1/cap10",
+   "intermedio1/clase06",
+   "intermedio1/clase08",
+   "intermedio1/clase09"
   ]
  },
  {
@@ -1175,7 +1313,9 @@
   "py": "téng",
   "es": "doler; dolorido",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "basico3/clase03"
+  ]
  },
  {
   "hz": "踢",
@@ -1183,9 +1323,11 @@
   "es": "patear, dar patadas",
   "cat": "verbos",
   "clases": [
+   "basico3/clase05",
    "intermedio1/clase01",
    "intermedio1/clase02",
-   "intermedio1/clase04"
+   "intermedio1/clase04",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -1201,6 +1343,9 @@
   "es": "clasif. de cosas largas (calles, peces…)",
   "cat": "particulas",
   "clases": [
+   "basico1/cap07",
+   "basico1/capapendice",
+   "basico2/clase06",
    "intermedio1/clase02",
    "intermedio1/clase06"
   ]
@@ -1210,14 +1355,22 @@
   "py": "tiàowǔ",
   "es": "bailar 💃",
   "cat": "deportes",
-  "clases": []
+  "clases": [
+   "basico2/clase02",
+   "basico2/clase08",
+   "basico2/clase09"
+  ]
  },
  {
   "hz": "头",
   "py": "tóu",
   "es": "cabeza; clasif. de animales",
   "cat": "cuerpo",
-  "clases": []
+  "clases": [
+   "basico2/clase09",
+   "basico3/clase02",
+   "basico3/clase03"
+  ]
  },
  {
   "hz": "外国",
@@ -1234,6 +1387,9 @@
   "es": "fuera, afuera",
   "cat": "direcciones",
   "clases": [
+   "basico2/clase07",
+   "basico2/clase08",
+   "basico2/clase09",
    "intermedio1/clase02",
    "intermedio1/clase06"
   ]
@@ -1251,6 +1407,8 @@
   "es": "diez mil",
   "cat": "numeros",
   "clases": [
+   "basico1/cap08",
+   "basico3/clase09",
    "intermedio1/clase06"
   ]
  },
@@ -1288,6 +1446,8 @@
   "es": "¿por qué?",
   "cat": "pronombres",
   "clases": [
+   "basico3/clase04",
+   "basico3/clase09",
    "intermedio1/clase01",
    "intermedio1/clase03"
   ]
@@ -1313,7 +1473,8 @@
   "cat": "lugares",
   "clases": [
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -1329,6 +1490,9 @@
   "es": "debajo, abajo",
   "cat": "direcciones",
   "clases": [
+   "basico2/clase07",
+   "basico2/clase08",
+   "basico2/clase09",
    "intermedio1/clase02",
    "intermedio1/clase03"
   ]
@@ -1421,7 +1585,9 @@
   "py": "yéye",
   "es": "abuelo (paterno)",
   "cat": "familia",
-  "clases": []
+  "clases": [
+   "basico1/cap09"
+  ]
  },
  {
   "hz": "一会儿",
@@ -1435,7 +1601,11 @@
   "py": "yǐjīng",
   "es": "ya",
   "cat": "adverbios",
-  "clases": []
+  "clases": [
+   "basico2/clase06",
+   "intermedio1/clase08",
+   "intermedio1/clase09"
+  ]
  },
  {
   "hz": "一起",
@@ -1443,6 +1613,8 @@
   "es": "juntos",
   "cat": "adverbios",
   "clases": [
+   "basico2/clase08",
+   "basico3/clase09",
    "intermedio1/clase02",
    "intermedio1/clase03",
    "intermedio1/clase04",
@@ -1454,14 +1626,18 @@
   "py": "yìsi",
   "es": "significado, sentido",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "basico3/clase03"
+  ]
  },
  {
   "hz": "阴",
   "py": "yīn",
   "es": "nublado ☁️",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "basico3/clase04"
+  ]
  },
  {
   "hz": "因为",
@@ -1469,6 +1645,7 @@
   "es": "porque",
   "cat": "conjunciones",
   "clases": [
+   "basico3/clase04",
    "intermedio1/clase01",
    "intermedio1/clase03",
    "intermedio1/clase04",
@@ -1491,6 +1668,15 @@
   "es": "nadar, natación 🏊",
   "cat": "deportes",
   "clases": [
+   "basico2/clase01",
+   "basico2/clase02",
+   "basico2/clase03",
+   "basico2/clase04",
+   "basico2/clase05",
+   "basico2/clase08",
+   "basico3/clase03",
+   "basico3/clase04",
+   "basico3/clase05",
    "intermedio1/clase02"
   ]
  },
@@ -1499,7 +1685,9 @@
   "py": "yǒu yìsi",
   "es": "interesante, entretenido",
   "cat": "expresiones",
-  "clases": []
+  "clases": [
+   "basico3/clase03"
+  ]
  },
  {
   "hz": "有时",
@@ -1509,7 +1697,8 @@
   "clases": [
    "intermedio1/clase01",
    "intermedio1/clase02",
-   "intermedio1/clase04"
+   "intermedio1/clase04",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -1551,12 +1740,15 @@
   "es": "hacer deporte; ejercicio 🏅",
   "cat": "deportes",
   "clases": [
+   "basico2/clase02",
    "intermedio1/clase01",
    "intermedio1/clase02",
    "intermedio1/clase03",
    "intermedio1/clase04",
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/clase08",
+   "intermedio1/clase09"
   ]
  },
  {
@@ -1572,6 +1764,8 @@
   "es": "esposo, marido",
   "cat": "familia",
   "clases": [
+   "basico1/cap09",
+   "basico1/cap10",
    "intermedio1/clase06",
    "intermedio1/clase07"
   ]
@@ -1604,14 +1798,19 @@
   "py": "zhèng",
   "es": "justo, exactamente; recto",
   "cat": "adverbios",
-  "clases": []
+  "clases": [
+   "basico2/clase07"
+  ]
  },
  {
   "hz": "周",
   "py": "zhōu",
   "es": "semana",
   "cat": "tiempo",
-  "clases": []
+  "clases": [
+   "basico2/clase05",
+   "basico3/clase08"
+  ]
  },
  {
   "hz": "准备",
@@ -1627,7 +1826,10 @@
   "py": "zìjǐ",
   "es": "uno mismo, sí mismo",
   "cat": "pronombres",
-  "clases": []
+  "clases": [
+   "basico2/clase09",
+   "basico3/clase09"
+  ]
  },
  {
   "hz": "走",
@@ -1641,7 +1843,9 @@
   "py": "zǒulù",
   "es": "caminar, ir a pie",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "basico3/clase09"
+  ]
  },
  {
   "hz": "足球",
@@ -1649,11 +1853,17 @@
   "es": "fútbol ⚽",
   "cat": "deportes",
   "clases": [
+   "basico2/clase04",
+   "basico2/clase05",
+   "basico3/clase05",
+   "basico3/clase09",
    "intermedio1/clase01",
    "intermedio1/clase02",
    "intermedio1/clase03",
    "intermedio1/clase04",
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/clase08",
+   "intermedio1/clase09"
   ]
  },
  {
@@ -1662,6 +1872,7 @@
   "es": "el más, -ísimo (superlativo)",
   "cat": "adverbios",
   "clases": [
+   "basico3/clase09",
    "intermedio1/clase01",
    "intermedio1/clase03"
   ]
@@ -1682,7 +1893,8 @@
   "cat": "direcciones",
   "clases": [
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/clase08"
   ]
  },
  {
@@ -1691,6 +1903,7 @@
   "es": "enfermarse, estar enfermo",
   "cat": "verbos",
   "clases": [
+   "basico3/clase04",
    "intermedio1/clase03",
    "intermedio1/clase04",
    "intermedio1/clase05"
@@ -1702,6 +1915,9 @@
   "es": "descansar; tener el día libre",
   "cat": "verbos",
   "clases": [
+   "basico1/cap10",
+   "basico3/clase04",
+   "basico3/clase09",
    "intermedio1/clase03",
    "intermedio1/clase04",
    "intermedio1/clase06",
@@ -1714,10 +1930,12 @@
   "es": "un poco, un momento (suaviza el verbo)",
   "cat": "adverbios",
   "clases": [
+   "basico2/clase09",
    "intermedio1/clase03",
    "intermedio1/clase04",
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/clase08"
   ]
  }
 ]
