@@ -222,6 +222,7 @@ las clases aún no han visto; si ya vieron una palabra, sale solo de la lista; d
 - **PLAN-PLATAFORMA.md** (14 nov): Fase 1 hecha (datos HSK honestos, cierre C08-C09, B1/B2/B3 corregidos, contraste AA,
   botón «Practicar esta clase»). Siguen Fase 2 (toggle único y tapar pinyin/español, banco de contrastes, hub de 了,
   mini-bloques de gramática HSK 2) y Fase 3 (`concept-index.json` y chips «visto en»).
+- **Simulacro HSK 1** (14 nov): `hsk1/simulacro.html` (40 preguntas, misma mecánica que el de HSK 2; banco original de `scripts/gen_simulacro_hsk1_bank.py`; audio con `gen_simulacro_edge.py --nivel=1`). Frases provisionales hasta revisarlas con la profe. PDFs por nivel: `gen_practica_pdf.py --que hsk1|hsk2|hsk2f --trace`.
 - **PLAN-SIMULACRO-HSK2.md**: Fase 1 hecha. Sigue la Fase 2 (ids y etiquetas en el banco, historial v2, repaso espaciado
   y modos «Hoy»/«Repasar errores») y luego el Lote 1 de ~40 preguntas (revisión de la profe).
 - Estructuras de HSK 2 sin ver en clase (estudiarlas con `ejemplos-hsk2.json`): 比/更, 虽然…但是, 或者 vs 还是, 快要, 着.

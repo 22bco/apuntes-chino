@@ -20,9 +20,11 @@ import sys
 
 import edge_tts
 
-BANK = os.path.join("chino", "hsk2", "simulacro-data.json")
-INDEX = os.path.join("chino", "hsk2", "simulacro-audio.json")
-OUT = os.path.join("chino", "audio", "hsk2")
+NIVEL = "hsk1" if "--nivel=1" in sys.argv else "hsk2"   # --nivel=1 → simulacro HSK 1
+sys.argv = [a for a in sys.argv if a != "--nivel=1"]
+BANK = os.path.join("chino", NIVEL, "simulacro-data.json")
+INDEX = os.path.join("chino", NIVEL, "simulacro-audio.json")
+OUT = os.path.join("chino", "audio", NIVEL)
 VOICES = {"女": "zh-CN-XiaoxiaoNeural", "男": "zh-CN-YunxiNeural", "": "zh-CN-XiaoxiaoNeural", "问": "zh-CN-YunyangNeural"}
 
 
@@ -37,7 +39,7 @@ def lines(bank):
 
 
 def fname(who, text):
-    return "hsk2/sim_" + hashlib.md5(f"{who}|{text}".encode()).hexdigest()[:10] + ".mp3"
+    return NIVEL + "/sim_" + hashlib.md5(f"{who}|{text}".encode()).hexdigest()[:10] + ".mp3"
 
 
 async def synth(text, voice, dest, rate, tries=4):

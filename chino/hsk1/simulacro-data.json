@@ -1,0 +1,1340 @@
+{
+ "l1": [
+  {
+   "say": "我喝水。",
+   "es": "Bebo agua.",
+   "opts": [
+    [
+     "💧",
+     "agua"
+    ],
+    [
+     "🍚",
+     "arroz"
+    ],
+    [
+     "📖",
+     "libro"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": "这是我的书。",
+   "es": "Este es mi libro.",
+   "opts": [
+    [
+     "📖",
+     "libro"
+    ],
+    [
+     "🐱",
+     "gato"
+    ],
+    [
+     "🚗",
+     "coche"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": "我有一只猫。",
+   "es": "Tengo un gato.",
+   "opts": [
+    [
+     "🐶",
+     "perro"
+    ],
+    [
+     "🐱",
+     "gato"
+    ],
+    [
+     "🐟",
+     "pez"
+    ]
+   ],
+   "ans": 1
+  },
+  {
+   "say": "我想吃苹果。",
+   "es": "Quiero comer una manzana.",
+   "opts": [
+    [
+     "🍎",
+     "manzana"
+    ],
+    [
+     "🍞",
+     "pan"
+    ],
+    [
+     "🍵",
+     "té"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": "他在看电视。",
+   "es": "Él está viendo televisión.",
+   "opts": [
+    [
+     "📺",
+     "televisión"
+    ],
+    [
+     "📱",
+     "teléfono"
+    ],
+    [
+     "💻",
+     "computador"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": "我坐出租车去学校。",
+   "es": "Voy a la escuela en taxi.",
+   "opts": [
+    [
+     "🚕",
+     "taxi"
+    ],
+    [
+     "✈️",
+     "avión"
+    ],
+    [
+     "🚲",
+     "bicicleta"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": "今天下雨。",
+   "es": "Hoy llueve.",
+   "opts": [
+    [
+     "🌧️",
+     "lluvia"
+    ],
+    [
+     "☀️",
+     "sol"
+    ],
+    [
+     "❄️",
+     "nieve"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": "我喜欢这个杯子。",
+   "es": "Me gusta este vaso.",
+   "opts": [
+    [
+     "🥛",
+     "vaso"
+    ],
+    [
+     "🍚",
+     "arroz"
+    ],
+    [
+     "👕",
+     "ropa"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": "她是我的老师。",
+   "es": "Ella es mi profesora.",
+   "opts": [
+    [
+     "👩‍🏫",
+     "profesora"
+    ],
+    [
+     "👨‍⚕️",
+     "médico"
+    ],
+    [
+     "👨‍🍳",
+     "cocinero"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": "我在商店买东西。",
+   "es": "Compro cosas en la tienda.",
+   "opts": [
+    [
+     "🛒",
+     "tienda"
+    ],
+    [
+     "🏫",
+     "escuela"
+    ],
+    [
+     "🏥",
+     "hospital"
+    ]
+   ],
+   "ans": 0
+  }
+ ],
+ "l2": [
+  {
+   "say": [
+    [
+     "男",
+     "你喝什么？"
+    ],
+    [
+     "女",
+     "我喝茶。"
+    ]
+   ],
+   "es": "—¿Qué tomas? —Té.",
+   "opts": [
+    [
+     "🍵",
+     "té"
+    ],
+    [
+     "🥛",
+     "leche"
+    ],
+    [
+     "☕",
+     "café"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "你吃米饭吗？"
+    ],
+    [
+     "男",
+     "不吃，我想吃面条。"
+    ]
+   ],
+   "es": "—¿Comes arroz? —No, quiero fideos.",
+   "opts": [
+    [
+     "🍜",
+     "fideos"
+    ],
+    [
+     "🍚",
+     "arroz"
+    ],
+    [
+     "🍞",
+     "pan"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "男",
+     "你们去哪儿？"
+    ],
+    [
+     "女",
+     "我们去医院。"
+    ]
+   ],
+   "es": "—¿Adónde van? —Al hospital.",
+   "opts": [
+    [
+     "🏥",
+     "hospital"
+    ],
+    [
+     "🏫",
+     "escuela"
+    ],
+    [
+     "🛒",
+     "tienda"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "你有猫吗？"
+    ],
+    [
+     "男",
+     "没有，我有一只狗。"
+    ]
+   ],
+   "es": "—¿Tienes gato? —No, tengo un perro.",
+   "opts": [
+    [
+     "🐶",
+     "perro"
+    ],
+    [
+     "🐱",
+     "gato"
+    ],
+    [
+     "🐟",
+     "pez"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "男",
+     "你怎么去学校？"
+    ],
+    [
+     "女",
+     "我坐公共汽车。"
+    ]
+   ],
+   "es": "—¿Cómo vas a la escuela? —En bus.",
+   "opts": [
+    [
+     "🚌",
+     "bus"
+    ],
+    [
+     "🚕",
+     "taxi"
+    ],
+    [
+     "🚲",
+     "bicicleta"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "今天天气怎么样？"
+    ],
+    [
+     "男",
+     "很热。"
+    ]
+   ],
+   "es": "—¿Cómo está el clima? —Hace calor.",
+   "opts": [
+    [
+     "☀️",
+     "calor"
+    ],
+    [
+     "❄️",
+     "frío"
+    ],
+    [
+     "🌧️",
+     "lluvia"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "男",
+     "你在做什么？"
+    ],
+    [
+     "女",
+     "我在看书。"
+    ]
+   ],
+   "es": "—¿Qué haces? —Leo un libro.",
+   "opts": [
+    [
+     "📖",
+     "leer"
+    ],
+    [
+     "📺",
+     "ver tele"
+    ],
+    [
+     "🛏️",
+     "dormir"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "你想买什么？"
+    ],
+    [
+     "男",
+     "我想买一个杯子。"
+    ]
+   ],
+   "es": "—¿Qué quieres comprar? —Un vaso.",
+   "opts": [
+    [
+     "🥛",
+     "vaso"
+    ],
+    [
+     "👕",
+     "ropa"
+    ],
+    [
+     "📱",
+     "teléfono"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "男",
+     "你妈妈做什么工作？"
+    ],
+    [
+     "女",
+     "她是医生。"
+    ]
+   ],
+   "es": "—¿En qué trabaja tu mamá? —Es médica.",
+   "opts": [
+    [
+     "👩‍⚕️",
+     "médica"
+    ],
+    [
+     "👩‍🏫",
+     "profesora"
+    ],
+    [
+     "👩‍🍳",
+     "cocinera"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "现在几点？"
+    ],
+    [
+     "男",
+     "现在三点。"
+    ]
+   ],
+   "es": "—¿Qué hora es? —Las tres.",
+   "opts": [
+    [
+     "🕒",
+     "3:00"
+    ],
+    [
+     "🕕",
+     "6:00"
+    ],
+    [
+     "🕘",
+     "9:00"
+    ]
+   ],
+   "ans": 0
+  }
+ ],
+ "l3": [
+  {
+   "say": [
+    [
+     "男",
+     "你好，你叫什么名字？"
+    ],
+    [
+     "女",
+     "我叫李明。"
+    ]
+   ],
+   "q": "女的叫什么？",
+   "es": "—¿Cómo te llamas? —Li Ming.",
+   "opts": [
+    "李明",
+    "王明",
+    "小明"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "你家有几口人？"
+    ],
+    [
+     "男",
+     "四口人。"
+    ]
+   ],
+   "q": "他家有几口人？",
+   "es": "—¿Cuántas personas hay en tu casa? —Cuatro.",
+   "opts": [
+    "四口",
+    "三口",
+    "五口"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "男",
+     "明天星期几？"
+    ],
+    [
+     "女",
+     "明天星期五。"
+    ]
+   ],
+   "q": "明天星期几？",
+   "es": "—¿Qué día es mañana? —Viernes.",
+   "opts": [
+    "星期五",
+    "星期四",
+    "星期六"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "这个多少钱？"
+    ],
+    [
+     "男",
+     "二十块。"
+    ]
+   ],
+   "q": "这个多少钱？",
+   "es": "—¿Cuánto cuesta? —Veinte yuanes.",
+   "opts": [
+    "二十块",
+    "十二块",
+    "两块"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "男",
+     "你在哪儿工作？"
+    ],
+    [
+     "女",
+     "我在医院工作。"
+    ]
+   ],
+   "q": "女的在哪儿工作？",
+   "es": "—¿Dónde trabajas? —En el hospital.",
+   "opts": [
+    "医院",
+    "学校",
+    "商店"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "你会说汉语吗？"
+    ],
+    [
+     "男",
+     "会，我说得不太好。"
+    ]
+   ],
+   "q": "男的汉语怎么样？",
+   "es": "—¿Hablas chino? —Sí, no muy bien.",
+   "opts": [
+    "说得不太好",
+    "说得很好",
+    "不会说"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "男",
+     "你爸爸在家吗？"
+    ],
+    [
+     "女",
+     "不在，他在学校。"
+    ]
+   ],
+   "q": "爸爸在哪儿？",
+   "es": "—¿Tu papá está en casa? —No, está en la escuela.",
+   "opts": [
+    "学校",
+    "家",
+    "商店"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "你喜欢什么水果？"
+    ],
+    [
+     "男",
+     "我喜欢苹果。"
+    ]
+   ],
+   "q": "男的喜欢什么？",
+   "es": "—¿Qué fruta te gusta? —Las manzanas.",
+   "opts": [
+    "苹果",
+    "西瓜",
+    "水"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "男",
+     "今天几月几号？"
+    ],
+    [
+     "女",
+     "今天十月五号。"
+    ]
+   ],
+   "q": "今天几号？",
+   "es": "—¿Qué fecha es hoy? —5 de octubre.",
+   "opts": [
+    "五号",
+    "十号",
+    "十五号"
+   ],
+   "ans": 0
+  },
+  {
+   "say": [
+    [
+     "女",
+     "你想喝点儿什么？"
+    ],
+    [
+     "男",
+     "一杯水，谢谢。"
+    ]
+   ],
+   "q": "男的想喝什么？",
+   "es": "—¿Qué quieres beber? —Un vaso de agua, gracias.",
+   "opts": [
+    "水",
+    "茶",
+    "咖啡"
+   ],
+   "ans": 0
+  }
+ ],
+ "r1": [
+  {
+   "text": "我喝一杯茶。",
+   "es": "Tomo una taza de té.",
+   "opts": [
+    [
+     "🍵",
+     "té"
+    ],
+    [
+     "🍎",
+     "manzana"
+    ],
+    [
+     "📖",
+     "libro"
+    ],
+    [
+     "🐱",
+     "gato"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我家有一只小狗。",
+   "es": "En mi casa hay un perrito.",
+   "opts": [
+    [
+     "🐶",
+     "perro"
+    ],
+    [
+     "🐱",
+     "gato"
+    ],
+    [
+     "🍚",
+     "arroz"
+    ],
+    [
+     "🚗",
+     "coche"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "text": "他在打电话。",
+   "es": "Él está llamando por teléfono.",
+   "opts": [
+    [
+     "📞",
+     "llamar"
+    ],
+    [
+     "📺",
+     "ver tele"
+    ],
+    [
+     "🛏️",
+     "dormir"
+    ],
+    [
+     "🍚",
+     "comer"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我们坐飞机去北京。",
+   "es": "Vamos a Beijing en avión.",
+   "opts": [
+    [
+     "✈️",
+     "avión"
+    ],
+    [
+     "🚌",
+     "bus"
+    ],
+    [
+     "🚲",
+     "bicicleta"
+    ],
+    [
+     "🚕",
+     "taxi"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "text": "今天很冷。",
+   "es": "Hoy hace mucho frío.",
+   "opts": [
+    [
+     "❄️",
+     "frío"
+    ],
+    [
+     "☀️",
+     "calor"
+    ],
+    [
+     "🌧️",
+     "lluvia"
+    ],
+    [
+     "🍎",
+     "manzana"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我在看书。",
+   "es": "Estoy leyendo.",
+   "opts": [
+    [
+     "📖",
+     "leer"
+    ],
+    [
+     "🍜",
+     "comer fideos"
+    ],
+    [
+     "🛏️",
+     "dormir"
+    ],
+    [
+     "⚽",
+     "fútbol"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我想吃米饭。",
+   "es": "Quiero comer arroz.",
+   "opts": [
+    [
+     "🍚",
+     "arroz"
+    ],
+    [
+     "🍞",
+     "pan"
+    ],
+    [
+     "🍵",
+     "té"
+    ],
+    [
+     "🥛",
+     "leche"
+    ]
+   ],
+   "ans": 0
+  },
+  {
+   "text": "她是医生。",
+   "es": "Ella es médica.",
+   "opts": [
+    [
+     "👩‍⚕️",
+     "médica"
+    ],
+    [
+     "👩‍🏫",
+     "profesora"
+    ],
+    [
+     "👩‍🍳",
+     "cocinera"
+    ],
+    [
+     "👧",
+     "niña"
+    ]
+   ],
+   "ans": 0
+  }
+ ],
+ "r2": [
+  {
+   "text": "我（　）学生。",
+   "es": "Soy estudiante.",
+   "opts": [
+    "是",
+    "有",
+    "在",
+    "吗"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你（　）什么名字？",
+   "es": "¿Cómo te llamas?",
+   "opts": [
+    "叫",
+    "是",
+    "好",
+    "大"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "他不（　）家。",
+   "es": "Él no está en casa.",
+   "opts": [
+    "在",
+    "有",
+    "是",
+    "去"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我家（　）四口人。",
+   "es": "En mi casa somos cuatro.",
+   "opts": [
+    "有",
+    "是",
+    "在",
+    "很"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你喝茶（　）？",
+   "es": "¿Tomas té?",
+   "opts": [
+    "吗",
+    "呢",
+    "的",
+    "了"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "这是我（　）书。",
+   "es": "Este es mi libro.",
+   "opts": [
+    "的",
+    "吗",
+    "了",
+    "不"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "今天天气（　）好。",
+   "es": "Hoy el clima está muy bueno.",
+   "opts": [
+    "很",
+    "是",
+    "有",
+    "在"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我们明天（　）学校。",
+   "es": "Mañana vamos a la escuela.",
+   "opts": [
+    "去",
+    "是",
+    "有",
+    "好"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我（　）汉语。",
+   "es": "Hablo chino.",
+   "opts": [
+    "说",
+    "看",
+    "吃",
+    "坐"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你想（　）什么？",
+   "es": "¿Qué quieres comer?",
+   "opts": [
+    "吃",
+    "有",
+    "在",
+    "大"
+   ],
+   "ans": 0
+  }
+ ],
+ "r3": [
+  {
+   "text": "你好吗？",
+   "es": "¿Cómo estás?",
+   "opts": [
+    "我很好，谢谢。",
+    "我是学生。",
+    "我在家。",
+    "我叫王明。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你叫什么名字？",
+   "es": "¿Cómo te llamas?",
+   "opts": [
+    "我叫小李。",
+    "我是中国人。",
+    "我很好。",
+    "我二十岁。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你是哪国人？",
+   "es": "¿De qué país eres?",
+   "opts": [
+    "我是智利人。",
+    "我在学校。",
+    "我很好。",
+    "我不去。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你家有几口人？",
+   "es": "¿Cuántos son en tu casa?",
+   "opts": [
+    "我家有三口人。",
+    "我有三个。",
+    "我三岁。",
+    "我在家。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "现在几点？",
+   "es": "¿Qué hora es?",
+   "opts": [
+    "现在八点。",
+    "今天八号。",
+    "八个人。",
+    "八块钱。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "这个多少钱？",
+   "es": "¿Cuánto cuesta?",
+   "opts": [
+    "五块。",
+    "五个人。",
+    "五点。",
+    "五号。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你在哪儿工作？",
+   "es": "¿Dónde trabajas?",
+   "opts": [
+    "我在学校工作。",
+    "我是医生。",
+    "我很忙。",
+    "我不会。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你喜欢吃什么？",
+   "es": "¿Qué te gusta comer?",
+   "opts": [
+    "我喜欢吃面条。",
+    "我喜欢你。",
+    "我在吃饭。",
+    "我是老师。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "你会说汉语吗？",
+   "es": "¿Hablas chino?",
+   "opts": [
+    "会，一点儿。",
+    "是，我是。",
+    "在，他在。",
+    "有，我有。"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "明天星期几？",
+   "es": "¿Qué día es mañana?",
+   "opts": [
+    "明天星期三。",
+    "明天三点。",
+    "三个人。",
+    "三块钱。"
+   ],
+   "ans": 0
+  }
+ ],
+ "r4": [
+  {
+   "text": "我叫小明，我是中国人。我家有四口人：爸爸、妈妈、姐姐和我。爸爸是医生，妈妈是老师。",
+   "star": "★ 小明的妈妈是：",
+   "es": "Me llamo Xiao Ming… Mi papá es médico, mi mamá es profesora.",
+   "opts": [
+    "老师",
+    "医生",
+    "学生"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "今天星期六，天气很好。我和朋友去商店买东西。我买了一个杯子和两个苹果。",
+   "star": "★ 我买了：",
+   "es": "Hoy es sábado… compré un vaso y dos manzanas.",
+   "opts": [
+    "杯子和苹果",
+    "书和水",
+    "衣服和茶"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我现在在北京学习汉语。我很喜欢中国菜，我爱吃米饭和面条。",
+   "star": "★ 我在哪儿学习汉语？",
+   "es": "Ahora estudio chino en Beijing… me encantan arroz y fideos.",
+   "opts": [
+    "北京",
+    "学校",
+    "家"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "明天是我的生日。我想请朋友来我家吃饭。妈妈做饭，爸爸买水果。",
+   "star": "★ 谁做饭？",
+   "es": "Mañana es mi cumpleaños… mamá cocina, papá compra fruta.",
+   "opts": [
+    "妈妈",
+    "爸爸",
+    "朋友"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "我有一只小猫，它很喜欢睡觉。它不吃米饭，它吃鱼。",
+   "star": "★ 小猫喜欢：",
+   "es": "Tengo un gatito que ama dormir; no come arroz, come pescado.",
+   "opts": [
+    "睡觉",
+    "看书",
+    "喝茶"
+   ],
+   "ans": 0
+  },
+  {
+   "text": "现在是下午三点。爸爸在家看电视，妈妈在商店，我在学校。",
+   "star": "★ 爸爸在做什么？",
+   "es": "Son las tres de la tarde… papá ve tele en casa.",
+   "opts": [
+    "看电视",
+    "工作",
+    "买东西"
+   ],
+   "ans": 0
+  }
+ ],
+ "w1": [
+  {
+   "char": "好",
+   "given": "女",
+   "opts": [
+    "子",
+    "日",
+    "口",
+    "木"
+   ],
+   "ans": 0,
+   "es": "bueno"
+  },
+  {
+   "char": "明",
+   "given": "日",
+   "opts": [
+    "月",
+    "目",
+    "田",
+    "白"
+   ],
+   "ans": 0,
+   "es": "claro; mañana"
+  },
+  {
+   "char": "休",
+   "given": "亻",
+   "opts": [
+    "木",
+    "水",
+    "火",
+    "土"
+   ],
+   "ans": 0,
+   "es": "descansar"
+  },
+  {
+   "char": "请",
+   "given": "讠",
+   "opts": [
+    "青",
+    "月",
+    "日",
+    "田"
+   ],
+   "ans": 0,
+   "es": "por favor"
+  },
+  {
+   "char": "妈",
+   "given": "女",
+   "opts": [
+    "马",
+    "口",
+    "小",
+    "大"
+   ],
+   "ans": 0,
+   "es": "mamá"
+  },
+  {
+   "char": "河",
+   "given": "氵",
+   "opts": [
+    "可",
+    "日",
+    "木",
+    "火"
+   ],
+   "ans": 0,
+   "es": "río"
+  },
+  {
+   "char": "饭",
+   "given": "饣",
+   "opts": [
+    "反",
+    "木",
+    "石",
+    "月"
+   ],
+   "ans": 0,
+   "es": "comida; arroz"
+  },
+  {
+   "char": "喝",
+   "given": "口",
+   "opts": [
+    "曷",
+    "日",
+    "月",
+    "木"
+   ],
+   "ans": 0,
+   "es": "beber"
+  },
+  {
+   "char": "你",
+   "given": "亻",
+   "opts": [
+    "尔",
+    "木",
+    "日",
+    "口"
+   ],
+   "ans": 0,
+   "es": "tú"
+  },
+  {
+   "char": "她",
+   "given": "女",
+   "opts": [
+    "也",
+    "日",
+    "口",
+    "木"
+   ],
+   "ans": 0,
+   "es": "ella"
+  }
+ ],
+ "w2": [
+  {
+   "text": "我（　）中国人。",
+   "py": "shì",
+   "ans": "是",
+   "es": "Soy chino."
+  },
+  {
+   "text": "你（　）什么名字？",
+   "py": "jiào",
+   "ans": "叫",
+   "es": "¿Cómo te llamas?"
+  },
+  {
+   "text": "我（　）五口人。",
+   "py": "yǒu",
+   "ans": "有",
+   "es": "Tengo cinco en mi familia."
+  },
+  {
+   "text": "今天天（　）很好。",
+   "py": "qì",
+   "ans": "气",
+   "es": "Hoy el clima está muy bueno."
+  },
+  {
+   "text": "我想（　）水。",
+   "py": "hē",
+   "ans": "喝",
+   "es": "Quiero beber agua."
+  },
+  {
+   "text": "他在（　）校学习。",
+   "py": "xué",
+   "ans": "学",
+   "es": "Estudia en la escuela."
+  },
+  {
+   "text": "我们去商（　）。",
+   "py": "diàn",
+   "ans": "店",
+   "es": "Vamos a la tienda."
+  },
+  {
+   "text": "谢谢，不客（　）。",
+   "py": "qì",
+   "ans": "气",
+   "es": "Gracias, de nada."
+  },
+  {
+   "text": "我爱我的（　）妈。",
+   "py": "mā",
+   "ans": "妈",
+   "es": "Quiero a mi mamá."
+  },
+  {
+   "text": "明天（　）见！",
+   "py": "zài",
+   "ans": "再",
+   "es": "¡Hasta mañana!"
+  }
+ ]
+}
