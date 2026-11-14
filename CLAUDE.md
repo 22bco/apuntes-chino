@@ -7,7 +7,12 @@ deploy, preferencias del usuario, etc. **Ahorra muchísimos tokens.**
 
 ## Estado actual
 **🆕 INTERMEDIO 1 (中级一) — arrancó el sábado 8 de agosto de 2026.**
-Nivel nuevo en `chino/intermedio1/`. **Clase 07 ✅ CERRADA (10 de octubre de 2026) — 14 secciones en
+Nivel nuevo en `chino/intermedio1/`. **Clase 09 ✅ CERRADA (14 de noviembre de 2026) — `chino/intermedio1/clase09.html`** (9 secciones: repaso de
+送给/给…买, 长 y el dragón, 很长时间/很久/好久, 多长时间, 多 + adjetivo para medidas, 我不在阿根廷工作, repaso de 长 con el
+cabello largo/corto, 两 vs 二). **Clase 08 ✅ CERRADA (24 de octubre de 2026; el 17 no hubo clase) —
+`chino/intermedio1/clase08.html`**, tema «recibir / regalar»: §1 我送妈妈衣服 · 送给 · 给妹妹买 (买 no lleva doble
+complemento), §2 接 (接电话, 接朋友, 我要去接朋友, 接听, par 接↔送) … hasta §13 (detalle en «Estado actual / en qué quedamos», al final). Ese día: **Pizarra v6** (`pinyinv6.html`,
+predictor con `ime-dict.txt` de `scripts/gen_ime_dict.py` + traducción automática); el index enlaza la v6. **Clase 07 ✅ CERRADA (10 de octubre de 2026) — 14 secciones en
 `chino/intermedio1/clase07.html`**: §1 左边的那本新书是谁的 (orden antes del sustantivo; respuesta con el
 nombre 左边是巴斯帝的书 — **el nombre chino de Basti es 巴斯帝**), §2 那个/那两个是我的, §3 diálogo de la taza
 (看见…了吗, 哪个 vs 那个, 给你), §4 的 a fondo (6 usos + cuándo no va + 的/得/地), §5 铅笔 y 支, §6 什么颜色的手机,
@@ -158,3 +163,63 @@ más archivos de clase — coordinar si hay otra sesión ejecutándolo en parale
 ## Deploy
 - Push a main despliega automáticamente a chino.basti.cl via GitHub Actions
 - Los links absolutos en HTML usan `/` no `/chino/` (el root del nginx ya apunta a chino/)
+
+## Estado actual / en qué quedamos
+_Actualizado el 28 oct 2026 a partir de las sesiones del 26 sep al 24 oct 2026._
+
+**Últimas clases de Intermedio 1** (clase los sábados, 10:00–12:50):
+- **Clase 05 — sáb 26 sep 2026** ✅: 每天/每月/每年/每个 (每 + clasificador), clasificadores 本/分钟/个/家/块/年/月,
+  他每天早上出去跑步，现在身体好多了; trazos 横撇弯钩 (阝: 队 阵) y 横折折撇 (及 级), origen de 生 y 高.
+  Ese día también: generador de memes (`memes.html`, plantillas genéricas + chilenas de 31 Minutos) y la
+  presentación motion de la Clase 04 (audio en `.m4a`).
+- **Clase 06 — sáb 3 oct 2026** ✅: lugares del campus (图书馆, 体育馆, 操场, 医务室, 教学楼), 鼠标/谁的, 千,
+  colores (§22, 8 colores + 还是), 课文 del cuarto rosado (§23), 办公室 (§24), 左边/右边. Nació la página
+  `intermedio1/escritura.html` (escritura de caracteres, con buscador).
+- **Clase 07 — sáb 10 oct 2026** ✅ cerrada y subida (commit `082f0e8`). Ese día hubo revisión multiagente
+  (servidor, lingüística, auditoría técnica, code review, pedagogía) con commits `ceccf07` y `8984e89`.
+- **Sáb 17 oct 2026: no hubo clase.** Se trabajó la Pizarra v4 → v5 y el CI de deploy.
+- **Sáb 31 oct y 7 nov 2026:** sin clases anotadas.
+- **Clase 09 — sáb 14 nov 2026** ✅ cerrada (`chino/intermedio1/clase09.html`, 9 secciones): repaso 送给/给…买, 长 y el dragón
+  (排长龙), mucho tiempo (很长时间/很久/好久), 多长时间 (你在中国/智利工作多长时间了？已经三年多了), 多 + adjetivo
+  (多长/多高/多大/多远), 我不在阿根廷工作, repaso de 长 con el pelo, 两 vs 二. Enlaza a `practica.html?clase=09`.
+- **Clase 08 — sáb 24 oct 2026** ✅ cerrada (`chino/intermedio1/clase08.html`, 13 secciones):
+  §1 送/送给/给…买, §2 接, §3 saludos según la hora (早上好/中午好/晚上好, 晚安), §4 请问·问路·问一下,
+  §5 早上有你一个电话, §6 在运动场, §7 非常, §8 开始 (+ 就…了, 是…的), §9 frases útiles (公共卫生间, 演唱会,
+  厕所在哪儿), §10 已经…了 / 过, §11 diálogo del fútbol (你是什么时候开始踢足球的？), §12 orden en las
+  preguntas (el interrogativo va donde iría la respuesta), §13 长/短 (多长时间, 很长时间, 头发很长).
+
+**Pizarra pinyin — versión vigente: v6** → `chino/pinyinv6.html` (https://chino.basti.cl/pinyinv6.html).
+- Predictor con ~40 000 palabras (`chino/ime-dict.txt`, generado por `scripts/gen_ime_dict.py` desde
+  CC-CEDICT), frases completas, iniciales (`nh` → 你好), aprende por navegador.
+- Traducción automática al español: primero busca en las frases de los apuntes (`frases.json`), luego
+  Translator API de Chrome / glosa del diccionario. Basti **no** quiere usar la API de Claude para traducir.
+- v5 (commit `5ebc422`) sigue publicada; `pinyinv4.html` redirige a la v5. El index enlaza v2, v3 y v6.
+- Modo «Pinyin flexible» (Menú, apagado por defecto: s/sh, z/zh, c/ch, n/l, an/ang…) incluido.
+
+**Deploy (chino.basti.cl)**: push a main → GitHub Actions. Desde el 17 oct el workflow verifica sitio y
+`/api/health` **desde el VPS** (Cloudflare bloquea al runner) con reintentos (`eeb5272`); la API
+(`chino_api`, Docker) responde `{"ok":true}`. Último push: ver `git log` (14 nov 2026: cierre de C08-C09, HSK 2 y plataforma Fase 1).
+Si el navegador muestra versión vieja: Cmd+Shift+R.
+
+**Herramientas de HSK 2 (14 nov 2026)**: `hsk2/simulacro.html` (formato 3.0: 25 listening + 25 reading + 10 writing, banco
+original de 92 preguntas en `simulacro-data.json`, audio edge-tts en `audio/hsk2/`), `intermedio1/practica.html` (hoja
+imprimible de escritura, 500 palabras acumuladas + frases + gramática + textos; `ejemplos-hsk2.json` son frases de Claude,
+no de la profe) y `PLAN-SIMULACRO-HSK2.md` / `PLAN-PLATAFORMA.md` (planes decididos por análisis multiagente).
+**Decisiones de Basti (14 nov)**: rinde el HSK 2 en **3 a 6 semanas**, el examen es **en papel**, las palabras de clase se
+etiquetan (interruptor «Solo HSK 2 oficial»), el chino nuevo lo revisan agentes + la profe, y el audio de I1 sin key usa
+voces edge para las frases (Lily para palabras sueltas cuando haya key).
+
+**Cerrar una clase (flujo vigente)**: `gen_vocab.py` → `gen_hsk_progreso.py` (progreso del HSK con criterio único; escribe
+`hsk-progreso.json` y el campo `clases` de hsk1/hsk2-data) → `gen_frases.py` → `gen_practica.py` → `gen_stats.py` →
+`gen_audio_edge.py` (frases; sin key) → `check_site.py`; card en `intermedio1/index.html` y árbol de `index.html`.
+
+**Pendientes / próximos pasos**
+- **PLAN-PLATAFORMA.md** (14 nov): Fase 1 hecha (datos HSK honestos, cierre C08-C09, B1/B2/B3 corregidos, contraste AA,
+  botón «Practicar esta clase»). Siguen Fase 2 (toggle único y tapar pinyin/español, banco de contrastes, hub de 了,
+  mini-bloques de gramática HSK 2) y Fase 3 (`concept-index.json` y chips «visto en»).
+- **PLAN-SIMULACRO-HSK2.md**: Fase 1 hecha. Sigue la Fase 2 (ids y etiquetas en el banco, historial v2, repaso espaciado
+  y modos «Hoy»/«Repasar errores») y luego el Lote 1 de ~40 preguntas (revisión de la profe).
+- Estructuras de HSK 2 sin ver en clase (estudiarlas con `ejemplos-hsk2.json`): 比/更, 虽然…但是, 或者 vs 还是, 快要, 着.
+  OJO: no hay sílabo oficial del HSK 3.0 nivel 2 en el repo; confirmar con el 样卷 o con la profe.
+- Audio: faltan MP3 de las frases de I1 C01-C05 (`gen_audio_edge.py`) y de las palabras sueltas (Lily, cuando haya key).
+- Ideas abiertas de la v6: reconocer caracteres dibujados a mano en la pizarra.
