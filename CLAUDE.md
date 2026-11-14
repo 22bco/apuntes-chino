@@ -227,5 +227,6 @@ las clases aún no han visto; si ya vieron una palabra, sale solo de la lista; d
 - Estructuras de HSK 2 sin ver en clase (estudiarlas con `ejemplos-hsk2.json`): 比/更, 虽然…但是, 或者 vs 还是, 快要, 着.
   OJO: no hay sílabo oficial del HSK 3.0 nivel 2 en el repo; confirmar con el 样卷 o con la profe.
 - Audio: las frases de I1 C01-C09 y del complemento ya tienen MP3 (edge-tts); faltan las palabras sueltas (Lily, cuando haya key).
+- **Imprimir la hoja de práctica**: `python3 scripts/gen_practica_pdf.py` (PDFs en ~/Desktop/Practica HSK2/; opciones `--que`, `--clase`, `--trace`, `--dens d3`). Imprimir `practica.html` con cientos de ítems cuelga la vista previa de Chrome (diagnosticado el 14 nov).
 - **Revisar el temario con la profe**: el Complemento HSK 2 y `ejemplos-hsk2.json` son provisionales.
 - Ideas abiertas de la v6: reconocer caracteres dibujados a mano en la pizarra.

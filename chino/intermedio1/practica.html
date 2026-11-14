@@ -201,7 +201,8 @@ function render() {
   flush();
   const px = document.querySelector('.sheet').getBoundingClientRect().height;
   const nuevas = list.filter(i => !i.c && i.s.startsWith('HSK')).length;
-  $('count').textContent = `${list.length} ítems · ~${Math.max(1, Math.round(px / 37.795 / 26.5))} páginas` + (nuevas ? ` · ${nuevas} aún no vistas en clase` : '');
+  const pages = Math.max(1, Math.round(px / 37.795 / 26.5));
+  $('count').textContent = `${list.length} ítems · ~${pages} páginas` + (nuevas ? ` · ${nuevas} aún no vistas en clase` : '') + (pages > 12 ? ' · ⚠️ muy grande para imprimir desde el navegador (se atasca): usa los PDF (scripts/gen_practica_pdf.py) o filtra por clase' : '');
 }
 
 async function init() {
