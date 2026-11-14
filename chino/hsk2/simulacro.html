@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulacro HSK 2 (3.0) · Apuntes Chino</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --navy:#1a1a2e; --red:#c0392b; --red-bright:#e74c3c; --green:#27ae60; --bg:#f5f5f7; --muted:#8a8a93; }
+  body { font-family:'Inter','Noto Sans SC',-apple-system,Arial,sans-serif; background:var(--bg); color:#222; -webkit-font-smoothing:antialiased; }
+  .zh { font-family:'Noto Sans SC',sans-serif; }
+  header { background:radial-gradient(120% 120% at 0% 0%, #3a1a28 0%, var(--navy) 55%, #131322 100%); color:#fff; padding:30px 24px 38px; position:relative; overflow:hidden; }
+  .hin { max-width:720px; margin:0 auto; position:relative; z-index:1; }
+  .crumb { color:#c9c9d6; text-decoration:none; font-size:.82em; opacity:.85; }
+  .crumb:hover { opacity:1; }
+  header h1 { font-size:1.6em; margin-top:10px; }
+  header h1 .zh { color:var(--red-bright); }
+  header p { color:#b9b9c8; font-size:.88em; margin-top:6px; }
+  main { max-width:720px; margin:-18px auto 0; padding:0 18px 60px; position:relative; z-index:2; }
+  .card { background:#fff; border:1px solid #ececf0; border-radius:16px; padding:22px; box-shadow:0 1px 3px rgba(0,0,0,.05); margin-bottom:14px; }
+  .lbl { font-size:.72em; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:1.1px; margin-bottom:10px; }
+  .intro-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; text-align:center; margin:14px 0; }
+  .ig { background:#f7f7fa; border:1px solid #ececf2; border-radius:10px; padding:12px 6px; }
+  .ig .n { font-size:1.3em; font-weight:800; color:var(--red); }
+  .ig .t { font-size:.68em; color:var(--muted); margin-top:3px; }
+  .modes { display:grid; gap:8px; margin:14px 0 6px; }
+  .modes label { display:flex; gap:10px; align-items:flex-start; border:1.5px solid #e3e3ea; border-radius:12px; padding:12px 14px; cursor:pointer; font-size:.92em; line-height:1.45; }
+  .modes label:has(input:checked) { border-color:var(--red); background:#fdf6f5; }
+  .modes select { font:inherit; margin-top:6px; padding:5px 8px; max-width:100%; }
+  .start-btn { width:100%; margin-top:10px; background:linear-gradient(135deg,var(--red),var(--red-bright)); color:#fff; border:none; border-radius:12px; padding:14px; font-size:1em; font-weight:700; cursor:pointer; transition:transform .15s, box-shadow .15s; }
+  .start-btn:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(192,57,43,.35); }
+  .start-btn.sec { background:#fff; color:var(--red); border:1.5px solid var(--red); }
+  .voz { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; font-size:.85em; color:#555; margin:12px 0 2px; }
+  .voz select { font:inherit; padding:4px 6px; max-width:100%; }
+  .note { font-size:.8em; color:#666; line-height:1.6; margin-top:10px; }
+  .hist { font-size:.82em; color:#555; line-height:1.7; }
+  /* examen */
+  .ebar { display:flex; justify-content:space-between; align-items:center; font-size:.8em; color:var(--muted); margin-bottom:6px; }
+  .timer { font-variant-numeric:tabular-nums; font-weight:700; color:var(--red); }
+  .timer.low { animation:blink 1s infinite; }
+  @keyframes blink { 50% { opacity:.4; } }
+  .etrack { height:7px; background:#ececf2; border-radius:4px; overflow:hidden; margin-bottom:14px; }
+  .etrack .f { height:100%; background:linear-gradient(90deg,var(--red),var(--red-bright)); border-radius:4px; transition:width .3s; }
+  .sec-tag { display:inline-block; background:#fdecea; color:var(--red); font-size:.7em; font-weight:700; letter-spacing:.6px; border-radius:6px; padding:3px 10px; margin-bottom:10px; }
+  .prompt { text-align:center; padding:10px 8px 16px; }
+  .prompt .big { font-size:1.9em; font-weight:700; color:var(--navy); line-height:1.5; }
+  .prompt .hint { color:var(--muted); font-size:.8em; margin-top:8px; }
+  .prompt .star { margin-top:14px; font-weight:700; color:var(--red); font-size:1.15em; }
+  .prompt .para { font-size:1.25em; line-height:1.8; text-align:left; }
+  .prompt .py { color:var(--muted); font-size:.95em; margin-top:6px; }
+  .audio-btn { background:var(--navy); color:#fff; border:none; border-radius:50%; width:68px; height:68px; font-size:1.5em; cursor:pointer; box-shadow:0 6px 16px rgba(26,26,46,.3); transition:transform .15s; }
+  .audio-btn:hover { transform:scale(1.07); }
+  .audio-btn:disabled { opacity:.35; cursor:default; transform:none; }
+  .opts { display:grid; grid-template-columns:1fr; gap:9px; }
+  .opts.pics { grid-template-columns:repeat(2,1fr); }
+  .opts.pics3 { grid-template-columns:repeat(3,1fr); }
+  .opts button { background:#fff; border:1.5px solid #e3e3ea; border-radius:12px; padding:13px 14px; font-size:1.05em; cursor:pointer; font-family:inherit; text-align:left; transition:all .12s; line-height:1.45; }
+  .opts.pics button, .opts.pics3 button { text-align:center; padding:12px 6px; }
+  .opts button:hover:not(:disabled) { border-color:var(--red); background:#fdf6f5; }
+  .opts button .em { font-size:2.6rem; display:block; line-height:1.2; }
+  .opts button .lab { font-size:.7em; color:var(--muted); display:block; }
+  .opts button .zh { font-size:1.15em; font-weight:500; }
+  .opts button.ok { border-color:var(--green); background:#eefaf2; }
+  .opts button.bad { border-color:var(--red); background:#fdecea; }
+  .comp { display:flex; align-items:center; justify-content:center; gap:10px; font-size:2.2rem; font-weight:700; color:var(--navy); margin:6px 0 4px; }
+  .comp .box { border:2px dashed var(--red); color:var(--red); width:1.5em; height:1.5em; display:inline-flex; align-items:center; justify-content:center; border-radius:8px; }
+  .winput { font-size:2rem; width:3.2em; text-align:center; border:2px solid #e3e3ea; border-radius:12px; padding:8px; font-family:'Noto Sans SC',sans-serif; }
+  .winput:focus { outline:none; border-color:var(--red); }
+  .fb { margin-top:14px; padding:12px 14px; border-radius:12px; font-size:.92em; line-height:1.55; }
+  .fb.ok { background:#eefaf2; } .fb.bad { background:#fdecea; }
+  .fb em { color:#666; }
+  .sectitle { text-align:center; padding:26px 10px; }
+  .sectitle .big { font-size:1.7em; font-weight:700; color:var(--navy); }
+  .sectitle p { color:var(--muted); margin-top:8px; font-size:.9em; line-height:1.6; }
+  /* resultados */
+  .score-big { text-align:center; font-size:3.2em; font-weight:800; }
+  .score-big small { display:block; font-size:.3em; color:var(--muted); font-weight:500; }
+  .verdict { text-align:center; font-size:1.05em; margin-top:6px; font-weight:600; }
+  .parts { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; text-align:center; margin:16px 0 4px; }
+  .rev { margin-top:16px; }
+  .rev .item { padding:11px 4px; border-top:1px solid #f1f1f5; font-size:.92em; line-height:1.6; }
+  .rev .zh { color:var(--navy); font-weight:700; font-size:1.05em; }
+  .rev em { color:var(--muted); font-size:.9em; }
+  .rev button { border:none; background:var(--navy); color:#fff; border-radius:50%; width:26px; height:26px; cursor:pointer; margin-left:4px; }
+  footer { text-align:center; color:#b3b3bb; font-size:.8em; padding:24px; }
+  @media (max-width:520px) { .opts.pics3 { grid-template-columns:repeat(3,1fr); } .intro-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="hin">
+    <a class="crumb" href="index.html">← HSK 2</a>
+    <h1>📝 Simulacro HSK 2 · nuevo formato 3.0 <span class="zh">考试</span></h1>
+    <p>60 preguntas en 3 secciones: Listening, Reading y Writing — como el modelo oficial del HSK 3.0 nivel 2.</p>
+  </div>
+</header>
+
+<main>
+  <!-- INTRO -->
+  <div class="card" id="intro">
+    <div class="lbl">Cómo funciona</div>
+    <div class="intro-grid">
+      <div class="ig"><div class="n">🎧 25</div><div class="t">Listening: oraciones y diálogos, con imágenes y preguntas</div></div>
+      <div class="ig"><div class="n">📖 25</div><div class="t">Reading: imagen, hueco, pregunta-respuesta y textos</div></div>
+      <div class="ig"><div class="n">✍️ 10</div><div class="t">Writing: componentes y escribir el carácter</div></div>
+    </div>
+    <div class="modes">
+      <label><input type="radio" name="modo" value="exam" checked>
+        <span><strong>Simulacro completo</strong><br>60 preguntas al azar del banco, 60 minutos, sin volver atrás y sin correcciones hasta el final. El audio se puede repetir <strong>una vez</strong>.</span></label>
+      <label><input type="radio" name="modo" value="part">
+        <span><strong>Practicar una parte</strong> (con corrección al instante)<br>
+          <select id="part"></select></span></label>
+    </div>
+    <div class="voz">
+      <label>🔊 Voz de respaldo <select id="voz"></select></label>
+      <label>Velocidad <select id="speed"><option value="0.7">lenta</option><option value="0.85" selected>normal</option><option value="1">rápida</option></select></label>
+      <button class="start-btn sec" id="probar" style="width:auto;margin:0;padding:6px 14px;font-size:.85em">▶ Probar</button>
+    </div>
+    <button class="start-btn" id="start">Comenzar 🚦</button>
+    <p class="note">🎧 El audio usa voces neuronales de mandarín (mujer, hombre y locutor) grabadas en MP3; si falta alguno, se usa la voz que elijas arriba (<strong>Google 普通话</strong> suele ser la más natural). ✍️ En <em>Writing 2</em> hay que <strong>escribir el carácter</strong> con tu teclado en pinyin.
+      <br>ℹ️ Las preguntas son <strong>originales</strong> (no son las del examen real) pero siguen su estructura. Los resultados son <strong>porcentajes</strong>, no una predicción oficial: la nota mínima para aprobar el HSK 3.0 no está confirmada (en el 2.0 era 120/200 ≈ 60 %).</p>
+  </div>
+
+  <div class="card" id="resume" style="display:none;background:#fff8e6;border-color:#f0d9a0;font-size:.92em;line-height:1.5;"></div>
+
+  <div class="card" id="histcard" style="display:none;"><div class="lbl">Tus últimos intentos</div><div class="hist" id="hist"></div></div>
+
+  <!-- EXAMEN -->
+  <div class="card" id="exam" style="display:none;">
+    <div class="ebar"><span id="e-num">1/60</span><span class="timer" id="e-timer">60:00</span></div>
+    <div class="etrack"><div class="f" id="e-fill"></div></div>
+    <span class="sec-tag" id="e-sec"></span>
+    <div class="prompt" id="e-prompt"></div>
+    <div class="opts" id="e-opts"></div>
+    <div id="e-extra"></div>
+  </div>
+
+  <!-- RESULTADOS -->
+  <div class="card" id="results" style="display:none;">
+    <div class="score-big" id="r-score"></div>
+    <div class="verdict" id="r-verdict"></div>
+    <div class="parts" id="r-parts"></div>
+    <div class="rev" id="r-rev"></div>
+    <button class="start-btn" id="again">Intentarlo de nuevo 🔁</button>
+  </div>
+</main>
+
+<footer>Simulacro HSK 2 · estructura según el modelo oficial 样卷 (HSK 3.0, nivel 2) · <a href="index.html" style="color:inherit">volver a HSK 2</a></footer>
+
+<script src="https://unpkg.com/pinyin-pro@3.29.5/dist/index.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const py = t => { try { return window.pinyinPro ? pinyinPro.pinyin(t, { toneType: 'symbol', v: true }) : ''; } catch (e) { return ''; } };
+
+const META = {
+  l1: ['🎧 Listening · Parte 1', 'Escucha la oración y elige la imagen', 5],
+  l2: ['🎧 Listening · Parte 2', 'Escucha el diálogo y elige la imagen', 10],
+  l3: ['🎧 Listening · Parte 3', 'Escucha el diálogo y la pregunta', 10],
+  r1: ['📖 Reading · Parte 1', 'Lee la oración y elige la imagen', 5],
+  r2: ['📖 Reading · Parte 2', 'Completa el hueco con la palabra correcta', 5],
+  r3: ['📖 Reading · Parte 3', 'Elige la respuesta que corresponde', 10],
+  r4: ['📖 Reading · Parte 4', 'Lee el texto y elige la opción para ★', 5],
+  w1: ['✍️ Writing · Parte 1', 'Elige el componente que completa el carácter', 5],
+  w2: ['✍️ Writing · Parte 2', 'Escribe el carácter que falta (mira el pinyin)', 5],
+};
+const ORDER = Object.keys(META);
+const SECTIONS = { L: ['l1', 'l2', 'l3'], R: ['r1', 'r2', 'r3', 'r4'], W: ['w1', 'w2'] };
+const SEC_INFO = { L: ['🎧 Listening', 'Vas a escuchar oraciones y diálogos. En el examen real se oyen dos veces; aquí puedes repetir el audio una vez.'],
+                   R: ['📖 Reading', 'Ahora la parte de lectura: imágenes, huecos, preguntas y textos cortos.'],
+                   W: ['✍️ Writing', 'La parte de escritura: componentes de caracteres y escribir un carácter que falta.'] };
+const secOf = p => p[0].toUpperCase();
+const TIEMPO = 60 * 60;
+
+let BANK = null, modo = 'exam', qs = [], qi = 0, answers = [], t0 = null, timerId = null, plays = 0, locked = false;
+
+ORDER.forEach(p => { const o = document.createElement('option'); o.value = p; o.textContent = `${META[p][0]} — ${META[p][1]}`; $('part').appendChild(o); });
+fetch('simulacro-data.json').then(r => r.json()).then(d => { BANK = d; tryResume(); })
+  .catch(() => { $('start').disabled = true; $('start').textContent = 'No se pudieron cargar las preguntas'; });
+
+
+/* ───────── audio ─────────
+   1) MP3 del simulacro con voces neuronales de mandarín (simulacro-audio.json, generado con scripts/gen_simulacro_edge.py):
+      una voz por hablante (女 Xiaoxiao, 男 Yunxi, 问 Yunyang);
+   2) si no, el MP3 de la voz Lily del sitio (/audio/mapping.json);
+   3) si no, la mejor voz en chino del navegador (Google 普通话 › Tingting › otras zh-CN), sin deformar el tono. */
+let SIM = {}, MAP = {}, playToken = 0, curAudio = null, ttsTimer = null, autoTimer = null;
+fetch('simulacro-audio.json').then(r => r.json()).then(m => { SIM = m; }).catch(() => {});
+fetch('/audio/mapping.json').then(r => r.json()).then(m => { MAP = m; }).catch(() => {});
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const zhVoices = () => speechSynthesis.getVoices().filter(v => /^zh[-_]CN/i.test(v.lang) || /普通话/.test(v.name));
+function bestVoice() {
+  const vs = zhVoices();
+  let saved = null; try { saved = localStorage.getItem('hsk2-voz'); } catch (e) {}
+  return vs.find(v => v.name === saved) || vs.find(v => /Google 普通话/.test(v.name)) || vs.find(v => /Tingting/i.test(v.name))
+    || vs.find(v => /^(Flo|Sandy|Shelley)/.test(v.name)) || vs[0] || null;
+}
+const speed = () => +$('speed').value || 0.85;
+function stopAudio() {
+  playToken++; clearTimeout(ttsTimer); clearTimeout(autoTimer);
+  try { speechSynthesis.cancel(); } catch (e) {}
+  if (curAudio) { curAudio.pause(); curAudio = null; }
+}
+// onStart se llama UNA vez, cuando el audio de verdad empieza a sonar (si el navegador bloquea el autoplay, nunca se llama)
+function playTTS(text, token, onStart) {
+  return new Promise(res => {
+    if (token !== playToken) return res();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN'; u.rate = speed();
+    const v = bestVoice(); if (v) u.voice = v;
+    const done = () => { clearTimeout(ttsTimer); res(); };
+    u.onstart = () => onStart && onStart(); u.onend = done; u.onerror = done;
+    clearTimeout(ttsTimer); ttsTimer = setTimeout(done, 25000);   // por si el navegador nunca avisa el final
+    speechSynthesis.speak(u);
+  });
+}
+function playFile(file, token, onStart) {
+  return new Promise(res => {
+    if (token !== playToken) return res();
+    const a = new Audio('/audio/' + file); curAudio = a;
+    a.playbackRate = Math.min(1.25, speed() / 0.85);
+    a.onended = () => res(); a.onerror = () => res('fallback');
+    a.play().then(() => onStart && onStart()).catch(() => res('fallback'));
+  });
+}
+async function speakLines(lines, onStart) {
+  if (!lines || !lines.length) return;
+  stopAudio(); const token = playToken;
+  let fired = false; const fire = () => { if (!fired) { fired = true; onStart && onStart(); } };
+  for (let i = 0; i < lines.length; i++) {
+    if (token !== playToken) return;
+    const [who, text] = lines[i];
+    const file = SIM[who + '|' + text] || MAP[text];
+    let r = file ? await playFile(file, token, fire) : 'fallback';
+    if (r === 'fallback' && token === playToken) await playTTS(text, token, fire);
+    if (i < lines.length - 1) await sleep(450);
+  }
+}
+const audioLines = q => {
+  const r = q.raw;
+  if (q.p === 'l1') return [['', r.say]];
+  if (q.p === 'l2') return r.say;
+  if (q.p === 'l3') return [...r.say, ['问', '问：' + r.q]];
+  return null;
+};
+
+function fillVoices() {
+  const vs = zhVoices(), cur = bestVoice();
+  $('voz').innerHTML = vs.length ? '' : '<option>(sin voces en chino: se usará el audio MP3 si existe)</option>';
+  vs.forEach(v => { const o = document.createElement('option'); o.value = v.name; o.textContent = v.name.replace(/\s*\(chino[^)]*\)/i, '') + (v.localService ? '' : ' · online'); if (cur && v.name === cur.name) o.selected = true; $('voz').appendChild(o); });
+}
+$('voz').onchange = () => { try { localStorage.setItem('hsk2-voz', $('voz').value); } catch (e) {} };
+$('probar').onclick = () => speakLines([['男', '你想喝什么？'], ['女', '给我一杯牛奶。'], ['问', '问：女的想喝什么？']]);
+speechSynthesis.onvoiceschanged = fillVoices; fillVoices();
+
+/* ───────── construir el examen ───────── */
+function prep(p, raw) {
+  const q = { p, raw, ri: BANK[p].indexOf(raw) };
+  if (raw.opts) {
+    const items = shuffle(raw.opts.map((o, i) => ({ o, i })));
+    q.ord = items.map(x => x.i);
+    q.opts = items.map(x => x.o);
+    q.ans = items.findIndex(x => x.i === raw.ans);
+  } else q.ans = raw.ans;
+  return q;
+}
+
+/* ───────── autosave: si se recarga la página, se puede continuar ─────────
+   Clave versionada 'hsk2-sim-run@1'. El reloj guarda el instante de inicio (no los segundos restantes),
+   así el tiempo que pasó con la página cerrada también cuenta, como en el examen real. */
+const RUN_KEY = 'hsk2-sim-run@1';
+const bankSig = () => ORDER.map(p => BANK[p].length).join('-');
+function saveRun() {
+  try {
+    localStorage.setItem(RUN_KEY, JSON.stringify({ v: 1, sig: bankSig(), modo, part: $('part').value, t0, qi, answers,
+      qs: qs.map(q => ({ p: q.p, ri: q.ri, ord: q.ord })) }));
+  } catch (e) {}
+}
+function clearRun() { try { localStorage.removeItem(RUN_KEY); } catch (e) {} }
+function loadRun() {
+  try {
+    const r = JSON.parse(localStorage.getItem(RUN_KEY) || 'null');
+    if (!r || r.v !== 1 || r.sig !== bankSig() || !Array.isArray(r.qs) || r.qi >= r.qs.length) return null;
+    if (r.qs.some(s => !BANK[s.p] || !BANK[s.p][s.ri])) return null;
+    return r;
+  } catch (e) { return null; }
+}
+function tryResume() {
+  const r = loadRun(); if (!r) return;
+  const left = r.modo === 'exam' ? TIEMPO - Math.floor((Date.now() - r.t0) / 1000) : null;
+  const info = r.modo === 'exam' ? (left > 0 ? `quedan ${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')} min` : 'se acabó el tiempo') : 'sin reloj';
+  $('resume').style.display = '';
+  $('resume').innerHTML = `⏸️ <strong>Tienes un ${r.modo === 'exam' ? 'simulacro' : 'ejercicio'} sin terminar</strong>: pregunta ${r.qi + 1}/${r.qs.length} · ${info}.
+    <div style="margin-top:8px;display:flex;gap:8px"><button class="start-btn" id="rs-go" style="margin:0;padding:9px">Continuar ▶</button><button class="start-btn sec" id="rs-no" style="margin:0;padding:9px">Descartar</button></div>`;
+  $('rs-go').onclick = () => resume(r);
+  $('rs-no').onclick = () => { clearRun(); $('resume').style.display = 'none'; };
+}
+function resume(r) {
+  modo = r.modo; if (modo === 'part') $('part').value = r.part;
+  qs = r.qs.map(sv => {
+    const raw = BANK[sv.p][sv.ri], q = { p: sv.p, raw, ri: sv.ri };
+    if (raw.opts) { q.ord = sv.ord; q.opts = sv.ord.map(i => raw.opts[i]); q.ans = sv.ord.indexOf(raw.ans); } else q.ans = raw.ans;
+    return q;
+  });
+  qi = r.qi; answers = r.answers || []; t0 = r.t0;
+  qs.forEach((q, i) => { if (i <= qi) q.shown = true; });   // sin repetir los avisos de sección ya vistos
+  $('resume').style.display = 'none'; $('intro').style.display = 'none'; $('histcard').style.display = 'none'; $('results').style.display = 'none'; $('exam').style.display = '';
+  $('e-timer').style.display = modo === 'exam' ? '' : 'none';
+  if (modo === 'exam') { timerId = setInterval(tick, 500); tick(); }
+  if (modo === 'exam' && TIEMPO - Math.floor((Date.now() - t0) / 1000) <= 0) return;   // tick() ya llamó a finish
+  showQ();
+}
+function build() {
+  const out = [];
+  if (modo === 'part') {
+    const p = $('part').value;
+    shuffle(BANK[p].slice()).forEach(r => out.push(prep(p, r)));
+  } else {
+    ORDER.forEach(p => shuffle(BANK[p].slice()).slice(0, META[p][2]).forEach(r => out.push(prep(p, r))));
+  }
+  return out;
+}
+
+$('start').onclick = () => {
+  if (!BANK) return alert('Cargando las preguntas… prueba de nuevo en un segundo.');
+  modo = document.querySelector('input[name=modo]:checked').value;
+  qs = build(); qi = 0; answers = [];
+  clearRun(); $('resume').style.display = 'none';
+  $('intro').style.display = 'none'; $('histcard').style.display = 'none'; $('results').style.display = 'none'; $('exam').style.display = '';
+  $('e-timer').style.display = modo === 'exam' ? '' : 'none';
+  if (modo === 'exam') { t0 = Date.now(); timerId = setInterval(tick, 500); }
+  saveRun();
+  showQ();
+};
+function tick() {
+  const left = TIEMPO - Math.floor((Date.now() - t0) / 1000);
+  if (left <= 0) return finish(true);
+  $('e-timer').textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
+  $('e-timer').classList.toggle('low', left <= 120);
+}
+
+/* ───────── mostrar una pregunta ───────── */
+function showQ() {
+  stopAudio();
+  const q = qs[qi];
+  // aviso de sección nueva (solo en el simulacro completo)
+  if (modo === 'exam' && (qi === 0 || secOf(q.p) !== secOf(qs[qi - 1].p)) && !q.shown) { q.shown = true; return sectionIntro(secOf(q.p)); }
+  locked = false; plays = 0;
+  $('e-num').textContent = `${qi + 1}/${qs.length}`;
+  $('e-fill').style.width = (qi / qs.length * 100) + '%';
+  $('e-sec').textContent = `${META[q.p][0]} · ${META[q.p][1]}`;
+  $('e-extra').innerHTML = '';
+  const P = $('e-prompt'), O = $('e-opts'); O.className = 'opts'; O.innerHTML = '';
+  const r = q.raw;
+  const audio = audioLines(q);
+  if (audio) {
+    P.innerHTML = `<button class="audio-btn" id="play" aria-label="Escuchar el audio">🔊</button><div class="hint" id="play-hint" aria-live="polite"></div>`;
+    $('play').onclick = () => playAudio(false);
+    autoTimer = setTimeout(() => playAudio(true), 350);
+  } else if (q.p === 'r1') P.innerHTML = `<div class="big zh">${esc(r.text)}</div>`;
+  else if (q.p === 'r2' || q.p === 'r3') P.innerHTML = `<div class="big zh">${esc(r.text)}</div>`;
+  else if (q.p === 'r4') P.innerHTML = `<div class="para zh">${esc(r.text)}</div><div class="star zh">${esc(r.star)}</div>`;
+  else if (q.p === 'w1') P.innerHTML = `<div class="comp zh"><span class="box">？</span><span>+</span><span>${esc(r.given)}</span><span>=</span><span>${esc(r.char)}</span></div><div class="hint">¿Qué componente falta para formar ${esc(r.char)}?</div>`;
+  else if (q.p === 'w2') P.innerHTML = `<div class="big zh">${esc(r.text)}</div><div class="py">${esc(r.py)}</div>`;
+
+  if (q.p === 'w2') {
+    O.innerHTML = `<div style="text-align:center"><input class="winput" id="winput" autocomplete="off" autocapitalize="off" placeholder="字" lang="zh" aria-label="Escribe el carácter que falta"><div class="hint" id="whint" style="min-height:1.3em"></div>
+      <button class="start-btn" id="wsend" style="max-width:240px">Responder</button> <button class="start-btn sec" id="wskip" style="max-width:140px">Omitir</button></div>`;
+    // solo cuenta lo que ya es chino (con IME de pinyin, Enter elige el carácter: no debe enviar el pinyin crudo)
+    const send = () => {
+      const han = ($('winput').value.match(/[\p{Script=Han}]/gu) || []).join('');
+      if (!han) { $('whint').textContent = 'Escribe un carácter chino (con tu teclado en pinyin) o pulsa «Omitir».'; return; }
+      answer(han);
+    };
+    $('wsend').onclick = send;
+    $('wskip').onclick = () => answer('');
+    $('winput').onkeydown = e => { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229) send(); };
+    setTimeout(() => $('winput').focus(), 50);
+    return;
+  }
+  const pic = ['l1', 'l2', 'r1'].includes(q.p);
+  if (pic) O.className = 'opts ' + (q.opts.length === 3 ? 'pics3' : 'pics');
+  if (q.p === 'w1') O.className = 'opts pics';
+  q.opts.forEach((op, i) => {
+    const b = document.createElement('button');
+    if (pic) b.innerHTML = `<span class="em">${op[0]}</span>`;
+    else if (q.p === 'w1') b.innerHTML = `<span class="zh" style="font-size:2rem">${esc(op)}</span>`;
+    else b.innerHTML = `<span class="zh">${String.fromCharCode(65 + i)}. ${esc(op)}</span>`;
+    b.onclick = () => answer(i);
+    O.appendChild(b);
+  });
+}
+function sectionIntro(s) {
+  const [t, d] = SEC_INFO[s];
+  $('e-sec').textContent = ''; $('e-extra').innerHTML = ''; $('e-opts').innerHTML = '';
+  $('e-prompt').innerHTML = `<div class="sectitle"><div class="big">${t}</div><p>${d}</p><button class="start-btn" id="go" style="max-width:260px;margin-top:18px">Continuar ▶</button></div>`;
+  $('go').onclick = showQ;
+}
+function playAudio(auto) {
+  const q = qs[qi]; if (!q) return;
+  const lines = audioLines(q); if (!lines) return;
+  const max = modo === 'exam' ? 2 : 99;
+  if (plays >= max) return;
+  const token = qi;
+  // la reproducción solo cuenta cuando de verdad suena (un autoplay bloqueado no gasta el intento)
+  speakLines(lines, () => {
+    if (token !== qi) return;
+    plays++;
+    const left = max - plays;
+    if ($('play-hint')) $('play-hint').textContent = modo === 'exam' ? (left > 0 ? `Puedes escuchar ${left} vez más` : 'Audio ya repetido') : 'Escucha y responde';
+    if ($('play') && left <= 0) $('play').disabled = true;
+  });
+  if (auto) setTimeout(() => { if (token === qi && plays === 0 && $('play-hint')) $('play-hint').textContent = 'Si no oyes nada, toca 🔊'; }, 1800);
+}
+
+/* ───────── responder ───────── */
+const isRight = (q, a) => q.p === 'w2' ? a === q.ans : a === q.ans;
+const correctText = q => q.p === 'w2' ? q.ans : q.p === 'w1' ? q.opts[q.ans]
+  : ['l1', 'l2', 'r1'].includes(q.p) ? `${q.opts[q.ans][0]} ${q.opts[q.ans][1]}` : q.opts[q.ans];
+const userText = (q, a) => (a == null || a === '') ? '(sin responder)' : q.p === 'w2' ? a
+  : q.p === 'w1' ? q.opts[a] : ['l1', 'l2', 'r1'].includes(q.p) ? `${q.opts[a][0]} ${q.opts[a][1]}` : q.opts[a];
+const promptHz = q => {
+  const r = q.raw;
+  if (q.p === 'l1') return r.say;
+  if (q.p === 'l2') return r.say.map(x => `${x[0]}：${x[1]}`).join('　');
+  if (q.p === 'l3') return r.say.map(x => `${x[0]}：${x[1]}`).join('　') + `　问：${r.q}`;
+  if (q.p === 'r4') return r.text + ' ' + r.star;
+  if (q.p === 'w1') return `${r.char} = ${r.given} + ？`;
+  return r.text;
+};
+
+function answer(a) {
+  if (locked) return;
+  const q = qs[qi]; answers[qi] = a; saveRun();
+  if (modo === 'part') {
+    locked = true;
+    const ok = isRight(q, a);
+    if (q.p !== 'w2') [...$('e-opts').children].forEach((b, i) => { b.disabled = true; if (i === q.ans) b.classList.add('ok'); else if (i === a) b.classList.add('bad'); });
+    else { $('winput').disabled = true; $('wsend').style.display = 'none'; $('wskip').style.display = 'none'; }
+    $('e-extra').innerHTML = `<div class="fb ${ok ? 'ok' : 'bad'}">${ok ? '✅ ¡Correcto!' : `❌ Respuesta correcta: <strong class="zh">${esc(correctText(q))}</strong>`}<br>
+      <span class="zh">${esc(promptHz(q))}</span><br><em>${esc(py(promptHz(q)))}</em><br>${esc(q.raw.es || '')}</div>
+      <button class="start-btn" id="next">${qi + 1 >= qs.length ? 'Ver resultado' : 'Siguiente ▶'}</button>`;
+    $('next').onclick = next;
+  } else next();
+}
+function next() { qi++; if (qi >= qs.length) return finish(false); saveRun(); showQ(); }
+
+/* ───────── resultados ───────── */
+function finish(porTiempo) {
+  stopAudio(); clearInterval(timerId); clearRun();
+  $('exam').style.display = 'none'; $('results').style.display = '';
+  while (answers.length < qs.length) answers.push(null);
+  const ok = qs.map((q, i) => answers[i] != null && isRight(q, answers[i]));
+  const total = ok.filter(Boolean).length, pct = Math.round(total / qs.length * 100);
+  const usado = modo === 'exam' ? Math.min(TIEMPO, Math.floor((Date.now() - t0) / 1000)) : 0;
+  $('r-score').innerHTML = `📊 ${total}/${qs.length}<small>${pct}%${modo === 'exam' ? ` · ${Math.floor(usado / 60)}:${String(usado % 60).padStart(2, '0')} min${porTiempo ? ' · ⏰ se acabó el tiempo' : ''}` : ''}</small>`;
+  $('r-verdict').innerHTML = `<span style="color:${pct >= 60 ? '#27ae60' : '#c0392b'}">${pct >= 60 ? 'Vas por encima' : 'Todavía por debajo'} de la referencia del 60 % del HSK 2.0 (120/200). ${pct >= 60 ? '¡Sigue así! 加油' : 'Repasa los errores de abajo y vuelve a intentarlo. 加油'}</span>
+    <div style="font-size:.74em;color:#8a8a93;margin-top:6px">Estimación no oficial: el puntaje mínimo del HSK 3.0 no está confirmado.</div>`;
+  // por sección
+  $('r-parts').innerHTML = '';
+  Object.entries(SECTIONS).forEach(([s, ps]) => {
+    const idx = qs.map((q, i) => ps.includes(q.p) ? i : -1).filter(i => i >= 0);
+    if (!idx.length) return;   // en «practicar una parte» solo aparece la sección que se practicó
+    const n = idx.filter(i => ok[i]).length;
+    $('r-parts').insertAdjacentHTML('beforeend', `<div class="ig"><div class="n">${n}/${idx.length}</div><div class="t">${SEC_INFO[s][0]} · ${Math.round(n / idx.length * 100)}%</div></div>`);
+  });
+  // revisión
+  const R = $('r-rev'); R.innerHTML = '<div class="lbl" style="border:none">Revisión de errores</div>';
+  let errores = 0;
+  qs.forEach((q, i) => {
+    if (ok[i]) return; errores++;
+    const aud = audioLines(q);
+    const d = document.createElement('div'); d.className = 'item';
+    d.innerHTML = `<strong>${i + 1}.</strong> <span class="zh">${esc(promptHz(q))}</span> ${aud ? `<button data-i="${i}" title="Escuchar">🔊</button>` : ''}<br>
+      <em>${esc(py(promptHz(q)))}</em><br>${esc(q.raw.es || '')}<br>
+      ✅ <strong class="zh">${esc(correctText(q))}</strong> &nbsp;·&nbsp; ❌ ${esc(userText(q, answers[i]))}`;
+    R.appendChild(d);
+  });
+  R.querySelectorAll('button[data-i]').forEach(b => b.onclick = () => speakLines(audioLines(qs[+b.dataset.i])));
+  if (!errores) R.innerHTML = '<div style="text-align:center; padding:10px;">💯 ¡Perfecto! Ni un solo error.</div>';
+  // historial
+  try {
+    const h = JSON.parse(localStorage.getItem('hsk2-sim') || '[]');
+    h.unshift({ t: Date.now(), ok: total, n: qs.length, m: modo === 'exam' ? 'completo' : META[qs[0].p][0] });
+    localStorage.setItem('hsk2-sim', JSON.stringify(h.slice(0, 8)));
+  } catch (e) {}
+}
+$('again').onclick = () => { $('results').style.display = 'none'; $('intro').style.display = ''; renderHist(); };
+
+function renderHist() {
+  try {
+    const h = JSON.parse(localStorage.getItem('hsk2-sim') || '[]');
+    if (!h.length) return;
+    $('hist').innerHTML = h.map(x => `${new Date(x.t).toLocaleDateString('es-CL', { day: 'numeric', month: 'short' })} · ${esc(x.m)} · <strong>${x.ok}/${x.n}</strong> (${Math.round(x.ok / x.n * 100)}%)`).join('<br>');
+    $('histcard').style.display = '';
+  } catch (e) {}
+}
+renderHist();
+speechSynthesis.getVoices();   // en algunos navegadores las voces cargan en diferido
+</script>
+</body>
+</html>
