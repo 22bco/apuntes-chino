@@ -32,7 +32,17 @@ EXTRA = [('你好吗', 'ni3 hao3 ma5', 'how are you?'), ('您好', 'nin2 hao3', 
          ('打电话', 'da3 dian4 hua4', 'to make a phone call'), ('回电话', 'hui2 dian4 hua4', 'to call back'),
          ('你呢', 'ni3 ne5', 'and you?'), ('我也是', 'wo3 ye3 shi4', 'me too'), ('不客气', 'bu4 ke4 qi5', "you're welcome"),
          ('没关系', 'mei2 guan1 xi5', "it doesn't matter"), ('不用了', 'bu4 yong4 le5', 'no need'),
-         ('接朋友', 'jie1 peng2 you5', 'to pick up a friend'), ('接人', 'jie1 ren2', 'to pick sb up')]
+         ('接朋友', 'jie1 peng2 you5', 'to pick up a friend'), ('接人', 'jie1 ren2', 'to pick sb up'), ('学编程', 'xue2 bian1 cheng2', 'to learn programming')]
+# Números del 11 al 99 (二十三, 五十八…): jieba no los trae y el predictor los partiría (二 + 是 + 三).
+_D = [('一', 'yi1'), ('二', 'er4'), ('三', 'san1'), ('四', 'si4'), ('五', 'wu3'), ('六', 'liu4'), ('七', 'qi1'), ('八', 'ba1'), ('九', 'jiu3')]
+for _i in range(11, 100):
+    _t, _u = divmod(_i, 10)
+    _hz = ('' if _t == 1 else _D[_t - 1][0]) + '十' + (_D[_u - 1][0] if _u else '')
+    _py = ' '.join(([] if _t == 1 else [_D[_t - 1][1]]) + ['shi2'] + ([_D[_u - 1][1]] if _u else []))
+    EXTRA.append((_hz, _py, str(_i)))
+# Sujeto + 是: tan comunes que «woshi» debe dar 我是 antes que 卧室.
+EXTRA += [('我是', 'wo3 shi4', 'I am'), ('你是', 'ni3 shi4', 'you are'), ('他是', 'ta1 shi4', 'he is'),
+          ('她是', 'ta1 shi4', 'she is'), ('这是', 'zhe4 shi4', 'this is'), ('那是', 'na4 shi4', 'that is')]
 SKIP_GLOSS = re.compile(r'^(old |archaic |)variant of|^see [^ ]+$|^used in |^Japanese variant|^erhua variant', re.I)
 
 

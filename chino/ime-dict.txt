@@ -40,7 +40,7 @@
 个	ge4	125538	(classifier used before a noun that has 
 后	hou4	124793	empress; queen
 去	qu4	123402	to go; to go to (a place)
-那	na4	111547	(specifier) that; the; those (colloquial
+那	na4	111548	(specifier) that; the; those (colloquial
 但	dan4	110709	but; yet; however; still; merely; only; 
 从	cong2	110435	from; through; via; (bound form) to foll
 月	yue4	110207	moon; month
@@ -136,6 +136,23 @@
 这种	zhe4 zhong3	40923	this kind of
 长	chang2	40281	long; (bound form) length
 市	shi4	40141	market; city
+七十	qi1 shi2	40000	70
+三十	san1 shi2	40000	30
+九十	jiu3 shi2	40000	90
+二十	er4 shi2	40000	20
+五十	wu3 shi2	40000	50
+八十	ba1 shi2	40000	80
+六十	liu4 shi2	40000	60
+十一	shi2 yi1	40000	11
+十七	shi2 qi1	40000	17
+十三	shi2 san1	40000	13
+十九	shi2 jiu3	40000	19
+十二	shi2 er4	40000	12
+十五	shi2 wu3	40000	15
+十八	shi2 ba1	40000	18
+十六	shi2 liu4	40000	16
+十四	shi2 si4	40000	14
+四十	si4 shi2	40000	40
 打电话	da3 dian4 hua4	40000	to make a phone call
 没关系	mei2 guan1 xi5	40000	it doesn't matter
 你好吗	ni3 hao3 ma5	40000	how are you?
@@ -153,6 +170,85 @@
 不用了	bu4 yong4 le5	40000	no need
 接朋友	jie1 peng2 you5	40000	to pick up a friend
 接人	jie1 ren2	40000	to pick sb up
+学编程	xue2 bian1 cheng2	40000	to learn programming
+二十一	er4 shi2 yi1	40000	21
+二十二	er4 shi2 er4	40000	22
+二十三	er4 shi2 san1	40000	23
+二十四	er4 shi2 si4	40000	24
+二十五	er4 shi2 wu3	40000	25
+二十六	er4 shi2 liu4	40000	26
+二十七	er4 shi2 qi1	40000	27
+二十八	er4 shi2 ba1	40000	28
+二十九	er4 shi2 jiu3	40000	29
+三十一	san1 shi2 yi1	40000	31
+三十二	san1 shi2 er4	40000	32
+三十三	san1 shi2 san1	40000	33
+三十四	san1 shi2 si4	40000	34
+三十五	san1 shi2 wu3	40000	35
+三十六	san1 shi2 liu4	40000	36
+三十七	san1 shi2 qi1	40000	37
+三十八	san1 shi2 ba1	40000	38
+三十九	san1 shi2 jiu3	40000	39
+四十一	si4 shi2 yi1	40000	41
+四十二	si4 shi2 er4	40000	42
+四十三	si4 shi2 san1	40000	43
+四十四	si4 shi2 si4	40000	44
+四十五	si4 shi2 wu3	40000	45
+四十六	si4 shi2 liu4	40000	46
+四十七	si4 shi2 qi1	40000	47
+四十八	si4 shi2 ba1	40000	48
+四十九	si4 shi2 jiu3	40000	49
+五十一	wu3 shi2 yi1	40000	51
+五十二	wu3 shi2 er4	40000	52
+五十三	wu3 shi2 san1	40000	53
+五十四	wu3 shi2 si4	40000	54
+五十五	wu3 shi2 wu3	40000	55
+五十六	wu3 shi2 liu4	40000	56
+五十七	wu3 shi2 qi1	40000	57
+五十八	wu3 shi2 ba1	40000	58
+五十九	wu3 shi2 jiu3	40000	59
+六十一	liu4 shi2 yi1	40000	61
+六十二	liu4 shi2 er4	40000	62
+六十三	liu4 shi2 san1	40000	63
+六十四	liu4 shi2 si4	40000	64
+六十五	liu4 shi2 wu3	40000	65
+六十六	liu4 shi2 liu4	40000	66
+六十七	liu4 shi2 qi1	40000	67
+六十八	liu4 shi2 ba1	40000	68
+六十九	liu4 shi2 jiu3	40000	69
+七十一	qi1 shi2 yi1	40000	71
+七十二	qi1 shi2 er4	40000	72
+七十三	qi1 shi2 san1	40000	73
+七十四	qi1 shi2 si4	40000	74
+七十五	qi1 shi2 wu3	40000	75
+七十六	qi1 shi2 liu4	40000	76
+七十七	qi1 shi2 qi1	40000	77
+七十八	qi1 shi2 ba1	40000	78
+七十九	qi1 shi2 jiu3	40000	79
+八十一	ba1 shi2 yi1	40000	81
+八十二	ba1 shi2 er4	40000	82
+八十三	ba1 shi2 san1	40000	83
+八十四	ba1 shi2 si4	40000	84
+八十五	ba1 shi2 wu3	40000	85
+八十六	ba1 shi2 liu4	40000	86
+八十七	ba1 shi2 qi1	40000	87
+八十八	ba1 shi2 ba1	40000	88
+八十九	ba1 shi2 jiu3	40000	89
+九十一	jiu3 shi2 yi1	40000	91
+九十二	jiu3 shi2 er4	40000	92
+九十三	jiu3 shi2 san1	40000	93
+九十四	jiu3 shi2 si4	40000	94
+九十五	jiu3 shi2 wu3	40000	95
+九十六	jiu3 shi2 liu4	40000	96
+九十七	jiu3 shi2 qi1	40000	97
+九十八	jiu3 shi2 ba1	40000	98
+九十九	jiu3 shi2 jiu3	40000	99
+我是	wo3 shi4	40000	I am
+你是	ni3 shi4	40000	you are
+他是	ta1 shi4	40000	he is
+她是	ta1 shi4	40000	she is
+这是	zhe4 shi4	40000	this is
+那是	na4 shi4	40000	that is
 门	men2	39823	gate; door; doorway; gateway; opening (C
 地区	di4 qu1	39590	region; area (informal or geographical t
 如果	ru2 guo3	38374	if; in case; in the event that
@@ -217,6 +313,7 @@
 万	wan4	29391	ten thousand; a great number
 不同	bu4 tong2	29383	different; distinct
 这里	zhe4 li3	29358	here
+不是	bu4 shi4	29332	no; is not
 省	sheng3	29327	to save; to economize; to be frugal; to 
 当	dang1	29293	(onom.) dong; ding dong (bell)
 学院	xue2 yuan4	29249	college; educational institute
@@ -251,7 +348,6 @@
 市场	shi4 chang3	26927	marketplace; market; bazaar; (economics)
 组织	zu3 zhi1	26922	to organize; organization
 工业	gong1 ye4	26775	industry
-不是	bu4 shi4	26671	no; is not
 建设	jian4 she4	26381	to build; to construct; to establish; to
 名	ming2	26255	name; noun (part of speech)
 二	er4	26135	two; 2
@@ -369,7 +465,6 @@
 字	zi4	20380	letter; symbol
 自然	zi4 ran2	20269	nature; natural
 入	ru4	20209	to enter; to go into; to join; to become
-不是	bu4 shi5	20184	fault; blame
 大学	da4 xue2	20025	university; college
 真	zhen1	19988	really; truly
 拿	na2	19956	to hold; to seize
@@ -425,6 +520,7 @@
 近	jin4	17557	near; close to
 杀	sha1	17552	to kill; to slay; to murder; to attack; 
 单位	dan1 wei4	17532	unit (of measure); unit (group of people
+不是	bu4 shi5	17523	fault; blame
 清	qing1	17519	(of water etc) clear; clean; quiet; stil
 如此	ru2 ci3	17518	like this; so; such
 学	xue2	17482	to learn; to study
@@ -3109,7 +3205,6 @@
 测量	ce4 liang2	2589	survey; to measure
 进程	jin4 cheng2	2589	course of events; process; (computing) p
 延伸	yan2 shen1	2586	to extend; to stretch; to expand; to spr
-十五	shi2 wu3	2584	fifteen; 15
 热带	re4 dai4	2584	the tropics; tropical
 发动机	fa1 dong4 ji1	2584	engine; motor
 禁止	jin4 zhi3	2582	to prohibit; to forbid
@@ -3480,7 +3575,6 @@
 旅行社	lv3 xing2 she4	2232	travel agency
 能源	neng2 yuan2	2232	energy sources; energy
 批判	pi1 pan4	2231	to criticize; critique
-教学	jiao4 xue2	2229	teaching; instruction
 昨日	zuo2 ri4	2229	yesterday
 讨	tao3	2229	to invite; to provoke
 冷笑	leng3 xiao4	2227	to sneer; to laugh grimly
@@ -3500,6 +3594,7 @@
 亡	wang2	2209	to die; to lose
 教训	jiao4 xun5	2207	to provide guidance; to lecture sb; to u
 适宜	shi4 yi2	2206	suitable; appropriate
+教学	jiao4 xue2	2205	teaching; instruction
 展示	zhan3 shi4	2204	to reveal; to display; to show; to exhib
 武林	wu3 lin2	2204	martial arts (social) circles
 影	ying3	2202	picture; image
@@ -4089,6 +4184,7 @@
 一辈子	yi1 bei4 zi5	1821	(for) a lifetime
 瘦	shou4	1821	thin; to lose weight
 摩	mo2	1820	to rub
+教学	jiao1 xue2	1819	to teach
 不利	bu4 li4	1818	unfavorable; disadvantageous
 景观	jing3 guan1	1818	landscape
 宣言	xuan1 yan2	1817	declaration; manifesto
@@ -4110,7 +4206,6 @@
 启动	qi3 dong4	1810	to start (a machine); (fig.) to set in m
 登记	deng1 ji4	1810	to register (one's name)
 脖子	bo2 zi5	1810	neck
-十三	shi2 san1	1808	thirteen; 13
 瓶	ping2	1808	bottle; vase
 南京	nan2 jing1	1807	see 南京市; Nanjing, capital of the Ming dy
 明朝	ming2 zhao1	1807	tomorrow morning; the following morning
@@ -4136,7 +4231,6 @@
 童	tong2	1797	child
 指挥部	zhi3 hui1 bu4	1796	headquarters; command post
 屋子	wu1 zi5	1795	house; room
-教学	jiao1 xue2	1795	to teach
 皇家	huang2 jia1	1795	royal; imperial household
 小子	xiao3 zi5	1793	(coll.) boy; (derog.) joker
 民众	min2 zhong4	1793	the populace; the masses; the common peo
@@ -4434,7 +4528,6 @@
 跪下	gui4 xia5	1636	to kneel down
 火炮	huo3 pao4	1635	cannon; gun
 两边	liang3 bian1	1634	either side; both sides
-十四	shi2 si4	1634	fourteen; 14
 洋	yang2	1634	ocean; vast
 产卵	chan3 luan3	1634	to lay eggs
 网友	wang3 you3	1634	online friend; netizen; Internet user
@@ -4984,7 +5077,6 @@
 位居	wei4 ju1	1409	to be located at
 俊	jun4	1409	smart; eminent
 兑换	dui4 huan4	1409	to convert; to exchange
-二十	er4 shi2	1408	twenty; 20
 回忆	hui2 yi4	1408	to recall; memories
 增设	zeng1 she4	1408	to add to existing facilities or service
 揭露	jie1 lu4	1408	to expose; to unmask
@@ -5020,7 +5112,6 @@
 发放	fa1 fang4	1397	to provide; to give
 肩头	jian1 tou2	1397	on one's shoulders; (dialect) shoulder
 零售	ling2 shou4	1397	to retail; to sell in small quantities
-十二	shi2 er4	1396	twelve; 12
 少将	shao4 jiang4	1396	major general; rear admiral
 恰好	qia4 hao3	1396	as it turns out; by lucky coincidence
 凑	cou4	1396	to gather together, pool or collect; to 
@@ -5304,7 +5395,6 @@
 随意	sui2 yi4	1306	as one wishes; according to one's wishes
 明明	ming2 ming2	1305	obviously; plainly
 法定	fa3 ding4	1305	statutory; law-based; legal
-十八	shi2 ba1	1304	eighteen; 18
 求职	qiu2 zhi2	1304	to seek employment
 故宫	gu4 gong1	1303	former imperial palace
 时分	shi2 fen1	1303	time; period during the day
@@ -5762,7 +5852,6 @@
 竖	shu4	1185	to erect; vertical
 小弟	xiao3 di4	1184	little brother; I, your little brother (
 百万	bai3 wan4	1184	million
-十六	shi2 liu4	1183	sixteen; 16
 合乎	he2 hu1	1183	to accord with; to conform to
 厂商	chang3 shang1	1183	manufacturer; producer
 牛肉	niu2 rou4	1183	beef
@@ -6017,7 +6106,6 @@
 这会儿	zhe4 hui4 r5	1117	(coll.) now; this moment
 乘机	cheng2 ji1	1116	to take the opportunity; to take a plane
 内陆	nei4 lu4	1116	inland; interior
-十一	shi2 yi1	1116	eleven; 11
 闷	men4	1116	bored; depressed
 来回	lai2 hui2	1115	to make a round trip; return journey
 削弱	xue1 ruo4	1115	to weaken; to impair
@@ -8097,7 +8185,6 @@
 歼	jian1	748	to annihilate; abbr. for 殲擊機|歼击机, fighte
 演讲	yan3 jiang3	748	to give a lecture; to make a speech
 迎来	ying2 lai2	748	to welcome (a visitor or newcomer); (fig
-三十	san1 shi2	747	thirty; 30
 以至于	yi3 zhi4 yu2	747	down to; up to
 动弹	dong4 tan5	747	to budge
 地毯	di4 tan3	747	carpet; rug
@@ -8800,7 +8887,6 @@
 隐瞒	yin3 man2	667	to conceal; to hide (a taboo subject)
 餐厅	can1 ting1	667	dining hall; dining room
 主帅	zhu3 shuai4	666	(military) commander-in-chief; (sports) 
-五十	wu3 shi2	666	fifty
 动荡	dong4 dang4	666	unrest (social or political); turmoil
 同类	tong2 lei4	666	similar; same type
 性子	xing4 zi5	666	temper
@@ -9204,7 +9290,6 @@
 修养	xiu1 yang3	627	accomplishment; training
 全场	quan2 chang3	627	everyone present; the whole audience
 匪	fei3	627	bandit; (literary) not
-十七	shi2 qi1	627	seventeen; 17
 喊声	han3 sheng1	627	to yell; hubbub
 威风	wei1 feng1	627	awe-inspiring bearing; authority; power;
 承包	cheng2 bao1	627	to contract; to undertake (a job)
@@ -10819,7 +10904,6 @@
 何人	he2 ren2	494	who
 传给	chuan2 gei3	494	to pass on to; to transfer to; to hand o
 商品经济	shang1 pin3 jing1 ji4	494	commodity economy
-四十	si4 shi2	494	forty; 40
 坟墓	fen2 mu4	494	grave; tomb
 外号	wai4 hao4	494	nickname
 好比	hao3 bi3	494	to be just like; can be compared to
@@ -12050,7 +12134,6 @@
 电场	dian4 chang3	424	electric field
 侧重	ce4 zhong4	423	to place particular emphasis on
 内乱	nei4 luan4	423	internal disorder; civil strife
-六十	liu4 shi2	423	sixty; 60
 前日	qian2 ri4	423	day before yesterday
 匀	yun2	423	even; well-distributed
 地段	di4 duan4	423	section; district
@@ -12900,7 +12983,6 @@
 尽数	jin3 shu4	382	(Tw) in its entirety; all of it; all of 
 冷淡	leng3 dan4	382	cold; indifferent
 出使	chu1 shi3	382	to go abroad as ambassador; to be sent o
-十九	shi2 jiu3	382	nineteen; 19
 吭声	keng1 sheng1	382	to utter a word
 多多	duo1 duo1	382	many; much
 大堂	da4 tang2	382	lobby
@@ -13134,6 +13216,7 @@
 马铃薯	ma3 ling2 shu3	373	potato
 一应	yi1 ying1	372	all; every
 不休	bu4 xiu1	372	endlessly; ceaselessly
+六合	liu4 he2	372	the six directions (north, south, east, 
 出力	chu1 li4	372	to exert oneself
 周身	zhou1 shen1	372	whole body
 唱片	chang4 pian4	372	gramophone record; LP
@@ -13578,7 +13661,6 @@
 贮	zhu4	354	to store; to save
 难当	nan2 dang1	354	hard to endure (hot weather, itchiness e
 首轮	shou3 lun2	354	first round (of a competition etc)
-七十	qi1 shi2	353	seventy; 70
 不失	bu4 shi1	353	still possesses; yet retains (some posit
 乖乖	guai1 guai1	353	(of a child) well-behaved; obediently
 亮点	liang4 dian3	353	highlight; bright spot
@@ -13893,7 +13975,6 @@
 面皮	mian4 pi2	341	cheek; face
 世代相传	shi4 dai4 xiang1 chuan2	340	passed on from generation to generation 
 丢掉	diu1 diao4	340	to lose; to throw away
-九十	jiu3 shi2	340	ninety
 凌空	ling2 kong1	340	be high up in the sky
 唯心主义	wei2 xin1 zhu3 yi4	340	philosophy of idealism, the doctrine tha
 尘埃	chen2 ai1	340	dust
@@ -18382,7 +18463,6 @@
 借给	jie4 gei3	213	to lend to sb
 光复	guang1 fu4	213	to recover (territory or power); the lib
 公馆	gong1 guan3	213	residence (of sb rich or important); man
-六合	liu4 he2	213	the six directions (north, south, east, 
 丛生	cong2 sheng1	213	growing as a thicket; overgrown
 可好	ke3 hao3	213	good or not?; luckily
 地下室	di4 xia4 shi4	213	basement; cellar
@@ -21756,7 +21836,6 @@
 不可分割	bu4 ke3 fen1 ge1	157	inalienable; unalienable
 二维	er4 wei2	157	two-dimensional
 五岳	wu3 yue4	157	Five Sacred Mountains of the Daoists, na
-八十	ba1 shi2	157	eighty; 80
 分辩	fen1 bian4	157	to explain the facts; to defend against 
 前敌	qian2 di2	157	front line (military)
 剂型	ji4 xing2	157	delivery mechanism of a medicine (e.g. p
@@ -36907,7 +36986,6 @@
 倒挂	dao4 gua4	51	lit. to hang upside down; fig. topsy-tur
 做派	zuo4 pai4	51	way of doing sth; behavior
 克什米尔	ke4 shi2 mi3 er3	51	Kashmir
-六合	lu4 he2	51	see 六合區|六合区
 冤狱	yuan1 yu4	51	unjust charge or verdict; miscarriage of
 冰凌	bing1 ling2	51	icicle
 凡夫俗子	fan2 fu1 su2 zi3	51	common people; ordinary folk
@@ -39921,81 +39999,3 @@
 演播室	yan3 bo1 shi4	42	broadcasting studio
 汉学	han4 xue2	42	sinology; Chinese studies (in foreign sc
 潞	lu4	42	name of a river; surname Lu
-滤纸	lv4 zhi3	42	filter paper
-灌木林	guan4 mu4 lin2	42	shrubbery; low wood
-灼烧	zhuo2 shao1	42	to burn; to scorch
-炙热	zhi4 re4	42	extremely hot (weather); blazing (sun)
-煎饼	jian1 bing3	42	jianbing, a savory Chinese crêpe; pancak
-熟视无睹	shu2 shi4 wu2 du3	42	(idiom) to turn a blind eye to (sth one 
-爨	cuan4	42	cooking-stove; to cook
-爬虫	pa2 chong2	42	reptile; (Internet) web crawler
-牌号	pai2 hao4	42	trademark
-牙根	ya2 gen1	42	root of tooth
-牛乳	niu2 ru3	42	cow's milk
-牛油	niu2 you2	42	butter; beef tallow
-牡牛	mu3 niu2	42	bull
-狂妄自大	kuang2 wang4 zi4 da4	42	arrogant and conceited
-猛涨	meng3 zhang3	42	(of water) to soar; (of prices) to skyro
-独孤	du2 gu1	42	two-character surname Dugu
-玉林	yu4 lin2	42	see 玉林市
-玲珑剔透	ling2 long2 ti1 tou4	42	exquisitely made; very clever
-琵琶骨	pi2 pa5 gu3	42	(old) scapula
-生厌	sheng1 yan4	42	to disgust; to pall
-男性化	nan2 xing4 hua4	42	to masculinize; masculinization
-疑兵	yi2 bing1	42	troops deployed to mislead the enemy
-痼疾	gu4 ji2	42	chronic disease
-发展商	fa1 zhan3 shang1	42	(HK) (real estate etc) developer
-益州	yi4 zhou1	42	name of old state in modern Sichuan
-监牢	jian1 lao2	42	prison; jail
-真刀真枪	zhen1 dao1 zhen1 qiang1	42	(lit.) real swords and spears (idiom); (
-瞭望台	liao4 wang4 tai2	42	observation platform; lookout platform
-砑	ya4	42	to calender
-破除迷信	po4 chu2 mi2 xin4	42	to eliminate superstition (idiom)
-砜	feng1	42	sulfone
-祖冲之	zu3 chong1 zhi1	42	Zu Chongzhi (429-500), astronomer and ma
-神女	shen2 nv3	42	goddess; (old) prostitute
-私仇	si1 chou2	42	personal grudge
-种树	zhong4 shu4	42	to plant trees
-窈窕	yao3 tiao3	42	(literary) (of a woman) graceful and ref
-窗玻璃	chuang1 bo1 li2	42	window pane
-竞价	jing4 jia4	42	price competition; bid (in an auction)
-竹篾	zhu2 mie4	42	bamboo strip
-笑盈盈	xiao4 ying2 ying2	42	smilingly; to be all smiles
-筇	qiong2	42	(in ancient texts) type of bamboo someti
-紩	zhi4	42	to stitch; to mend
-絮絮叨叨	xu4 xu5 dao1 dao1	42	long-winded; garrulous
-丝织物	si1 zhi1 wu4	42	woven silk fabric
-紧追	jin3 zhui1	42	to pursue closely
-紧邻	jin3 lin2	42	to be right next to; close neighbor
-总汇	zong3 hui4	42	(of streams) to come together; to conver
-罂	ying1	42	earthen jar with small mouth
-骂骂咧咧	ma4 ma5 lie1 lie1	42	to swear while talking; to be foul-mouth
-美人计	mei3 ren2 ji4	42	honey trap; sexual entrapment
-美容师	mei3 rong2 shi1	42	hairdresser; beautician (male)
-群策群力	qun2 ce4 qun2 li4	42	(idiom) to act in concert; to pool ideas
-老态龙钟	lao3 tai4 long2 zhong1	42	(idiom) doddering; senile
-老窝	lao3 wo1	42	nest; den (for animals); (fig.) lair; hi
-聚义	ju4 yi4	42	(literary) to band together in a just ca
-聚苯乙烯	ju4 ben3 yi3 xi1	42	polystyrene
-胎体	tai1 ti3	42	(in ceramics, lacquerware etc) the base 
-脊索动物	ji3 suo3 dong4 wu4	42	chordata
-脑瓜	nao3 gua1	42	skull; brain
-腰鼓	yao1 gu3	42	waist drum; waist-drum dance (Han ethnic
-腻烦	ni4 fan5	42	bored; to be fed up with
-脸蛋儿	lian3 dan4 r5	42	cheek; face (often of child)
-卧式	wo4 shi4	42	(of an object or device) horizontal in d
-色相	se4 xiang4	42	coloration; hue
-花环	hua1 huan2	42	garland; floral hoop
-若果	ruo4 guo3	42	(literary) if; supposing that
-万死不辞	wan4 si3 bu4 ci2	42	ten thousand deaths will not prevent me 
-葱茏	cong1 long2	42	verdant and lush
-薨	hong1	42	death of a prince; swarming
-艺术史	yi4 shu4 shi3	42	art history
-处刑	chu3 xing2	42	to sentence; to condemn
-虚度	xu1 du4	42	to fritter away (one's time)
-蚰	you2	42	see 蚰蜒
-蝽	chun1	42	bedbug
-融雪	rong2 xue3	42	melting snow; a thaw
-萤	ying2	42	firefly; glow-worm
-蠢人	chun3 ren2	42	fool; imbecile
-行尸走肉	xing2 shi1 zou3 rou4	42	walking corpse (idiom); zombie

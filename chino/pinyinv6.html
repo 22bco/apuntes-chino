@@ -580,6 +580,13 @@
     <button class="act" id="ime-forget" title="Borra el orden aprendido y las frases guardadas en este navegador"><i data-icon="refresh"></i>Olvidar lo aprendido</button>
   </div>
   <div class="grp">
+    <div class="grp-label">Pinyin flexible <span style="color:#bbb;font-weight:400;">· s/sh, z/zh, c/ch, n/l, an/ang…</span></div>
+    <div class="seg" data-control="fuzzy">
+      <button data-value="on">Sí</button>
+      <button data-value="off" class="active">No</button>
+    </div>
+  </div>
+  <div class="grp">
     <div class="grp-label">Traducción al español</div>
     <div class="seg" data-control="autoTr">
       <button data-value="on">Automática</button>
@@ -775,6 +782,13 @@ window.ChinoIME = (function () {
   // quien no escribe la ü con v teclea u: «lu» también encuentra 旅 (lv), «nu» 女 (nv)
   const alias = s => /^[ln]v/.test(s) ? s.replace('v', 'u') : s;
 
+  /* Pinyin difuso (模糊音, como en Sogou): opcional, desde el Menú. Junta los pares que más se
+     confunden al escribir: z/zh, c/ch, s/sh, n/l, an/ang, en/eng, in/ing. */
+  let fuzzy = false;
+  const fz = s => s.replace(/^([zcs])h/, '$1').replace(/^l/, 'n').replace(/([aei])ng$/, '$1n');
+  const FUZZ = new Map();               // forma difusa → sílabas reales
+  SYL.forEach(s => { const k = fz(s); if (!FUZZ.has(k)) FUZZ.set(k, []); FUZZ.get(k).push(s); });
+
   let index = [];                       // [{hz, sy:[…], py, f, es, en, tag, rank, site, user}]
   const byKey = new Map();              // hz|sílabas → entrada (para fusionar fuentes)
   const byFirst = new Map();            // primera sílaba (y su alias) → entradas
@@ -923,12 +937,15 @@ window.ChinoIME = (function () {
     return from(0).filter(x => x.length).slice(0, max || 8);
   }
 
-  const tokOk = (tok, syl) => tok.kind === 'full' ? (syl === tok.t || alias(syl) === tok.t) : (syl.startsWith(tok.t) || alias(syl).startsWith(tok.t));
+  const tokExact = (tok, syl) => tok.kind === 'full' ? (syl === tok.t || alias(syl) === tok.t) : (syl.startsWith(tok.t) || alias(syl).startsWith(tok.t));
+  const tokFuzzy = (tok, syl) => tok.kind === 'full' ? fz(syl) === fz(tok.t) || fz(alias(syl)) === fz(tok.t)
+    : fz(syl).startsWith(fz(tok.t)) || syl.startsWith(fz(tok.t));
+  const tokOk = (tok, syl) => tokExact(tok, syl) || (fuzzy && tokFuzzy(tok, syl));
   // entradas cuyas sílabas calzan con tokens[i..]; devuelve [{e, m}] (m = tokens usados)
   function wordsAt(T, i) {
     const tok = T[i], firsts = [];
-    if (tok.kind === 'full') firsts.push(tok.t);
-    else SYL.forEach(s => { if (s.startsWith(tok.t) || alias(s).startsWith(tok.t)) firsts.push(s); });
+    if (tok.kind === 'full') { firsts.push(tok.t); if (fuzzy) firsts.push(...(FUZZ.get(fz(tok.t)) || []).filter(x => x !== tok.t)); }
+    else SYL.forEach(s => { if (tokOk(tok, s)) firsts.push(s); });
     const out = [], seen = new Set();
     for (const f of firsts) for (const e of (byFirst.get(f) || [])) {
       const m = e.sy.length;
@@ -953,6 +970,7 @@ window.ChinoIME = (function () {
       else if (T[k].kind === 'part') s -= 0.25;
       if (T[k].kind === 'full' && e.sy[k - i] !== T[k].t) s -= 0.3;   // vino por el alias u→ü
       if (T[k].v) s -= 0.6;
+      if (fuzzy && !tokExact(T[k], e.sy[k - i])) s -= 0.7;   // solo calzó en modo difuso: un poco más abajo
     }
     // con iniciales solas, un carácter suelto es demasiado ambiguo
     if (m === 1 && T[i].kind === 'init') s -= 1.5;
@@ -961,6 +979,8 @@ window.ChinoIME = (function () {
 
   const WORD_COST = 3, SINGLE_COST = 3.5;   // al armar frases: pocas palabras largas antes que caracteres sueltos
   const FINAL = new Set([...'吗呢吧啊了啦呀']);
+  const NUM = /^[一二两三四五六七八九十百千万几零]+$/;
+  const UNIT = new Set([...'岁点个块本件只双张次分号月年天位把条杯斤口']);
   // 我, 是, 的, 在… (los más usados de todos) y las partículas al final de la frase sí van sueltos
   const singleCost = (e, last) => SINGLE_COST - (e.f > 200000 ? 2 : 0) - (last && FINAL.has(e.hz) ? 1.5 : 0);
   // la mejor frase que cubre todos los tokens (Viterbi: favorece palabras largas y frecuentes)
@@ -972,7 +992,15 @@ window.ChinoIME = (function () {
         .map(o => ({ ...o, sc: wordScore(o.e, T, i, o.m) - WORD_COST - (o.m === 1 ? singleCost(o.e, i + 1 === T.length) : 0) }))
         .sort((x, y) => y.sc - x.sc).slice(0, 25);
       for (const o of opts) {
-        const j = i + o.m, s = dp[i].s + o.sc;
+        const j = i + o.m;
+        let s = dp[i].s + o.sc;
+        if (o.m === 1) {
+          const prev = dp[i].path[dp[i].path.length - 1];
+          if (prev && prev.hz === o.e.hz) s -= 3;                       // 是是, 的的: casi nunca es eso
+          const unit = prev && NUM.test(prev.hz) && UNIT.has(o.e.hz);
+          if (unit) s += 3;                                               // 十四 + 岁, 三 + 本, 八 + 点
+          else if (fuzzy && !tokExact(T[i], o.e.sy[0])) s -= 2;          // suelto y solo por el modo difuso
+        } else if (NUM.test(o.e.hz)) s += 1.5;                           // 十四, 二十: el número entero, no 是 + 四
         if (!dp[j] || s > dp[j].s) dp[j] = { s, path: dp[i].path.concat(o.e) };
       }
     }
@@ -1092,6 +1120,8 @@ window.ChinoIME = (function () {
     get size() { return index.length; },
     get loaded() { return siteLoaded; },
     get dictLoaded() { return dictLoaded; },
+    get fuzzy() { return fuzzy; },
+    set fuzzy(v) { fuzzy = !!v; },
   };
 })();
 </script>
@@ -1809,8 +1839,9 @@ window.ChinoIME = (function () {
   /* v6: traducción automática al terminar de escribir una tarjeta (Menú → Traducción al español).
      Solo toca las traducciones que puso ella misma (card.trAuto); una escrita a mano se respeta. */
   const LS_PREFS = 'pinyinv6-prefs';
-  const prefs = { autoTr: false };
+  const prefs = { autoTr: false, fuzzy: false };
   try { Object.assign(prefs, JSON.parse(localStorage.getItem(LS_PREFS) || '{}')); } catch (e) {}
+  if (window.ChinoIME) ChinoIME.fuzzy = prefs.fuzzy;
   const saveTrPrefs = () => { try { localStorage.setItem(LS_PREFS, JSON.stringify(prefs)); } catch (e) {} };
   async function autoTranslate(card) {
     if (!prefs.autoTr || sync.ro || card.plain || (card.tr && !card.trAuto)) return;
@@ -2463,6 +2494,12 @@ window.ChinoIME = (function () {
       seg.querySelectorAll('button').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       const ctrl = seg.dataset.control;
+      if (ctrl === 'fuzzy') {            // v6: pinyin difuso, preferencia de este navegador
+        prefs.fuzzy = btn.dataset.value === 'on';
+        ChinoIME.fuzzy = prefs.fuzzy;
+        saveTrPrefs();
+        return;
+      }
       if (ctrl === 'autoTr') {           // v6: preferencia de este navegador, no de la pizarra
         prefs.autoTr = btn.dataset.value === 'on';
         saveTrPrefs();
@@ -2563,7 +2600,7 @@ window.ChinoIME = (function () {
     root.dataset.tone = state.tone;
     document.querySelectorAll('.menu .seg').forEach(seg => {
       const ctrl = seg.dataset.control;
-      const want = ctrl === 'assist' ? (state.assist ? 'on' : 'off') : ctrl === 'autoTr' ? (prefs.autoTr ? 'on' : 'off') : state[ctrl];
+      const want = ctrl === 'assist' ? (state.assist ? 'on' : 'off') : ctrl === 'autoTr' ? (prefs.autoTr ? 'on' : 'off') : ctrl === 'fuzzy' ? (prefs.fuzzy ? 'on' : 'off') : state[ctrl];
       seg.querySelectorAll('button').forEach(b =>
         b.classList.toggle('active', b.dataset.value === want));
     });
