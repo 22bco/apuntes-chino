@@ -16,7 +16,9 @@
   "py": "àihào",
   "es": "afición, hobby; gustar de",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "白色",
@@ -41,7 +43,9 @@
   "py": "bāng",
   "es": "ayudar",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "帮忙",
@@ -113,7 +117,9 @@
   "py": "bù hǎoyìsi",
   "es": "disculpa; qué pena (vergüenza leve)",
   "cat": "expresiones",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "长",
@@ -133,7 +139,8 @@
   "cat": "lugares",
   "clases": [
    "basico2/clase03",
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -150,7 +157,9 @@
   "py": "chūguó",
   "es": "ir al extranjero",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "出来",
@@ -167,7 +176,9 @@
   "py": "chūmén",
   "es": "salir de casa",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "出去",
@@ -195,14 +206,18 @@
   "py": "cí",
   "es": "palabra, vocablo",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "次",
   "py": "cì",
   "es": "vez (clasificador de ocasiones)",
   "cat": "particulas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "从",
@@ -218,7 +233,9 @@
   "py": "cóngxiǎo",
   "es": "desde pequeño",
   "cat": "tiempo",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "错",
@@ -247,14 +264,18 @@
   "py": "dǎchē",
   "es": "tomar un taxi",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "打开",
   "py": "dǎkāi",
   "es": "abrir (algo)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "但",
@@ -275,7 +296,8 @@
    "basico3/clase04",
    "basico3/clase09",
    "intermedio1/clase04",
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -302,7 +324,9 @@
   "py": "děng",
   "es": "esperar; etcétera",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "地铁",
@@ -332,14 +356,18 @@
   "py": "dǒng",
   "es": "entender, comprender",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "动",
   "py": "dòng",
   "es": "mover(se)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "饭馆",
@@ -408,7 +436,9 @@
   "py": "gēn",
   "es": "con; y; seguir",
   "cat": "particulas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "公交车",
@@ -433,21 +463,27 @@
   "py": "guòlái",
   "es": "venir hacia acá",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "过年",
   "py": "guònián",
   "es": "celebrar el Año Nuevo",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "过去",
   "py": "guòqù",
   "es": "ir hacia allá; el pasado",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "还是",
@@ -457,7 +493,8 @@
   "clases": [
    "intermedio1/clase02",
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -476,7 +513,8 @@
   "es": "té negro 🍵",
   "cat": "comida",
   "clases": [
-   "basico2/clase05"
+   "basico2/clase05",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -524,7 +562,9 @@
   "py": "huài",
   "es": "malo, estropeado",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "回来",
@@ -563,7 +603,8 @@
    "intermedio1/clase03",
    "intermedio1/clase06",
    "intermedio1/clase07",
-   "intermedio1/clase08"
+   "intermedio1/clase08",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -571,14 +612,18 @@
   "py": "jīpiào",
   "es": "boleto de avión",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "记得",
   "py": "jìde",
   "es": "recordar, acordarse",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "间",
@@ -628,14 +673,18 @@
   "py": "jìn",
   "es": "entrar",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "近",
   "py": "jìn",
   "es": "cerca",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "进来",
@@ -643,7 +692,8 @@
   "es": "entrar (hacia acá)",
   "cat": "verbos",
   "clases": [
-   "basico2/clase08"
+   "basico2/clase08",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -651,7 +701,9 @@
   "py": "jìnqù",
   "es": "entrar (hacia allá)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "经常",
@@ -667,7 +719,9 @@
   "py": "jiǔdiàn",
   "es": "hotel 🏨",
   "cat": "lugares",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "就",
@@ -709,7 +763,8 @@
    "intermedio1/clase04",
    "intermedio1/clase05",
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -721,7 +776,8 @@
    "basico2/clase03",
    "basico3/clase01",
    "intermedio1/clase03",
-   "intermedio1/clase08"
+   "intermedio1/clase08",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -729,14 +785,18 @@
   "py": "kāixué",
   "es": "empezar las clases (el curso)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "考",
   "py": "kǎo",
   "es": "examinar, dar un examen",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "考试",
@@ -775,21 +835,27 @@
   "py": "kuài",
   "es": "rápido; pronto",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "快乐",
   "py": "kuàilè",
   "es": "feliz, alegre 😄",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "快要",
   "py": "kuàiyào",
   "es": "estar a punto de, pronto",
   "cat": "adverbios",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "篮球",
@@ -886,7 +952,8 @@
   "cat": "comida",
   "clases": [
    "basico2/clase05",
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -903,14 +970,18 @@
   "py": "màn",
   "es": "lento",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "没意思",
   "py": "méi yìsi",
   "es": "aburrido, sin gracia",
   "cat": "expresiones",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "每",
@@ -937,7 +1008,8 @@
   "es": "entrada, puerta (umbral)",
   "cat": "lugares",
   "clases": [
-   "intermedio1/clase09"
+   "intermedio1/clase09",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -945,7 +1017,9 @@
   "py": "ménpiào",
   "es": "entrada (boleto de acceso)",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "面",
@@ -991,7 +1065,9 @@
   "py": "nàyàng",
   "es": "así, de esa manera",
   "cat": "pronombres",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "奶茶",
@@ -1018,21 +1094,27 @@
   "py": "nánháir",
   "es": "niño, chico 👦",
   "cat": "personas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "鸟",
   "py": "niǎo",
   "es": "pájaro 🐦",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "女孩儿",
   "py": "nǚháir",
   "es": "niña, chica 👧",
   "cat": "personas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "旁边",
@@ -1044,7 +1126,8 @@
    "basico2/clase08",
    "intermedio1/clase02",
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1052,7 +1135,9 @@
   "py": "pǎo",
   "es": "correr",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "跑步",
@@ -1066,7 +1151,8 @@
    "intermedio1/clase04",
    "intermedio1/clase05",
    "intermedio1/clase06",
-   "intermedio1/clase08"
+   "intermedio1/clase08",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1074,7 +1160,9 @@
   "py": "piào",
   "es": "boleto, entrada 🎫",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "妻子",
@@ -1091,7 +1179,9 @@
   "py": "qǐlái",
   "es": "levantarse; (tras verbo) empezar a",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "前面",
@@ -1111,7 +1201,9 @@
   "py": "qíng",
   "es": "despejado, soleado ☀️",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "球",
@@ -1166,7 +1258,9 @@
   "py": "shànglái",
   "es": "subir (hacia acá)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "上面",
@@ -1186,7 +1280,8 @@
   "es": "subir (hacia allá)",
   "cat": "verbos",
   "clases": [
-   "basico3/clase07"
+   "basico3/clase07",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1194,7 +1289,9 @@
   "py": "shàngwǎng",
   "es": "conectarse a internet",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "身体",
@@ -1217,7 +1314,8 @@
    "basico2/clase04",
    "basico3/clase08",
    "intermedio1/clase01",
-   "intermedio1/clase05"
+   "intermedio1/clase05",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1225,14 +1323,18 @@
   "py": "shí",
   "es": "tiempo, momento; cuando",
   "cat": "tiempo",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "事情",
   "py": "shìqing",
   "es": "asunto, cosa (que hacer)",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "手",
@@ -1294,7 +1396,9 @@
   "py": "suīrán",
   "es": "aunque",
   "cat": "conjunciones",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "所以",
@@ -1335,7 +1439,9 @@
   "py": "tí",
   "es": "problema, pregunta (de examen)",
   "cat": "objetos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "条",
@@ -1378,7 +1484,8 @@
   "es": "extranjero (país)",
   "cat": "lugares",
   "clases": [
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1391,7 +1498,8 @@
    "basico2/clase08",
    "basico2/clase09",
    "intermedio1/clase02",
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1399,7 +1507,9 @@
   "py": "wán",
   "es": "terminar, acabar",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "万",
@@ -1417,28 +1527,36 @@
   "py": "wǎng",
   "es": "hacia (dirección)",
   "cat": "particulas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "网上",
   "py": "wǎngshang",
   "es": "en línea, por internet",
   "cat": "lugares",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "忘",
   "py": "wàng",
   "es": "olvidar",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "位",
   "py": "wèi",
   "es": "clasif. cortés de personas",
   "cat": "particulas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "为什么",
@@ -1457,14 +1575,18 @@
   "py": "xīwàng",
   "es": "esperar, desear; esperanza",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "洗",
   "py": "xǐ",
   "es": "lavar",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "洗手间",
@@ -1482,7 +1604,9 @@
   "py": "xiàlái",
   "es": "bajar (hacia acá)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "下面",
@@ -1502,14 +1626,18 @@
   "py": "xiàqù",
   "es": "bajar (hacia allá)",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "小孩儿",
   "py": "xiǎoháir",
   "es": "niño (pequeño)",
   "cat": "personas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "小时候",
@@ -1525,21 +1653,27 @@
   "py": "xiào",
   "es": "reír, sonreír 😄",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "姓",
   "py": "xìng",
   "es": "apellido; apellidarse",
   "cat": "personas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "姓名",
   "py": "xìngmíng",
   "es": "nombre completo",
   "cat": "personas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "颜色",
@@ -1578,7 +1712,9 @@
   "py": "yàodiàn",
   "es": "farmacia",
   "cat": "lugares",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "爷爷",
@@ -1594,7 +1730,9 @@
   "py": "yíhuìr",
   "es": "un ratito, un momento",
   "cat": "tiempo",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "已经",
@@ -1604,7 +1742,8 @@
   "clases": [
    "basico2/clase06",
    "intermedio1/clase08",
-   "intermedio1/clase09"
+   "intermedio1/clase09",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1614,11 +1753,13 @@
   "cat": "adverbios",
   "clases": [
    "basico2/clase08",
+   "basico3/clase03",
    "basico3/clase09",
    "intermedio1/clase02",
    "intermedio1/clase03",
    "intermedio1/clase04",
-   "intermedio1/clase06"
+   "intermedio1/clase06",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1627,7 +1768,8 @@
   "es": "significado, sentido",
   "cat": "objetos",
   "clases": [
-   "basico3/clase03"
+   "basico3/clase03",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1686,7 +1828,8 @@
   "es": "interesante, entretenido",
   "cat": "expresiones",
   "clases": [
-   "basico3/clase03"
+   "basico3/clase03",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1717,7 +1860,8 @@
   "cat": "direcciones",
   "clases": [
    "intermedio1/clase06",
-   "intermedio1/clase07"
+   "intermedio1/clase07",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1725,14 +1869,18 @@
   "py": "yú",
   "es": "pez, pescado 🐟",
   "cat": "comida",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "远",
   "py": "yuǎn",
   "es": "lejos",
   "cat": "adjetivos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "运动",
@@ -1756,7 +1904,9 @@
   "py": "zhàn",
   "es": "estar de pie; estación",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "丈夫",
@@ -1784,14 +1934,18 @@
   "py": "zhèyàng",
   "es": "así, de esta manera",
   "cat": "pronombres",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "着",
   "py": "zhe",
   "es": "partícula de acción/estado en curso",
   "cat": "particulas",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "正",
@@ -1836,7 +1990,9 @@
   "py": "zǒu",
   "es": "caminar, andar; irse",
   "cat": "verbos",
-  "clases": []
+  "clases": [
+   "intermedio1/complemento-hsk2"
+  ]
  },
  {
   "hz": "走路",
@@ -1844,7 +2000,8 @@
   "es": "caminar, ir a pie",
   "cat": "verbos",
   "clases": [
-   "basico3/clase09"
+   "basico3/clase09",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1863,7 +2020,8 @@
    "intermedio1/clase04",
    "intermedio1/clase06",
    "intermedio1/clase08",
-   "intermedio1/clase09"
+   "intermedio1/clase09",
+   "intermedio1/complemento-hsk2"
   ]
  },
  {
@@ -1931,11 +2089,13 @@
   "cat": "adverbios",
   "clases": [
    "basico2/clase09",
+   "basico3/clase03",
    "intermedio1/clase03",
    "intermedio1/clase04",
    "intermedio1/clase06",
    "intermedio1/clase07",
-   "intermedio1/clase08"
+   "intermedio1/clase08",
+   "intermedio1/complemento-hsk2"
   ]
  }
 ]

@@ -255,7 +255,7 @@
     <p>Todo el contenido de las clases, reorganizado en <b>14 temas</b> según el sílabo clásico del HSK 1 (150 palabras; el examen nuevo pide 300): números, la hora, partículas, verbos modales, interrogativos y más.</p>
     <div class="hsk-bar"><div class="fill" id="hsk-fill"></div></div>
     <div class="hsk-meta">
-      <span><b id="hsk-vistas">278</b>/<span id="hsk-total">300</span> palabras del HSK 1 (3.0) ya vistas en clases</span>
+      <span><b id="hsk-vistas">300</b>/<span id="hsk-total">300</span> palabras del HSK 1 (3.0) cubiertas · <span id="hsk-clase">278</span> en clase + <span id="hsk-comp">22</span> en el <a href="/intermedio1/complemento-hsk2.html" style="color:inherit;text-decoration:underline;">complemento</a></span>
       <span id="hsk-temas">14/14 temas publicados ✓</span>
     </div>
   </a>
@@ -270,7 +270,7 @@
     con audio y la gramática que se suma: 比, 了/过, 得, 因为…所以.</p>
     <div class="hsk-bar"><div class="fill" id="hsk2-fill" style="background:linear-gradient(90deg,#3f51b5,#5c6bc0);"></div></div>
     <div class="hsk-meta">
-      <span><b id="hsk2-vistas">0</b>/<span id="hsk2-total">199</span> palabras ya vistas en clases</span>
+      <span><b id="hsk2-vistas">0</b>/<span id="hsk2-total">199</span> palabras cubiertas · <span id="hsk2-clase">132</span> en clase + <span id="hsk2-comp">67</span> en el <a href="/intermedio1/complemento-hsk2.html" style="color:inherit;text-decoration:underline;">complemento</a></span>
       <span id="hsk2-nivel">Intermedio 1 · en curso</span>
     </div>
   </a>
@@ -467,12 +467,14 @@ fetch('/stats.json').then(r => r.json()).then(stats => {
   countUp(document.getElementById('h-hsk'), pct, '%');
   document.getElementById('hsk-vistas').textContent = stats.hsk.vistas;
   document.getElementById('hsk-total').textContent = stats.hsk.total;
+  if (stats.hsk.en_clase != null) { document.getElementById('hsk-clase').textContent = stats.hsk.en_clase; document.getElementById('hsk-comp').textContent = stats.hsk.en_complemento; }
   requestAnimationFrame(() => { document.getElementById('hsk-fill').style.width = pct + '%'; });
 
   /* HSK 2: objetivo de Intermedio 1 */
   if (stats.hsk2) {
     document.getElementById('hsk2-vistas').textContent = stats.hsk2.vistas;
     document.getElementById('hsk2-total').textContent = stats.hsk2.total;
+    if (stats.hsk2.en_clase != null) { document.getElementById('hsk2-clase').textContent = stats.hsk2.en_clase; document.getElementById('hsk2-comp').textContent = stats.hsk2.en_complemento; }
     requestAnimationFrame(() => {
       document.getElementById('hsk2-fill').style.width = stats.hsk2.pct + '%';
     });

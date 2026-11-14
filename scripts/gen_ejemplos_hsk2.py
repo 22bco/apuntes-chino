@@ -10,6 +10,7 @@ gramaticales y textos cortos para leer. Genera el pinyin con pypinyin (corrigien
 Para agregar frases: añade una tupla (palabra, frase, español) a E, G (gramática) o T (textos) y vuelve a correrlo.
 OJO: son frases de Claude, no de la profe; revísalas antes de imprimirlas.
 """
+import json, re, sys
 from pypinyin import pinyin, Style
 
 # (palabra clave, frase, español)   — la palabra clave debe aparecer dentro de la frase
@@ -124,6 +125,24 @@ E = [
  ("姓","您贵姓？我姓王。","¿Cuál es su apellido? Me apellido Wang."),
  ("远","学校离我家不远。","El colegio no está lejos de mi casa."),
  ("着","门开着，你进来吧。","La puerta está abierta, entra."),
+ # palabras de HSK 1 y HSK 2 que no tenían ninguna frase (para el Complemento HSK 2)
+ ("白天","白天我在学校，晚上在家。","De día estoy en el colegio, en la noche en casa."),
+ ("大学生","我哥哥是大学生。","Mi hermano es estudiante universitario."),
+ ("看病","我头疼，要去医院看病。","Me duele la cabeza, tengo que ir al hospital a consultar."),
+ ("面条儿","我想吃一碗面条儿。","Quiero comer un plato de fideos."),
+ ("那边","厕所在那边。","El baño está por allá."),
+ ("这边","请来这边坐。","Por favor, siéntese por aquí."),
+ ("听见","你听见了吗？外面有人说话。","¿Oíste? Afuera hay gente hablando."),
+ ("外边","外边很冷，快进来。","Afuera hace frío, entra rápido."),
+ ("问题","老师，我有一个问题。","Profe, tengo una pregunta."),
+ ("小朋友","小朋友们在公园玩儿。","Los niños juegan en el parque."),
+ ("小学生","小学生八点上课。","Los escolares de primaria entran a clases a las ocho."),
+ ("中学生","我妹妹是中学生。","Mi hermana es estudiante de secundaria."),
+ ("雪","下雪了，外面很白。","Está nevando, afuera todo está blanco."),
+ ("一半","这个电影我看了一半。","Vi la mitad de esta película."),
+ ("有些","有些人喜欢喝茶，有些人喜欢喝咖啡。","A algunos les gusta el té y a otros el café."),
+ ("坏","我的手机坏了。","Mi celular se echó a perder."),
+ ("晴","今天是晴天，天气很好。","Hoy está despejado, hace buen tiempo."),
 ]
 
 # estructuras gramaticales de HSK 2 (las de hsk2/index.html §3 y las más frecuentes del examen)

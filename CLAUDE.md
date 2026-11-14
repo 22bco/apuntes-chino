@@ -210,8 +210,13 @@ etiquetan (interruptor «Solo HSK 2 oficial»), el chino nuevo lo revisan agente
 voces edge para las frases (Lily para palabras sueltas cuando haya key).
 
 **Cerrar una clase (flujo vigente)**: `gen_vocab.py` → `gen_hsk_progreso.py` (progreso del HSK con criterio único; escribe
-`hsk-progreso.json` y el campo `clases` de hsk1/hsk2-data) → `gen_frases.py` → `gen_practica.py` → `gen_stats.py` →
-`gen_audio_edge.py` (frases; sin key) → `check_site.py`; card en `intermedio1/index.html` y árbol de `index.html`.
+`hsk-progreso.json` y el campo `clases` de hsk1/hsk2-data) → `gen_complemento.py` (regenera el Complemento HSK 2 con lo que
+las clases aún no han visto; si ya vieron una palabra, sale solo de la lista; después correr `gen_hsk_progreso.py` otra vez)
+→ `gen_frases.py` → `gen_practica.py` → `gen_stats.py` → `gen_audio_edge.py` (frases; sin key; incluir el complemento) →
+`check_site.py`; card en `intermedio1/index.html` y árbol de `index.html`.
+**HSK en el dashboard (14 nov 2026)**: HSK 1 (300) y HSK 2 (199) 100 % «cubiertos» = en clase (278 y 132) + en el
+`intermedio1/complemento-hsk2.html` (22 y 67; frases de Claude, contenido PROVISIONAL hasta que Basti revise el temario).
+«Visto en clase» y «cubierto» se muestran por separado: no confundirlos.
 
 **Pendientes / próximos pasos**
 - **PLAN-PLATAFORMA.md** (14 nov): Fase 1 hecha (datos HSK honestos, cierre C08-C09, B1/B2/B3 corregidos, contraste AA,
@@ -221,5 +226,6 @@ voces edge para las frases (Lily para palabras sueltas cuando haya key).
   y modos «Hoy»/«Repasar errores») y luego el Lote 1 de ~40 preguntas (revisión de la profe).
 - Estructuras de HSK 2 sin ver en clase (estudiarlas con `ejemplos-hsk2.json`): 比/更, 虽然…但是, 或者 vs 还是, 快要, 着.
   OJO: no hay sílabo oficial del HSK 3.0 nivel 2 en el repo; confirmar con el 样卷 o con la profe.
-- Audio: faltan MP3 de las frases de I1 C01-C05 (`gen_audio_edge.py`) y de las palabras sueltas (Lily, cuando haya key).
+- Audio: las frases de I1 C01-C09 y del complemento ya tienen MP3 (edge-tts); faltan las palabras sueltas (Lily, cuando haya key).
+- **Revisar el temario con la profe**: el Complemento HSK 2 y `ejemplos-hsk2.json` son provisionales.
 - Ideas abiertas de la v6: reconocer caracteres dibujados a mano en la pizarra.

@@ -49,6 +49,7 @@ def build_stats():
             }
             break
 
+    hsk1_extra = {}
     vistas = sum(1 for w in hsk if w.get("clases"))
     total = len(hsk)
     pct = round(vistas / total * 100) if total else 0
@@ -67,8 +68,12 @@ def build_stats():
     # scripts/gen_hsk_progreso.py. Si existe, manda sobre el cálculo heredado de hsk1-data (150 palabras, 2.0).
     try:
         prog = load("hsk-progreso.json")
-        vistas, total, pct = prog["hsk1"]["vistas"], prog["hsk1"]["total"], prog["hsk1"]["pct"]
-        hsk2_stats = {k: prog["hsk2"][k] for k in ("vistas", "total", "pct")}
+        h1 = prog["hsk1"]
+        vistas, total, pct = h1["cubiertas"], h1["total"], h1["pct"]
+        hsk1_extra = {"en_clase": h1["vistas"], "en_complemento": h1["en_complemento"], "pct_clase": h1["pct_clase"]}
+        hsk2_stats = {k: prog["hsk2"][k] for k in ("total", "pct", "pct_clase", "en_complemento")}
+        hsk2_stats["vistas"] = prog["hsk2"]["cubiertas"]
+        hsk2_stats["en_clase"] = prog["hsk2"]["vistas"]
     except (FileNotFoundError, KeyError):
         pass
 
@@ -93,7 +98,7 @@ def build_stats():
         "clases": len(clase_files),
         "palabras": len(vocab),
         "audios": len(mapping),
-        "hsk": {"vistas": vistas, "total": total, "pct": pct},
+        "hsk": {"vistas": vistas, "total": total, "pct": pct, **hsk1_extra},
         "hsk2": hsk2_stats,
         "ultima": ultima,
         "words": words,

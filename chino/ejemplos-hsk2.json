@@ -654,6 +654,108 @@
   "es": "La puerta está abierta, entra."
  },
  {
+  "k": "白天",
+  "hz": "白天我在学校，晚上在家。",
+  "py": "bái tiān wǒ zài xué xiào, wǎn shàng zài jiā.",
+  "es": "De día estoy en el colegio, en la noche en casa."
+ },
+ {
+  "k": "大学生",
+  "hz": "我哥哥是大学生。",
+  "py": "wǒ gē gē shì dà xué shēng.",
+  "es": "Mi hermano es estudiante universitario."
+ },
+ {
+  "k": "看病",
+  "hz": "我头疼，要去医院看病。",
+  "py": "wǒ tóu téng, yào qù yī yuàn kàn bìng.",
+  "es": "Me duele la cabeza, tengo que ir al hospital a consultar."
+ },
+ {
+  "k": "面条儿",
+  "hz": "我想吃一碗面条儿。",
+  "py": "wǒ xiǎng chī yì wǎn miàn tiáo ér.",
+  "es": "Quiero comer un plato de fideos."
+ },
+ {
+  "k": "那边",
+  "hz": "厕所在那边。",
+  "py": "cè suǒ zài nà biān.",
+  "es": "El baño está por allá."
+ },
+ {
+  "k": "这边",
+  "hz": "请来这边坐。",
+  "py": "qǐng lái zhè biān zuò.",
+  "es": "Por favor, siéntese por aquí."
+ },
+ {
+  "k": "听见",
+  "hz": "你听见了吗？外面有人说话。",
+  "py": "nǐ tīng jiàn le ma? wài miàn yǒu rén shuō huà.",
+  "es": "¿Oíste? Afuera hay gente hablando."
+ },
+ {
+  "k": "外边",
+  "hz": "外边很冷，快进来。",
+  "py": "wài biān hěn lěng, kuài jìn lái.",
+  "es": "Afuera hace frío, entra rápido."
+ },
+ {
+  "k": "问题",
+  "hz": "老师，我有一个问题。",
+  "py": "lǎo shī, wǒ yǒu yí gè wèn tí.",
+  "es": "Profe, tengo una pregunta."
+ },
+ {
+  "k": "小朋友",
+  "hz": "小朋友们在公园玩儿。",
+  "py": "xiǎo péng yǒu men zài gōng yuán wánr.",
+  "es": "Los niños juegan en el parque."
+ },
+ {
+  "k": "小学生",
+  "hz": "小学生八点上课。",
+  "py": "xiǎo xué shēng bā diǎn shàng kè.",
+  "es": "Los escolares de primaria entran a clases a las ocho."
+ },
+ {
+  "k": "中学生",
+  "hz": "我妹妹是中学生。",
+  "py": "wǒ mèi mèi shì zhōng xué shēng.",
+  "es": "Mi hermana es estudiante de secundaria."
+ },
+ {
+  "k": "雪",
+  "hz": "下雪了，外面很白。",
+  "py": "xià xuě le, wài miàn hěn bái.",
+  "es": "Está nevando, afuera todo está blanco."
+ },
+ {
+  "k": "一半",
+  "hz": "这个电影我看了一半。",
+  "py": "zhè ge diàn yǐng wǒ kàn le yí bàn.",
+  "es": "Vi la mitad de esta película."
+ },
+ {
+  "k": "有些",
+  "hz": "有些人喜欢喝茶，有些人喜欢喝咖啡。",
+  "py": "yǒu xiē rén xǐ huān hē chá, yǒu xiē rén xǐ huān hē kā fēi.",
+  "es": "A algunos les gusta el té y a otros el café."
+ },
+ {
+  "k": "坏",
+  "hz": "我的手机坏了。",
+  "py": "wǒ de shǒu jī huài le.",
+  "es": "Mi celular se echó a perder."
+ },
+ {
+  "k": "晴",
+  "hz": "今天是晴天，天气很好。",
+  "py": "jīn tiān shì qíng tiān, tiān qì hěn hǎo.",
+  "es": "Hoy está despejado, hace buen tiempo."
+ },
+ {
   "k": "比",
   "hz": "他比我高。",
   "py": "tā bǐ wǒ gāo.",

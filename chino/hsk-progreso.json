@@ -1,9 +1,12 @@
 {
  "hsk1": {
   "vistas": 278,
+  "en_complemento": 22,
+  "cubiertas": 300,
   "total": 300,
-  "pct": 93,
-  "faltan": [
+  "pct": 100,
+  "pct_clase": 93,
+  "sin_clase": [
    "白天",
    "大学生",
    "第",
@@ -26,13 +29,17 @@
    "早",
    "这边",
    "中学生"
-  ]
+  ],
+  "pendientes": []
  },
  "hsk2": {
   "vistas": 132,
+  "en_complemento": 67,
+  "cubiertas": 199,
   "total": 199,
-  "pct": 66,
-  "faltan": [
+  "pct": 100,
+  "pct_clase": 66,
+  "sin_clase": [
    "爱好",
    "帮",
    "不好意思",
@@ -100,6 +107,7 @@
    "这样",
    "着",
    "走"
-  ]
+  ],
+  "pendientes": []
  }
 }
